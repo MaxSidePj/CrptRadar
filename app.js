@@ -145,7 +145,9 @@ function renderAlerts() {
       viral_gates: cur.viral_gates || a.viral_gates,
       quality: cur.quality ?? a.quality, quality_why: cur.quality_why || a.quality_why };
     applyLive(e, LIVE[(a.address || "").toLowerCase()], a.live);
-    const extra = `<p><b>${{ tracked: "👀 Filtered trader call", gem: "💎 Gem", survivor: "🏆 Survivor", fomo: "🔥 FOMO hype", smart: "🐋 Smart money", project: "🧩 Early project", early: "🚀 Early launch", fresh: "🌱 Fresh launch", viral: "📣 Viral meme" }[a.kind] || "🚀 Runner"}</b> · alerted ${ago(a.ts)} at MC ${usd(a.mcap)}, score ${Math.round(a.score)}${cur.score != null ? ` → now ${Math.round(cur.score)}` : ""}
+    const trader = a.tracked_call?.trader;
+    const traderLabel = trader ? `${esc(trader)} alert` : "Filtered trader call";
+    const extra = `<p><b>${trader && a.kind !== "tracked" ? `${esc(trader)} alert · ` : ""}${{ tracked: `👀 ${traderLabel}`, gem: "💎 Gem", survivor: "🏆 Survivor", fomo: "🔥 FOMO hype", smart: "🐋 Smart money", project: "🧩 Early project", early: "🚀 Early launch", fresh: "🌱 Fresh launch", viral: "📣 Viral meme" }[a.kind] || "🚀 Runner"}</b> · alerted ${ago(a.ts)} at MC ${usd(a.mcap)}, score ${Math.round(a.score)}${cur.score != null ? ` → now ${Math.round(cur.score)}` : ""}
       · now ${perfText(e.mcap_now, a.mcap)}</p>`;
     return tokenCard(e, extra);
   }).join("");

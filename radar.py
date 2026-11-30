@@ -42,6 +42,8 @@ from pathlib import Path
 import fomo
 import fomo_chain
 import wallet_watch
+import evm_watch
+import elysium_safety
 
 ROOT = Path(__file__).resolve().parent
 CONFIG_FILE = ROOT / "config.json"
@@ -71,17 +73,23 @@ DEFAULT_CONFIG = {
     "fomo_fast_min_buyers": 3,
     "fomo_fast_min_score": 55,
     "tracked_lane": True,
-    "tracked_traders": ["0xsneakky"],
+    "tracked_traders": ["0xsneakky", "31337___"],
     "tracked_min_score": 40,
     "tracked_max_signal_hours": 2,
     "tracked_min_observed_minutes": 0,
     "tracked_min_age_minutes": 0,
-    "tracked_min_liquidity_usd": 20000,
+    "tracked_min_mcap_usd": 10000,
+    "tracked_min_liquidity_usd": 8000,
     "tracked_max_mcap_usd": 1000000,
     "tracked_max_rise": 1.5,
     "tracked_max_per_day": 3,
     "wallet_watch": True,
-    "tracked_solana_wallets": {"0xsneakky": "FfztZq1outrYfyYbKw5P4LGo4xUc4XYEdf7o91UdS7qu"},
+    "tracked_solana_wallets": {"0xsneakky": "FfztZq1outrYfyYbKw5P4LGo4xUc4XYEdf7o91UdS7qu",
+                               "31337___": "H7PKyDYaESrpuZEMcPv7wjCnSjYA5R3n4i11bRKZFB2E"},
+    "evm_watch": True,
+    "tracked_evm_wallets": {"31337___": "0xc9cafef2258a07f8455da92438360318b34848e2"},
+    "evm_watch_chains": ["robinhood", "base", "elysium"],
+    "evm_rpc_calls_per_cycle": 8,
     "wallet_rpc_calls_per_cycle": 8,
     "smart_money_lane": True,
     "smart_min_holders": 2,
@@ -597,6 +605,25 @@ def ds_market(http, seeds):
     return pairs_by_key
 
 
+def gt_fallback(http, seeds, pairs, state, cfg, limit=4):
+    """Watched-trader coins DexScreener does not index (e.g. Robinhood launchpad pools): GeckoTerminal pools."""
+    done = 0
+    for k, seed in seeds.items():
+        if done >= limit or pairs.get(k) or seed.get("gt") or not tracked_candidate(state, k, cfg):
+            continue
+        done += 1
+        net = DS_TO_GT.get(seed["chain"], seed["chain"])
+        rows = gt_pools(http, f"https://api.geckoterminal.com/api/v2/networks/{net}/tokens/"
+                              f"{seed['address']}/pools?page=1&include=base_token", "fomo")
+        rows = [r for r in rows if norm_addr(seed["chain"], r["address"]) == norm_addr(seed["chain"], seed["address"])]
+        if rows:
+            best = max(rows, key=lambda r: r["gt"]["liq"])
+            seed["gt"] = best["gt"]
+            seed["symbol"] = seed.get("symbol") or best["symbol"]
+            seed["name"] = seed.get("name") or best["name"]
+    return done
+
+
 def build_token(seed, pairs, ctx):
     """Merge DexScreener pairs (preferred) or GeckoTerminal pool data into one record."""
     t = {"key": seed["key"], "chain": seed["chain"], "address": seed["address"],
@@ -666,9 +693,13 @@ def typical_hourly_volume(t):
     return max(v.get("h1", 0), v.get("h6", 0) / 6, v.get("h24", 0) / 24)
 
 
-def prefilter(t, cfg, quiet_ok=False):
+def prefilter(t, cfg, quiet_ok=False, tracked=False):
     """Cheap market filters before spending API calls on safety. Returns reason or None.
-    quiet_ok: FOMO traders hold it, so low trading (accumulation before a run) is not a reason to skip."""
+    quiet_ok: FOMO traders hold it, so low trading (accumulation before a run) is not a reason to skip.
+    tracked: a watched trader just bought it, so the 👀 lane's own (lower) size minimums apply."""
+    if tracked:
+        cfg = {**cfg, "min_liquidity_usd": min(cfg["min_liquidity_usd"], cfg["tracked_min_liquidity_usd"]),
+               "min_mcap_usd": min(cfg["min_mcap_usd"], cfg["tracked_min_mcap_usd"])}
     if (t["symbol"] or "").upper() in STABLE_OR_MAJOR:
         return "major/stable"
     if t["age_h"] is None:
@@ -917,7 +948,9 @@ def judge_safety(m, t, cfg):
             else:
                 rejects.append(f"RugCheck: {name}")
         elif r.get("level") == "danger" and not any(x in low for x in ("low liquidity", "top 10", "single holder", "mint", "freeze")):
-            rejects.append(f"RugCheck: {name}")
+            rejects.append(f"{m.get('source') or 'RugCheck'}: {name}")
+        elif r.get("level") == "danger" and m.get("source") == "Elysium on-chain":
+            rejects.append(f"Elysium on-chain: {name}")  # own checks: every danger is a hard reject
         elif r.get("level") == "warn" and "copycat" in name.lower():
             warns.append("Copycat ticker"); penalty += 6
     return {"verified": True, "rejects": rejects, "warnings": warns, "penalty": penalty}
@@ -1212,16 +1245,21 @@ def tracked_lane_gates(t, safety, gates, state, cfg):
     def gate(ok, text):
         out.append({"ok": bool(ok), "text": text})
 
-    caught_up = wallet_watch.coverage(state, signal["trader"], cfg, now=now())
+    caught_up = wallet_watch.coverage(state, signal["trader"], cfg, now=now()) if t["chain"] == "solana" else None
     if caught_up is not None:
         gate(caught_up, "Direct wallet history is caught up and recently checked")
+    evm_caught_up = evm_watch.coverage(state, signal["trader"], t["chain"], cfg, now=now())
+    if evm_caught_up is not None:
+        gate(evm_caught_up, f"Direct {t['chain']} wallet history is caught up and recently checked")
     watched = (now() - quote["ts"]) / 60
     gate(watched >= cfg["tracked_min_observed_minutes"],
          f"Watched after {signal['trader']} buy for {watched:.1f}m (needs {cfg['tracked_min_observed_minutes']}m)")
     gate(t["age_h"] is not None and t["age_h"] * 60 >= cfg["tracked_min_age_minutes"],
          f"Coin age {fmt_age(t['age_h'])} (needs {cfg['tracked_min_age_minutes']}m+)")
-    gate(cfg["min_mcap_usd"] <= t["mcap"] <= cfg["tracked_max_mcap_usd"], "Tracked call market cap in range")
-    gate(t["liq"] >= max(cfg["tracked_min_liquidity_usd"], cfg["min_liquidity_usd"]), "Tracked call liquidity sufficient")
+    gate(cfg["tracked_min_mcap_usd"] <= t["mcap"] <= cfg["tracked_max_mcap_usd"],
+         f"Tracked call market cap {fmt_usd(cfg['tracked_min_mcap_usd'])}-{fmt_usd(cfg['tracked_max_mcap_usd'])}")
+    gate(t["liq"] >= cfg["tracked_min_liquidity_usd"],
+         f"Tracked call liquidity {fmt_usd(cfg['tracked_min_liquidity_usd'])}+")
     gate(m.get("holders", 0) >= 100 and not m.get("holder_data_suspect"), "100+ holders with consistent data")
     gate(m.get("top10_pct", 100) <= 30 and m.get("max_holder_pct", 100) <= 8
          and max(m.get("creator_pct", 100), m.get("owner_pct", 0)) <= 5
@@ -1811,6 +1849,9 @@ def maybe_alert(entry, state, cfg, cycle_alerts):
              and entry.get("fresh_gates") and all(g["ok"] for g in entry["fresh_gates"]))
     viral = (not normal and not fast and not smart and not project and not early and not fresh
              and cfg.get("viral_lane") and entry.get("viral_gates") and all(g["ok"] for g in entry["viral_gates"]))
+    if t["mcap"] < cfg["min_mcap_usd"] or t["liq"] < cfg["min_liquidity_usd"]:
+        # Only scanned because a watched trader bought it: below the other lanes' size minimums.
+        normal = fast = smart = project = early = False  # fresh/viral have their own small-cap ranges
     tracked = (not any((normal, fast, smart, project, early, fresh, viral)) and cfg.get("tracked_lane")
                and entry.get("tracked_gates") and entry["score"] >= cfg["tracked_min_score"]
                and all(g["ok"] for g in entry["tracked_gates"]))
@@ -1823,8 +1864,10 @@ def maybe_alert(entry, state, cfg, cycle_alerts):
         if not on:
             continue
         day = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-        if sum(1 for a in state["alerts"] if a.get("day") == day and a.get("kind") == lane) >= cap:
-            return False
+        same = lambda a: a.get("kind") == lane and (lane != "tracked" or str(
+            (a.get("tracked_call") or {}).get("trader", "")).casefold() == entry["tracked_call"]["trader"].casefold())
+        if sum(1 for a in state["alerts"] if a.get("day") == day and same(a)) >= cap:
+            return False  # tracked: cap per watched trader
         scan = state["stats"].get("cycles", 0)
         if state.get(f"_{lane}_scan", object()) == scan:
             return False  # max 1 per scan
@@ -1847,6 +1890,9 @@ def maybe_alert(entry, state, cfg, cycle_alerts):
             else "fresh" if fresh else "viral" if viral else "tracked" if tracked else "gem" if (t["age_h"] or 0) <= cfg["gem_max_age_hours"] else "survivor")
     icon, label = {"tracked": ("👀", "Filtered trader call"), "fomo": ("🔥", "FOMO hype"), "smart": ("🐋", "Smart money"), "project": ("🧩", "Early project"),
                    "early": ("🚀", "Early launch"), "fresh": ("🌱", "Fresh launch"), "viral": ("📣", "Viral meme"), "gem": ("💎", "Gem"), "survivor": ("🏆", "Survivor")}[kind]
+    call = entry.get("tracked_call")
+    if call:
+        label = f"{call['trader']} alert" if tracked else f"{call['trader']} alert · {label}"
     title = f"{icon} {label}: ${t['symbol']} ({t['chain']}) score {entry['score']:.0f}"
     lines = [
         f"MC {fmt_usd(t['mcap'])} · Liq {'bonding curve' if entry.get('curve') and not t['liq'] else fmt_usd(t['liq'])}"
@@ -1937,9 +1983,14 @@ def scan_cycle(http, state, cfg, ctx):
         if wallet_events:
             fomo.absorb(state, wallet_events)
             log(f"Direct wallet watch: {len(wallet_events)} new buys/sells")
+        evm_events = evm_watch.poll(state, cfg, log)
+        if evm_events:
+            fomo.absorb(state, evm_events)
+            log(f"Direct EVM wallet watch: {len(evm_events)} new buys/sells")
     ctx["gt_trending"], ctx["cto"], ctx["profile"], ctx["boost"] = set(), set(), set(), {}
     seeds = discover(http, cfg, ctx, state)
     pairs = ds_market(http, seeds)
+    gt_fallback(http, seeds, pairs, state, cfg)
     tokens, skipped, built, quiet = [], {}, {}, []
     for k, seed in seeds.items():
         t = build_token(seed, pairs.get(k), ctx)
@@ -1948,7 +1999,8 @@ def scan_cycle(http, state, cfg, ctx):
             continue
         built[k] = t
         fsk = fomo.stats(state, k)
-        reason = prefilter(t, cfg, quiet_ok=fomo.has_signal(fsk) or bool(fsk and fsk.get("named_holders", 0) >= 1))
+        reason = prefilter(t, cfg, quiet_ok=fomo.has_signal(fsk) or bool(fsk and fsk.get("named_holders", 0) >= 1),
+                           tracked=bool(tracked_candidate(state, k, cfg)))
         if reason:
             skipped[reason] = skipped.get(reason, 0) + 1
             if reason in ("few trades", "low volume") and t["chain"] == "solana":
@@ -2012,7 +2064,14 @@ def evaluate(http, state, cfg, t, corpus, cg, budget, pool):
         m = cached["data"]
     elif budget[pool] > 0:
         budget[pool] -= 1
-        m = safety_solana(http, t, cfg) if t["chain"] == "solana" else safety_goplus(http, t, cfg)
+        if t["chain"] == "solana":
+            m = safety_solana(http, t, cfg)
+        elif t["chain"] == elysium_safety.CHAIN:
+            # No GoPlus data: own on-chain check, only for coins a watched trader just bought.
+            m = (elysium_safety.check(t, cfg, same_size_cluster_pct=same_size_cluster_pct)
+                 if tracked_candidate(state, t["key"], cfg) else None)
+        else:
+            m = safety_goplus(http, t, cfg)
         state["safety_cache"][t["key"]] = {"ts": now(), "data": m}
     elif cached:
         m = cached["data"]  # a slightly older check is fine for the dashboard
@@ -2260,7 +2319,8 @@ def publish_alerts(state):
         log(f"  alert publish skipped ({type(e).__name__}); dashboard updates at the end of the run")
 
 
-NEEDED_VERSIONS = {"fomo.py": (fomo, 8), "fomo_chain.py": (fomo_chain, 2), "wallet_watch.py": (wallet_watch, 1)}
+NEEDED_VERSIONS = {"fomo.py": (fomo, 9), "fomo_chain.py": (fomo_chain, 2), "wallet_watch.py": (wallet_watch, 2),
+                   "evm_watch.py": (evm_watch, 2), "elysium_safety.py": (elysium_safety, 1)}
 
 
 def outdated_files():
