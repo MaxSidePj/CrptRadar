@@ -15,7 +15,7 @@ from test_radar import token, SAFE
 WALLET = "FfztZq1outrYfyYbKw5P4LGo4xUc4XYEdf7o91UdS7qu"
 MINT = "test-mint"
 PROGRAM = "pAMMBay6oceH9fJKBRHGP5D4bD4sWpmSwMn52FMfXEA"
-CFG = {**radar.DEFAULT_CONFIG}
+CFG = {**radar.DEFAULT_CONFIG, "tracked_solana_wallets": {"0xsneakky": WALLET}}
 
 
 def encode(data):

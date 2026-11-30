@@ -24,16 +24,16 @@ your iPhone, and publishes a dashboard on GitHub Pages.
   Coverage is limited to the configured Solana wallet and recognized swap programs; other wallets,
   chains, unsupported instructions, RPC delays and Actions downtime can still miss or delay activity.
   Polling is about every 90 seconds while a run is active, plus scan/RPC processing time, not instant.
-- **Filtered trader calls (👀):** watches `0xsneakky` by default and prioritizes recent buys for
+- **Filtered trader calls (👀):** watches `0xsneakky` and `31337___` by default and prioritizes recent buys for
   checks. It never sends a notification just because he bought. The additional lane requires
   verified scam checks and score 40+, with no mandatory coin age or observation wait by default,
-  $20k+ liquidity, $30k-$1M market cap, 100+ holders, top 10 <=30%, biggest wallet <=8%,
+  $8k+ liquidity, $10k-$1M market cap, 100+ holders, top 10 <=30%, biggest wallet <=8%,
   dev <=5%, same-size clusters <=12%, and supporting demand (another FOMO buyer without a later
   observed sell, or 25 distinct hourly buyers). Also requires 40+ hourly buys, buys >=1.2x sells,
   the normal volume floor, 5m change -10% to +40%, no more than 1.5x the
   first observed market cap, <=25% drawdown and <=15% liquidity loss. A sell observed from him
   cancels that signal; a new buy after it starts a new quote baseline. Signals expire after
-  2 hours from the first buy, even if he tops up. Max 3 alerts/day, 1/scan, with normal global
+  2 hours from the first buy, even if he tops up. Max 3 alerts/day per trader, 1/scan, with normal global
   caps and coin deduplication. Other lanes remain eligible on their own criteria.
   Configure `tracked_traders`, `tracked_lane` and the other `tracked_*` settings in config.json.
   The feed is partial: no observed sell is not proof he still holds; unknown fill sizes are
@@ -204,3 +204,38 @@ Edit `config.json` on GitHub and commit. Useful settings:
 
 No service has a payment card attached, so nothing can ever be billed. state/alerts.json is
 updated at least weekly so GitHub never pauses the schedule for inactivity.
+
+## Direct EVM watch and Elysium checks
+
+Upload `evm_watch.py` and `elysium_safety.py` beside `radar.py`, together with
+`fomo.py` v9 and the supplied config. These are local Python modules; requirements
+are unchanged. Alert titles include the trader, e.g. `31337___ alert: $TOKEN` or
+`0xsneakky alert: $TOKEN`. The $10k market-cap and $8k liquidity limits are inclusive;
+score 40+, verified safety and the other trader-call checks still apply.
+
+EVM watch reads the configured wallet on Robinhood (4663), Base (8453), and
+Elysium (99901), not the older chain also named Elysium (1339). It recognizes
+successful wallet-signed Uniswap V2/V3-compatible swaps, including routed ERC-20
+transfers. Transfer-only transactions and unsupported swap formats do not produce
+signals. The FOMO feed remains a separate source. USD fill amounts stay unknown.
+
+The watcher rotates one wallet/chain per scan with up to `evm_rpc_calls_per_cycle`
+requests (default 8; minimum 7). Bootstrap covers the last `evm_bootstrap_blocks`
+(default 2,000), not guaranteed to cover two hours. Cursors, pending receipts and
+seen transactions persist in the Actions cache. History or RPC failures block
+that wallet's additional trader-call lane until it catches up; coverage expires
+after ten minutes. It waits six blocks before reading receipts; deeper chain
+reorganizations can still affect observations. Optional environment overrides:
+`BASE_RPC_URL`, `ROBINHOOD_RPC_URL`, and `ELYSIUM_RPC_URL`.
+
+Elysium checks require matching RPC supply, verified explorer source/ABI and
+holder data. Unknown writable functions and upgradeable proxies produce hard
+rejects. Missing data returns unverified. These checks do not simulate a sale,
+measure tax, or prove that verified source is safe. Unknown contracts may be
+rejected conservatively. `ELYSIUM_EXPLORER_URL` can override the Blockscout API
+host. Public endpoint availability and rate limits can delay signals.
+
+Network references: [Robinhood](https://docs.robinhood.com/chain/connecting/),
+[Elysium](https://jellysium.com/docs/network-and-wallet),
+[JSON-RPC](https://ethereum.org/en/developers/docs/apis/json-rpc/),
+[Blockscout](https://github.com/blockscout/blockscout-api-v2-swagger).

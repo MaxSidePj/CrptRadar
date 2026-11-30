@@ -42,6 +42,7 @@ from pathlib import Path
 import fomo
 import fomo_chain
 import wallet_watch
+
 import evm_watch
 import elysium_safety
 
@@ -2319,7 +2320,7 @@ def publish_alerts(state):
         log(f"  alert publish skipped ({type(e).__name__}); dashboard updates at the end of the run")
 
 
-NEEDED_VERSIONS = {"fomo.py": (fomo, 9), "fomo_chain.py": (fomo_chain, 2), "wallet_watch.py": (wallet_watch, 2),
+NEEDED_VERSIONS = {"fomo.py": (fomo, 9), "fomo_chain.py": (fomo_chain, 2), "wallet_watch.py": (wallet_watch, 1),
                    "evm_watch.py": (evm_watch, 2), "elysium_safety.py": (elysium_safety, 1)}
 
 
