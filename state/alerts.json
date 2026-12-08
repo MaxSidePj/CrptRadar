@@ -1574,9 +1574,193 @@
    "ts": 1796730206.0811486,
    "score": 50.2,
    "mcap": 126953.0
+  },
+  "bsc:0x435d3b5ae24181a5a0423c7c22ccdb0e66967777": {
+   "ts": 1796739967.1835608,
+   "score": 63.5,
+   "mcap": 2899056.0
   }
  },
  "alerts": [
+  {
+   "key": "bsc:0x435d3b5ae24181a5a0423c7c22ccdb0e66967777",
+   "ts": 1796739967.1835608,
+   "day": "2026-12-08",
+   "kind": "fomo",
+   "symbol": "ALM",
+   "name": "Asian Lives Matter",
+   "chain": "bsc",
+   "address": "0x435D3B5aE24181a5A0423c7c22cCdB0e66967777",
+   "score": 63.5,
+   "mcap": 2899056.0,
+   "price": 0.002899,
+   "liq": 179619.1,
+   "age_h": 58.91168055474176,
+   "why": [
+    "$180k liquidity",
+    "market cap +267% in 6h",
+    "holding up after 2d",
+    "3 FOMO traders bought (nodrogelo, sol_engineer, tontheneko)",
+    "3 FOMO traders hold it",
+    "buyers dominate (1.2x more buys)"
+   ],
+   "warnings": [],
+   "links": {
+    "chart": "https://dexscreener.com/bsc/0xcdf7420e13455f51986a500703224b9f103d4fbb",
+    "x_search": "https://x.com/search?q=%24ALM%20OR%200x435D3B5aE24181a5A0423c7c22cCdB0e66967777&f=live",
+    "bubblemap": "https://v2.bubblemaps.io/map?address=0x435D3B5aE24181a5A0423c7c22cCdB0e66967777&chain=bsc",
+    "goplus": "https://gopluslabs.io/token-security/56/0x435D3B5aE24181a5A0423c7c22cCdB0e66967777",
+    "x": "https://x.com/EndWokeness/status/2129369782915113116"
+   },
+   "image": "https://cdn.dexscreener.com/cms/images/Oe7hKjDvn7WuxjyK?width=800&height=800&quality=95&format=auto",
+   "sent": true,
+   "vol": {
+    "m5": 82860.8,
+    "h1": 808196.56,
+    "h6": 1925588.94,
+    "h24": 7978337.43
+   },
+   "pc": {
+    "m5": -1.55,
+    "h1": 98.05,
+    "h6": 273.0,
+    "h24": 3492.0
+   },
+   "buys_h1": 3684,
+   "sells_h1": 2973,
+   "safety": {
+    "top10_pct": 2.73,
+    "max_holder_pct": 1.46,
+    "creator_pct": 0.0,
+    "owner_pct": 0.0,
+    "cluster_pct": 0.0,
+    "insider_pct": 0.0,
+    "contract_pct": 18.2,
+    "holder_data_suspect": false,
+    "holders": 3389,
+    "honeypot": false,
+    "buy_tax_pct": 0.0,
+    "sell_tax_pct": 0.0,
+    "mintable": false,
+    "owner_can_change_balance": false,
+    "hidden_owner": false,
+    "take_back_ownership": false,
+    "selfdestruct": false,
+    "pausable": false,
+    "blacklist": false,
+    "tax_modifiable": false,
+    "proxy": false,
+    "open_source": true,
+    "honeypot_same_creator": false,
+    "renounced": true,
+    "lp_locked_pct": 0.0,
+    "lp_v2_only": false,
+    "launchpad": null,
+    "source": "GoPlus"
+   },
+   "parts": {
+    "traction": 17.8,
+    "holders": 11.3,
+    "social": 1.9,
+    "momentum": 7.6,
+    "fomo": 6.4,
+    "staying": 15.0,
+    "upside": 3.5
+   },
+   "x": null,
+   "socials": {
+    "x": "https://x.com/EndWokeness/status/2129369782915113116"
+   },
+   "dex": "pancakeswap",
+   "url": "https://dexscreener.com/bsc/0xcdf7420e13455f51986a500703224b9f103d4fbb",
+   "biz": 0,
+   "trending": false,
+   "cto": false,
+   "boosts": 0,
+   "cg_trending": false,
+   "fast_gates": [
+    {
+     "ok": true,
+     "text": "3 FOMO traders bought in 2h (needs 3+)"
+    },
+    {
+     "ok": true,
+     "text": "Age 2d (needs 20m+)"
+    },
+    {
+     "ok": true,
+     "text": "FOMO buyers 3 vs sellers 0"
+    },
+    {
+     "ok": true,
+     "text": "1% below its peak (max 45%)"
+    }
+   ],
+   "fomo": {
+    "buyers_1h": 3,
+    "buyers_2h": 3,
+    "buyers_6h": 3,
+    "buyers_24h": 3,
+    "buyers_7d": 3,
+    "sellers_6h": 0,
+    "sellers_24h": 0,
+    "named_holders": 3,
+    "good_recent": [],
+    "fresh_buyers": 3,
+    "fresh_sellers": 0,
+    "buy_usd_6h": 68287,
+    "theses_24h": 0,
+    "top_buyers": [
+     "nodrogelo",
+     "sol_engineer",
+     "tontheneko"
+    ],
+    "holders": [
+     "nodrogelo",
+     "sol_engineer",
+     "tontheneko"
+    ],
+    "holders_n": 3,
+    "wallets_holding": 0,
+    "onchain_trades": 0,
+    "onchain_span_h": null,
+    "good_holders": [],
+    "graduated": false,
+    "rank": null,
+    "first_seen_h": 0.2,
+    "spotted_mcap": 2941036.0,
+    "spotted_h": 0.0
+   },
+   "buzz": 41,
+   "tracked_gates": null,
+   "tracked_call": null,
+   "gates": [
+    {
+     "ok": true,
+     "text": "3 FOMO traders bought in 2h (needs 3+)"
+    },
+    {
+     "ok": true,
+     "text": "Age 2d (needs 20m+)"
+    },
+    {
+     "ok": true,
+     "text": "FOMO buyers 3 vs sellers 0"
+    },
+    {
+     "ok": true,
+     "text": "1% below its peak (max 45%)"
+    }
+   ],
+   "viral_gates": null,
+   "viral_why": null,
+   "fresh_gates": null,
+   "fresh_quality": null,
+   "fresh_why": null,
+   "curve": null,
+   "quality": 0,
+   "quality_why": []
+  },
   {
    "key": "solana:BKGYsKkJ8f3CkvYWYRaP6imVg5tM2yLZHMKcDctq6x7T",
    "ts": 1796730206.0811486,
@@ -1804,21 +1988,21 @@
    },
    "peak_mcap": 135858.0,
    "now": {
-    "score": 47.2,
+    "score": 46.0,
     "parts": {
      "traction": 12.1,
      "holders": 7.7,
      "social": 1.4,
-     "momentum": 6.4,
+     "momentum": 5.7,
      "fomo": 8.0,
-     "staying": 12.6,
+     "staying": 12.1,
      "upside": 5
     },
     "why": [
-     "market cap +74% in 6h",
+     "market cap +71% in 6h",
      "401 FOMO traders hold it",
      "top FOMO traders hold: realred",
-     "buyers dominate (1.3x more buys)",
+     "buyers dominate (1.2x more buys)",
      "1,757 holders"
     ],
     "safety": {
@@ -1855,7 +2039,7 @@
      },
      {
       "ok": true,
-      "text": "18% below its peak (max 45%)"
+      "text": "20% below its peak (max 45%)"
      },
      {
       "ok": true,
@@ -1863,15 +2047,15 @@
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h +27%, 6h +69% (max +100% / +200%)"
+      "text": "Not spiking: 1h +15%, 6h +71% (max +100% / +200%)"
      },
      {
       "ok": true,
-      "text": "Liquidity +2% in 3h"
+      "text": "Liquidity -2% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap +4% in 3h"
+      "text": "Market cap -3% in 3h"
      },
      {
       "ok": true,
@@ -1893,7 +2077,7 @@
      },
      {
       "ok": true,
-      "text": "18% below its peak (max 45%)"
+      "text": "20% below its peak (max 45%)"
      }
     ],
     "tracked_gates": null,
@@ -1913,7 +2097,7 @@
      },
      {
       "ok": true,
-      "text": "Not run up yet: 6h +69% (max +100%)"
+      "text": "Not run up yet: 6h +71% (max +100%)"
      },
      {
       "ok": true,
@@ -1921,15 +2105,15 @@
      },
      {
       "ok": true,
-      "text": "Market cap $124k (max $1.00M)"
+      "text": "Market cap $122k (max $1.00M)"
      },
      {
       "ok": true,
-      "text": "Liquidity +2% in 3h"
+      "text": "Liquidity -2% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap +4% in 3h"
+      "text": "Market cap -3% in 3h"
      }
     ],
     "project_gates": [
@@ -1943,7 +2127,7 @@
      },
      {
       "ok": true,
-      "text": "Market cap $124k (max $1.50M)"
+      "text": "Market cap $122k (max $1.50M)"
      },
      {
       "ok": true,
@@ -1951,19 +2135,19 @@
      },
      {
       "ok": true,
-      "text": "Before the spike: 1h +27%, 6h +69% (max +60% / +100%)"
+      "text": "Before the spike: 1h +15%, 6h +71% (max +60% / +100%)"
      },
      {
       "ok": true,
-      "text": "Recovering: +841% from its 24h low $13k (needs +15%)"
+      "text": "Recovering: +824% from its 24h low $13k (needs +15%)"
      },
      {
       "ok": true,
-      "text": "Liquidity +2% in 3h"
+      "text": "Liquidity -2% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap +4% in 3h"
+      "text": "Market cap -3% in 3h"
      }
     ],
     "early_gates": [
@@ -1981,19 +2165,19 @@
      },
      {
       "ok": false,
-      "text": "Deep liquidity $31k = 25% of market cap (needs $40k and 5%)"
+      "text": "Deep liquidity $30k = 25% of market cap (needs $40k and 5%)"
      },
      {
       "ok": false,
-      "text": "Organic demand: ~71 buyers in 1h, 1.3x more buys than sells (needs 100+ buyers, 1-3x)"
+      "text": "Organic demand: ~65 buyers in 1h, 1.2x more buys than sells (needs 100+ buyers, 1-3x)"
      },
      {
       "ok": true,
-      "text": "Holding its gains: watched 1302 min, 18% below peak, 1h +27% (needs 30+ min, max 30% below, max +150%)"
+      "text": "Holding its gains: watched 1305 min, 20% below peak, 1h +15% (needs 30+ min, max 30% below, max +150%)"
      },
      {
       "ok": true,
-      "text": "Market cap $124k (max $5.00M)"
+      "text": "Market cap $122k (max $5.00M)"
      }
     ],
     "quality": 1.0,
@@ -2001,7 +2185,7 @@
      "website",
      "GeckoTerminal score 7"
     ],
-    "buzz": 20,
+    "buzz": 18,
     "fresh_gates": null,
     "fresh_quality": null,
     "fresh_why": null,
@@ -2066,7 +2250,7 @@
     "socials": {
      "website": "https://etchy.fun/rune/BKGYsKkJ8f3CkvYWYRaP6imVg5tM2yLZHMKcDctq6x7T"
     },
-    "checked": 1796739751.2619505
+    "checked": 1796739953.0836914
    }
   },
   {
@@ -2257,14 +2441,14 @@
    },
    "peak_mcap": 4132.9,
    "now": {
-    "score": 17.2,
+    "score": 17.3,
     "parts": {
      "traction": 4.6,
      "holders": 2.6,
      "social": 0.0,
      "momentum": 1.6,
      "fomo": 0.0,
-     "staying": 3.4,
+     "staying": 3.5,
      "upside": 5
     },
     "why": [],
@@ -2292,7 +2476,7 @@
     "gates": [
      {
       "ok": true,
-      "text": "Survived 13.1h (needs 6h+)"
+      "text": "Survived 13.2h (needs 6h+)"
      },
      {
       "ok": true,
@@ -2316,11 +2500,11 @@
      },
      {
       "ok": true,
-      "text": "Market cap +1% in 3h"
+      "text": "Market cap +0% in 3h"
      },
      {
       "ok": false,
-      "text": "Holders -10% in 3h"
+      "text": "Holders -6% in 3h"
      }
     ],
     "fast_gates": null,
@@ -2345,7 +2529,7 @@
     "cto": false,
     "boosts": 0,
     "socials": {},
-    "checked": 1796739771.1747186
+    "checked": 1796739966.6140265
    }
   },
   {
@@ -2595,21 +2779,21 @@
     "tech theme (swap, app)"
    ],
    "now": {
-    "score": 34.6,
+    "score": 34.5,
     "parts": {
      "traction": 10.2,
      "holders": 5.6,
      "social": 2.9,
-     "momentum": 3.1,
+     "momentum": 3.3,
      "fomo": 7.0,
-     "staying": 12.8,
+     "staying": 12.5,
      "upside": 5
     },
     "why": [
-     "market cap +34% in 6h",
+     "market cap +30% in 6h",
      "50 FOMO traders hold it",
      "top FOMO traders hold: bigwarzeth",
-     "buyers dominate (1.5x more buys)",
+     "buyers dominate (1.3x more buys)",
      "1,231 holders"
     ],
     "safety": {
@@ -2639,7 +2823,7 @@
     "gates": [
      {
       "ok": true,
-      "text": "Survived 22.3h (needs 6h+)"
+      "text": "Survived 22.4h (needs 6h+)"
      },
      {
       "ok": true,
@@ -2647,23 +2831,23 @@
      },
      {
       "ok": true,
-      "text": "26% below its peak (max 45%)"
+      "text": "28% below its peak (max 45%)"
      },
      {
       "ok": true,
-      "text": "Trading still active: last hour = 1.3x the 6h average"
+      "text": "Trading still active: last hour = 1.4x the 6h average"
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h +12%, 6h +13% (max +100% / +200%)"
+      "text": "Not spiking: 1h +9%, 6h +30% (max +100% / +200%)"
      },
      {
       "ok": true,
-      "text": "Liquidity +20% in 3h"
+      "text": "Liquidity +18% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap +39% in 3h"
+      "text": "Market cap +35% in 3h"
      },
      {
       "ok": true,
@@ -2677,7 +2861,7 @@
      },
      {
       "ok": true,
-      "text": "Age 22.3h (needs 20m+)"
+      "text": "Age 22.4h (needs 20m+)"
      },
      {
       "ok": true,
@@ -2685,7 +2869,7 @@
      },
      {
       "ok": true,
-      "text": "26% below its peak (max 45%)"
+      "text": "28% below its peak (max 45%)"
      }
     ],
     "tracked_gates": null,
@@ -2705,23 +2889,23 @@
      },
      {
       "ok": true,
-      "text": "Not run up yet: 6h +13% (max +100%)"
+      "text": "Not run up yet: 6h +30% (max +100%)"
      },
      {
       "ok": true,
-      "text": "Age 22.3h (1h to 14d)"
+      "text": "Age 22.4h (1h to 14d)"
      },
      {
       "ok": true,
-      "text": "Market cap $42k (max $1.00M)"
+      "text": "Market cap $40k (max $1.00M)"
      },
      {
       "ok": true,
-      "text": "Liquidity +20% in 3h"
+      "text": "Liquidity +18% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap +39% in 3h"
+      "text": "Market cap +35% in 3h"
      }
     ],
     "project_gates": [
@@ -2735,33 +2919,33 @@
      },
      {
       "ok": true,
-      "text": "Market cap $42k (max $1.50M)"
+      "text": "Market cap $40k (max $1.50M)"
      },
      {
       "ok": true,
-      "text": "Age 22.3h (3h to 30d)"
+      "text": "Age 22.4h (3h to 30d)"
      },
      {
       "ok": true,
-      "text": "Before the spike: 1h +12%, 6h +13% (max +60% / +100%)"
+      "text": "Before the spike: 1h +9%, 6h +30% (max +60% / +100%)"
      },
      {
       "ok": true,
-      "text": "Recovering: +78% from its 24h low $23k (needs +15%)"
+      "text": "Recovering: +72% from its 24h low $23k (needs +15%)"
      },
      {
       "ok": true,
-      "text": "Liquidity +20% in 3h"
+      "text": "Liquidity +18% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap +39% in 3h"
+      "text": "Market cap +35% in 3h"
      }
     ],
     "early_gates": [
      {
       "ok": false,
-      "text": "Age 22.3h (1h to 6h)"
+      "text": "Age 22.4h (1h to 6h)"
      },
      {
       "ok": true,
@@ -2773,19 +2957,19 @@
      },
      {
       "ok": false,
-      "text": "Deep liquidity $17k = 40% of market cap (needs $40k and 5%)"
+      "text": "Deep liquidity $17k = 41% of market cap (needs $40k and 5%)"
      },
      {
       "ok": false,
-      "text": "Organic demand: ~18 buyers in 1h, 1.5x more buys than sells (needs 100+ buyers, 1-3x)"
+      "text": "Organic demand: ~18 buyers in 1h, 1.3x more buys than sells (needs 100+ buyers, 1-3x)"
      },
      {
       "ok": true,
-      "text": "Holding its gains: watched 1336 min, 26% below peak, 1h +12% (needs 30+ min, max 30% below, max +150%)"
+      "text": "Holding its gains: watched 1339 min, 28% below peak, 1h +9% (needs 30+ min, max 30% below, max +150%)"
      },
      {
       "ok": true,
-      "text": "Market cap $42k (max $5.00M)"
+      "text": "Market cap $40k (max $5.00M)"
      }
     ],
     "quality": 6.0,
@@ -2795,7 +2979,7 @@
      "GeckoTerminal score 49",
      "tech theme (swap, app)"
     ],
-    "buzz": 15,
+    "buzz": 14,
     "fresh_gates": null,
     "fresh_quality": null,
     "fresh_why": null,
@@ -2865,7 +3049,7 @@
      "x": "https://x.com/ScoopsPools",
      "website": "https://scoopspools.app/"
     },
-    "checked": 1796739751.2765641
+    "checked": 1796739953.0938332
    },
    "now_mcap": 40851.0,
    "now_liq": 16607.92,
@@ -3075,19 +3259,18 @@
    "quality": 0,
    "quality_why": [],
    "now": {
-    "score": 35.2,
+    "score": 33.5,
     "parts": {
-     "traction": 7.9,
+     "traction": 6.8,
      "holders": 3.4,
      "social": 2.9,
-     "momentum": 4.3,
+     "momentum": 3.7,
      "fomo": 0.0,
      "staying": 11.7,
      "upside": 5
     },
     "why": [
-     "market cap +43% in 6h",
-     "buyers dominate (1.5x more buys)"
+     "market cap +43% in 6h"
     ],
     "safety": {
      "top10_pct": 9.24,
@@ -3137,11 +3320,11 @@
      },
      {
       "ok": true,
-      "text": "Trading still active: last hour = 1.1x the 6h average"
+      "text": "Trading still active: last hour = 0.7x the 6h average"
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h +3%, 6h +43% (max +100% / +200%)"
+      "text": "Not spiking: 1h -2%, 6h +43% (max +100% / +200%)"
      },
      {
       "ok": true,
@@ -3164,7 +3347,7 @@
     "early_gates": null,
     "quality": 0,
     "quality_why": [],
-    "buzz": 11,
+    "buzz": 0,
     "fresh_gates": null,
     "fresh_quality": null,
     "fresh_why": null,
@@ -3181,7 +3364,7 @@
      "x": "https://x.com/Vibevestingapp",
      "website": "https://vibevesting.app/"
     },
-    "checked": 1796739771.1771133
+    "checked": 1796739966.616743
    },
    "now_mcap": 28182.0,
    "now_liq": 14135.23,
@@ -3399,12 +3582,12 @@
     "GeckoTerminal score 58"
    ],
    "now": {
-    "score": 59.2,
+    "score": 59.6,
     "parts": {
      "traction": 14.1,
      "holders": 11.7,
      "social": 2.9,
-     "momentum": 5.1,
+     "momentum": 5.5,
      "fomo": 10.0,
      "staying": 10.4,
      "upside": 5
@@ -3439,11 +3622,11 @@
     "gates": [
      {
       "ok": true,
-      "text": "Survived 22.9h (needs 6h+)"
+      "text": "Survived 23.0h (needs 6h+)"
      },
      {
       "ok": true,
-      "text": "Watched by GemRadar for 22.8h (needs 3h+)"
+      "text": "Watched by GemRadar for 22.9h (needs 3h+)"
      },
      {
       "ok": true,
@@ -3455,7 +3638,7 @@
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h +2%, 6h +38% (max +100% / +200%)"
+      "text": "Not spiking: 1h +4%, 6h +48% (max +100% / +200%)"
      },
      {
       "ok": true,
@@ -3477,7 +3660,7 @@
      },
      {
       "ok": true,
-      "text": "Age 22.9h (needs 20m+)"
+      "text": "Age 23.0h (needs 20m+)"
      },
      {
       "ok": true,
@@ -3505,11 +3688,11 @@
      },
      {
       "ok": true,
-      "text": "Not run up yet: 6h +38% (max +100%)"
+      "text": "Not run up yet: 6h +48% (max +100%)"
      },
      {
       "ok": true,
-      "text": "Age 22.9h (1h to 14d)"
+      "text": "Age 23.0h (1h to 14d)"
      },
      {
       "ok": true,
@@ -3539,11 +3722,11 @@
      },
      {
       "ok": true,
-      "text": "Age 22.9h (3h to 30d)"
+      "text": "Age 23.0h (3h to 30d)"
      },
      {
       "ok": true,
-      "text": "Before the spike: 1h +2%, 6h +38% (max +60% / +100%)"
+      "text": "Before the spike: 1h +4%, 6h +48% (max +60% / +100%)"
      },
      {
       "ok": true,
@@ -3561,7 +3744,7 @@
     "early_gates": [
      {
       "ok": false,
-      "text": "Age 22.9h (1h to 6h)"
+      "text": "Age 23.0h (1h to 6h)"
      },
      {
       "ok": false,
@@ -3577,11 +3760,11 @@
      },
      {
       "ok": true,
-      "text": "Organic demand: ~190 buyers in 1h, 1.0x more buys than sells (needs 100+ buyers, 1-3x)"
+      "text": "Organic demand: ~192 buyers in 1h, 1.0x more buys than sells (needs 100+ buyers, 1-3x)"
      },
      {
       "ok": false,
-      "text": "Holding its gains: watched 1370 min, 38% below peak, 1h +2% (needs 30+ min, max 30% below, max +150%)"
+      "text": "Holding its gains: watched 1373 min, 38% below peak, 1h +4% (needs 30+ min, max 30% below, max +150%)"
      },
      {
       "ok": true,
@@ -3660,7 +3843,7 @@
      "x": "https://x.com/pepewifdev/status/2129957948356956219",
      "website": "https://www.change.org/p/justice-for-poppy-the-opossum-tortured-and-killed-at-murray-state-university?utm_source=chatgpt.com"
     },
-    "checked": 1796739751.2594893
+    "checked": 1796739953.0761054
    },
    "now_mcap": 285580.0,
    "now_liq": 40052.49,
@@ -3894,14 +4077,14 @@
    },
    "peak_mcap": 130067.0,
    "now": {
-    "score": 39.4,
+    "score": 39.1,
     "parts": {
      "traction": 11.4,
      "holders": 6.8,
      "social": 2.9,
      "momentum": 3.3,
      "fomo": 0.0,
-     "staying": 10.0,
+     "staying": 9.7,
      "upside": 5
     },
     "why": [
@@ -3953,7 +4136,7 @@
      },
      {
       "ok": false,
-      "text": "72% below its peak (max 45%)"
+      "text": "71% below its peak (max 45%)"
      },
      {
       "ok": true,
@@ -3965,11 +4148,11 @@
      },
      {
       "ok": true,
-      "text": "Liquidity +9% in 3h"
+      "text": "Liquidity +4% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap +17% in 3h"
+      "text": "Market cap +6% in 3h"
      },
      {
       "ok": true,
@@ -4005,7 +4188,7 @@
      "x": "https://x.com/PQSBinscription",
      "website": "https://pqsbsharks.fun/"
     },
-    "checked": 1796739757.2770076
+    "checked": 1796739954.4002812
    }
   },
   {
@@ -4222,13 +4405,13 @@
      "traction": 12.4,
      "holders": 8.4,
      "social": 3.3,
-     "momentum": 4.2,
+     "momentum": 4.1,
      "fomo": 4.3,
-     "staying": 13.1,
+     "staying": 13.2,
      "upside": 5
     },
     "why": [
-     "market cap +60% in 6h",
+     "market cap +61% in 6h",
      "7 FOMO traders hold it",
      "buyers dominate (1.2x more buys)",
      "2,747 holders"
@@ -4263,27 +4446,27 @@
      },
      {
       "ok": true,
-      "text": "Watched by GemRadar for 32.4h (needs 3h+)"
+      "text": "Watched by GemRadar for 32.5h (needs 3h+)"
      },
      {
       "ok": true,
-      "text": "32% below its peak (max 45%)"
+      "text": "31% below its peak (max 45%)"
      },
      {
       "ok": true,
-      "text": "Trading still active: last hour = 0.5x the 6h average"
+      "text": "Trading still active: last hour = 0.6x the 6h average"
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h -7%, 6h +67% (max +100% / +200%)"
+      "text": "Not spiking: 1h -6%, 6h +61% (max +100% / +200%)"
      },
      {
       "ok": true,
-      "text": "Liquidity -8% in 3h"
+      "text": "Liquidity -7% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap -15% in 3h"
+      "text": "Market cap -14% in 3h"
      },
      {
       "ok": false,
@@ -4305,7 +4488,7 @@
      },
      {
       "ok": true,
-      "text": "32% below its peak (max 45%)"
+      "text": "31% below its peak (max 45%)"
      }
     ],
     "tracked_gates": null,
@@ -4325,7 +4508,7 @@
      },
      {
       "ok": true,
-      "text": "Not run up yet: 6h +67% (max +100%)"
+      "text": "Not run up yet: 6h +61% (max +100%)"
      },
      {
       "ok": true,
@@ -4333,15 +4516,15 @@
      },
      {
       "ok": true,
-      "text": "Market cap $278k (max $1.00M)"
+      "text": "Market cap $281k (max $1.00M)"
      },
      {
       "ok": true,
-      "text": "Liquidity -8% in 3h"
+      "text": "Liquidity -7% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap -15% in 3h"
+      "text": "Market cap -14% in 3h"
      }
     ],
     "project_gates": [
@@ -4355,7 +4538,7 @@
      },
      {
       "ok": true,
-      "text": "Market cap $278k (max $1.50M)"
+      "text": "Market cap $281k (max $1.50M)"
      },
      {
       "ok": true,
@@ -4363,19 +4546,19 @@
      },
      {
       "ok": true,
-      "text": "Before the spike: 1h -7%, 6h +67% (max +60% / +100%)"
+      "text": "Before the spike: 1h -6%, 6h +61% (max +60% / +100%)"
      },
      {
       "ok": true,
-      "text": "Recovering: +88% from its 24h low $148k (needs +15%)"
+      "text": "Recovering: +90% from its 24h low $148k (needs +15%)"
      },
      {
       "ok": true,
-      "text": "Liquidity -8% in 3h"
+      "text": "Liquidity -7% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap -15% in 3h"
+      "text": "Market cap -14% in 3h"
      }
     ],
     "early_gates": [
@@ -4397,15 +4580,15 @@
      },
      {
       "ok": false,
-      "text": "Organic demand: ~44 buyers in 1h, 1.2x more buys than sells (needs 100+ buyers, 1-3x)"
+      "text": "Organic demand: ~47 buyers in 1h, 1.2x more buys than sells (needs 100+ buyers, 1-3x)"
      },
      {
       "ok": false,
-      "text": "Holding its gains: watched 1947 min, 32% below peak, 1h -7% (needs 30+ min, max 30% below, max +150%)"
+      "text": "Holding its gains: watched 1950 min, 31% below peak, 1h -6% (needs 30+ min, max 30% below, max +150%)"
      },
      {
       "ok": true,
-      "text": "Market cap $278k (max $5.00M)"
+      "text": "Market cap $281k (max $5.00M)"
      }
     ],
     "quality": 4.0,
@@ -4461,7 +4644,7 @@
      "x": "https://x.com/LauraSatsMusic",
      "website": "https://etchy.fun/rune/CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH"
     },
-    "checked": 1796739751.2570758
+    "checked": 1796739953.0735717
    }
   },
   {
@@ -4641,19 +4824,19 @@
    "quality": 0,
    "quality_why": [],
    "now": {
-    "score": 42.1,
+    "score": 41.5,
     "parts": {
-     "traction": 12.7,
+     "traction": 12.6,
      "holders": 9.5,
      "social": 1.9,
-     "momentum": 2.7,
+     "momentum": 2.6,
      "fomo": 4.3,
-     "staying": 6.0,
+     "staying": 5.6,
      "upside": 5
     },
     "why": [
      "7 FOMO traders hold it",
-     "buyers dominate (1.5x more buys)",
+     "buyers dominate (1.4x more buys)",
      "10,176 holders"
     ],
     "safety": {
@@ -4680,7 +4863,7 @@
     "gates": [
      {
       "ok": true,
-      "text": "Survived 37.3h (needs 6h+)"
+      "text": "Survived 37.4h (needs 6h+)"
      },
      {
       "ok": true,
@@ -4688,23 +4871,23 @@
      },
      {
       "ok": false,
-      "text": "76% below its peak (max 45%)"
+      "text": "77% below its peak (max 45%)"
      },
      {
       "ok": true,
-      "text": "Trading still active: last hour = 0.5x the 6h average"
+      "text": "Trading still active: last hour = 0.6x the 6h average"
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h -4%, 6h -6% (max +100% / +200%)"
+      "text": "Not spiking: 1h -6%, 6h -8% (max +100% / +200%)"
      },
      {
       "ok": true,
-      "text": "Liquidity -6% in 3h"
+      "text": "Liquidity -8% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap -11% in 3h"
+      "text": "Market cap -15% in 3h"
      },
      {
       "ok": true,
@@ -4718,7 +4901,7 @@
      },
      {
       "ok": true,
-      "text": "Age 37.3h (needs 20m+)"
+      "text": "Age 37.4h (needs 20m+)"
      },
      {
       "ok": true,
@@ -4726,7 +4909,7 @@
      },
      {
       "ok": false,
-      "text": "76% below its peak (max 45%)"
+      "text": "77% below its peak (max 45%)"
      }
     ],
     "tracked_gates": null,
@@ -4746,23 +4929,23 @@
      },
      {
       "ok": true,
-      "text": "Not run up yet: 6h -6% (max +100%)"
+      "text": "Not run up yet: 6h -8% (max +100%)"
      },
      {
       "ok": true,
-      "text": "Age 37.3h (1h to 14d)"
+      "text": "Age 37.4h (1h to 14d)"
      },
      {
       "ok": true,
-      "text": "Market cap $132k (max $1.00M)"
+      "text": "Market cap $126k (max $1.00M)"
      },
      {
       "ok": true,
-      "text": "Liquidity -6% in 3h"
+      "text": "Liquidity -8% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap -11% in 3h"
+      "text": "Market cap -15% in 3h"
      }
     ],
     "project_gates": [
@@ -4776,33 +4959,33 @@
      },
      {
       "ok": true,
-      "text": "Market cap $132k (max $1.50M)"
+      "text": "Market cap $126k (max $1.50M)"
      },
      {
       "ok": true,
-      "text": "Age 37.3h (3h to 30d)"
+      "text": "Age 37.4h (3h to 30d)"
      },
      {
       "ok": true,
-      "text": "Before the spike: 1h -4%, 6h -6% (max +60% / +100%)"
+      "text": "Before the spike: 1h -6%, 6h -8% (max +60% / +100%)"
      },
      {
       "ok": false,
-      "text": "Recovering: +13% from its 24h low $117k (needs +15%)"
+      "text": "Recovering: +8% from its 24h low $117k (needs +15%)"
      },
      {
       "ok": true,
-      "text": "Liquidity -6% in 3h"
+      "text": "Liquidity -8% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap -11% in 3h"
+      "text": "Market cap -15% in 3h"
      }
     ],
     "early_gates": [
      {
       "ok": false,
-      "text": "Age 37.3h (1h to 6h)"
+      "text": "Age 37.4h (1h to 6h)"
      },
      {
       "ok": false,
@@ -4814,19 +4997,19 @@
      },
      {
       "ok": false,
-      "text": "Deep liquidity $34k = 26% of market cap (needs $40k and 5%)"
+      "text": "Deep liquidity $34k = 27% of market cap (needs $40k and 5%)"
      },
      {
       "ok": false,
-      "text": "Organic demand: ~41 buyers in 1h, 1.5x more buys than sells (needs 100+ buyers, 1-3x)"
+      "text": "Organic demand: ~43 buyers in 1h, 1.4x more buys than sells (needs 100+ buyers, 1-3x)"
      },
      {
       "ok": false,
-      "text": "Holding its gains: watched 2236 min, 76% below peak, 1h -4% (needs 30+ min, max 30% below, max +150%)"
+      "text": "Holding its gains: watched 2239 min, 77% below peak, 1h -6% (needs 30+ min, max 30% below, max +150%)"
      },
      {
       "ok": true,
-      "text": "Market cap $132k (max $5.00M)"
+      "text": "Market cap $126k (max $5.00M)"
      }
     ],
     "quality": 2.0,
@@ -4834,7 +5017,7 @@
      "website",
      "GeckoTerminal score 60"
     ],
-    "buzz": 27,
+    "buzz": 25,
     "fresh_gates": null,
     "fresh_quality": null,
     "fresh_why": null,
@@ -4865,7 +5048,7 @@
      "good_holders": [],
      "graduated": false,
      "rank": null,
-     "first_seen_h": 37.2,
+     "first_seen_h": 37.3,
      "spotted_mcap": 557040.0,
      "spotted_h": 37.2
     },
@@ -4878,7 +5061,7 @@
     "socials": {
      "x": "https://x.com/axtrades32/status/2129743185341825252?a=Um_S6eZRBa4y8qV6pRE&s=46"
     },
-    "checked": 1796739755.2294834
+    "checked": 1796739953.1454353
    },
    "now_mcap": 127571.0,
    "now_liq": 33766.84,
@@ -5109,14 +5292,14 @@
     "GeckoTerminal score 53"
    ],
    "now": {
-    "score": 31.2,
+    "score": 30.9,
     "parts": {
      "traction": 5.2,
      "holders": 6.5,
      "social": 6.2,
      "momentum": 2.6,
      "fomo": 5.0,
-     "staying": 6.7,
+     "staying": 6.4,
      "upside": 5
     },
     "why": [
@@ -5155,7 +5338,7 @@
      },
      {
       "ok": true,
-      "text": "Watched by GemRadar for 59.4h (needs 3h+)"
+      "text": "Watched by GemRadar for 59.5h (needs 3h+)"
      },
      {
       "ok": false,
@@ -5167,15 +5350,15 @@
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h -4%, 6h -30% (max +100% / +200%)"
+      "text": "Not spiking: 1h -4%, 6h -18% (max +100% / +200%)"
      },
      {
       "ok": true,
-      "text": "Liquidity +3% in 3h"
+      "text": "Liquidity -1% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap +6% in 3h"
+      "text": "Market cap -1% in 3h"
      },
      {
       "ok": true,
@@ -5217,7 +5400,7 @@
      },
      {
       "ok": true,
-      "text": "Not run up yet: 6h -30% (max +100%)"
+      "text": "Not run up yet: 6h -18% (max +100%)"
      },
      {
       "ok": true,
@@ -5229,11 +5412,11 @@
      },
      {
       "ok": true,
-      "text": "Liquidity +3% in 3h"
+      "text": "Liquidity -1% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap +6% in 3h"
+      "text": "Market cap -1% in 3h"
      }
     ],
     "project_gates": [
@@ -5255,7 +5438,7 @@
      },
      {
       "ok": true,
-      "text": "Before the spike: 1h -4%, 6h -30% (max +60% / +100%)"
+      "text": "Before the spike: 1h -4%, 6h -18% (max +60% / +100%)"
      },
      {
       "ok": false,
@@ -5263,11 +5446,11 @@
      },
      {
       "ok": true,
-      "text": "Liquidity +3% in 3h"
+      "text": "Liquidity -1% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap +6% in 3h"
+      "text": "Market cap -1% in 3h"
      }
     ],
     "early_gates": [
@@ -5289,11 +5472,11 @@
      },
      {
       "ok": false,
-      "text": "Organic demand: ~3 buyers in 1h, 0.8x more buys than sells (needs 100+ buyers, 1-3x)"
+      "text": "Organic demand: ~2 buyers in 1h, 0.6x more buys than sells (needs 100+ buyers, 1-3x)"
      },
      {
       "ok": false,
-      "text": "Holding its gains: watched 3565 min, 92% below peak, 1h -4% (needs 30+ min, max 30% below, max +150%)"
+      "text": "Holding its gains: watched 3568 min, 92% below peak, 1h -4% (needs 30+ min, max 30% below, max +150%)"
      },
      {
       "ok": true,
@@ -5372,7 +5555,7 @@
     "socials": {
      "x": "https://x.com/mikethree?s=11&t=Eg-MgPuytdgftN4EWMs9Lw"
     },
-    "checked": 1796739771.1797855
+    "checked": 1796739966.6196783
    },
    "now_mcap": 21960.0,
    "now_liq": 9740.29,
@@ -5628,7 +5811,7 @@
     "gates": [
      {
       "ok": true,
-      "text": "Survived 37.9h (needs 6h+)"
+      "text": "Survived 38.0h (needs 6h+)"
      },
      {
       "ok": true,
@@ -5681,7 +5864,7 @@
     "cto": false,
     "boosts": 0,
     "socials": {},
-    "checked": 1796739771.182307
+    "checked": 1796739966.6223524
    }
   },
   {
@@ -5924,20 +6107,20 @@
    "quality": 0,
    "quality_why": [],
    "now": {
-    "score": 26.5,
+    "score": 25.8,
     "parts": {
      "traction": 8.9,
      "holders": 6.2,
      "social": 2.9,
-     "momentum": 4.5,
+     "momentum": 4.0,
      "fomo": 5.0,
-     "staying": 9.0,
+     "staying": 8.8,
      "upside": 5
     },
     "why": [
-     "market cap +70% in 6h",
+     "market cap +64% in 6h",
      "50 FOMO traders hold it",
-     "buyers dominate (1.5x more buys)",
+     "buyers dominate (1.3x more buys)",
      "2,122 holders"
     ],
     "safety": {
@@ -5976,23 +6159,23 @@
      },
      {
       "ok": false,
-      "text": "73% below its peak (max 45%)"
+      "text": "74% below its peak (max 45%)"
      },
      {
       "ok": true,
-      "text": "Trading still active: last hour = 0.5x the 6h average"
+      "text": "Trading still active: last hour = 0.6x the 6h average"
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h +13%, 6h +79% (max +100% / +200%)"
+      "text": "Not spiking: 1h +9%, 6h +73% (max +100% / +200%)"
      },
      {
       "ok": true,
-      "text": "Liquidity -5% in 3h"
+      "text": "Liquidity -7% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap -9% in 3h"
+      "text": "Market cap -12% in 3h"
      },
      {
       "ok": true,
@@ -6014,7 +6197,7 @@
      },
      {
       "ok": false,
-      "text": "73% below its peak (max 45%)"
+      "text": "74% below its peak (max 45%)"
      }
     ],
     "tracked_gates": null,
@@ -6034,7 +6217,7 @@
      },
      {
       "ok": true,
-      "text": "Not run up yet: 6h +79% (max +100%)"
+      "text": "Not run up yet: 6h +73% (max +100%)"
      },
      {
       "ok": true,
@@ -6042,15 +6225,15 @@
      },
      {
       "ok": true,
-      "text": "Market cap $53k (max $1.00M)"
+      "text": "Market cap $51k (max $1.00M)"
      },
      {
       "ok": true,
-      "text": "Liquidity -5% in 3h"
+      "text": "Liquidity -7% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap -9% in 3h"
+      "text": "Market cap -12% in 3h"
      }
     ],
     "project_gates": [
@@ -6064,7 +6247,7 @@
      },
      {
       "ok": true,
-      "text": "Market cap $53k (max $1.50M)"
+      "text": "Market cap $51k (max $1.50M)"
      },
      {
       "ok": true,
@@ -6072,19 +6255,19 @@
      },
      {
       "ok": true,
-      "text": "Before the spike: 1h +13%, 6h +79% (max +60% / +100%)"
+      "text": "Before the spike: 1h +9%, 6h +73% (max +60% / +100%)"
      },
      {
       "ok": true,
-      "text": "Recovering: +94% from its 24h low $27k (needs +15%)"
+      "text": "Recovering: +87% from its 24h low $27k (needs +15%)"
      },
      {
       "ok": true,
-      "text": "Liquidity -5% in 3h"
+      "text": "Liquidity -7% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap -9% in 3h"
+      "text": "Market cap -12% in 3h"
      }
     ],
     "early_gates": [
@@ -6102,19 +6285,19 @@
      },
      {
       "ok": false,
-      "text": "Deep liquidity $16k = 29% of market cap (needs $40k and 5%)"
+      "text": "Deep liquidity $15k = 30% of market cap (needs $40k and 5%)"
      },
      {
       "ok": false,
-      "text": "Organic demand: ~11 buyers in 1h, 1.5x more buys than sells (needs 100+ buyers, 1-3x)"
+      "text": "Organic demand: ~12 buyers in 1h, 1.3x more buys than sells (needs 100+ buyers, 1-3x)"
      },
      {
       "ok": false,
-      "text": "Holding its gains: watched 3057 min, 73% below peak, 1h +13% (needs 30+ min, max 30% below, max +150%)"
+      "text": "Holding its gains: watched 3061 min, 74% below peak, 1h +9% (needs 30+ min, max 30% below, max +150%)"
      },
      {
       "ok": true,
-      "text": "Market cap $53k (max $5.00M)"
+      "text": "Market cap $51k (max $5.00M)"
      }
     ],
     "quality": 4.5,
@@ -6124,7 +6307,7 @@
      "on CoinGecko",
      "tech theme (pay, perp, platform)"
     ],
-    "buzz": 15,
+    "buzz": 11,
     "fresh_gates": null,
     "fresh_quality": null,
     "fresh_why": null,
@@ -6176,7 +6359,7 @@
      "rank": null,
      "first_seen_h": 0.0,
      "spotted_mcap": 52290.0,
-     "spotted_h": 49.0
+     "spotted_h": 49.1
     },
     "x": null,
     "biz": 0,
@@ -6189,7 +6372,7 @@
      "discord": "https://discord.com/invite/VEXJqYnGAw",
      "website": "https://mintdesk.world/"
     },
-    "checked": 1796739751.2940989
+    "checked": 1796739953.119589
    },
    "now_mcap": 53189.0,
    "now_liq": 15500.87,
@@ -6387,19 +6570,19 @@
    "quality": 0,
    "quality_why": [],
    "now": {
-    "score": 32.3,
+    "score": 32.4,
     "parts": {
      "traction": 7.4,
      "holders": 2.2,
      "social": 2.9,
      "momentum": 4.4,
      "fomo": 0.0,
-     "staying": 10.4,
+     "staying": 10.5,
      "upside": 5
     },
     "why": [
-     "market cap +22% in 6h",
-     "buyers dominate (2.2x more buys)"
+     "market cap +23% in 6h",
+     "buyers dominate (2.5x more buys)"
     ],
     "safety": {
      "top10_pct": 22.6,
@@ -6429,7 +6612,7 @@
      },
      {
       "ok": true,
-      "text": "Watched by GemRadar for 37.9h (needs 3h+)"
+      "text": "Watched by GemRadar for 38.0h (needs 3h+)"
      },
      {
       "ok": true,
@@ -6441,7 +6624,7 @@
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h +15%, 6h +22% (max +100% / +200%)"
+      "text": "Not spiking: 1h +15%, 6h +23% (max +100% / +200%)"
      },
      {
       "ok": false,
@@ -6449,7 +6632,7 @@
      },
      {
       "ok": true,
-      "text": "Market cap +19% in 3h"
+      "text": "Market cap +11% in 3h"
      },
      {
       "ok": true,
@@ -6485,7 +6668,7 @@
      "x": "https://x.com/StockingCharity",
      "website": "https://stocking.help/"
     },
-    "checked": 1796739771.1848264
+    "checked": 1796739966.6250868
    },
    "now_mcap": 4545.11,
    "now_liq": 0.0,
@@ -6781,12 +6964,12 @@
    },
    "peak_mcap": 86340.0,
    "now": {
-    "score": 34.2,
+    "score": 34.3,
     "parts": {
      "traction": 4.8,
      "holders": 5.7,
      "social": 3.8,
-     "momentum": 1.7,
+     "momentum": 1.8,
      "fomo": 5.0,
      "staying": 8.2,
      "upside": 5
@@ -6819,7 +7002,7 @@
     "gates": [
      {
       "ok": true,
-      "text": "Survived 42.3h (needs 6h+)"
+      "text": "Survived 42.4h (needs 6h+)"
      },
      {
       "ok": true,
@@ -6835,7 +7018,7 @@
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h -1%, 6h +7% (max +100% / +200%)"
+      "text": "Not spiking: 1h +2%, 6h +4% (max +100% / +200%)"
      },
      {
       "ok": true,
@@ -6857,7 +7040,7 @@
      },
      {
       "ok": true,
-      "text": "Age 42.3h (needs 20m+)"
+      "text": "Age 42.4h (needs 20m+)"
      },
      {
       "ok": true,
@@ -6885,11 +7068,11 @@
      },
      {
       "ok": true,
-      "text": "Not run up yet: 6h +7% (max +100%)"
+      "text": "Not run up yet: 6h +4% (max +100%)"
      },
      {
       "ok": true,
-      "text": "Age 42.3h (1h to 14d)"
+      "text": "Age 42.4h (1h to 14d)"
      },
      {
       "ok": true,
@@ -6977,7 +7160,7 @@
      "telegram": "https://t.me/gary_dog",
      "website": "https://garydog.meme/"
     },
-    "checked": 1796739755.2753146
+    "checked": 1796739953.1963959
    }
   },
   {
@@ -7261,14 +7444,14 @@
    },
    "peak_mcap": 586431.0,
    "now": {
-    "score": 42.3,
+    "score": 42.2,
     "parts": {
-     "traction": 8.3,
+     "traction": 8.4,
      "holders": 8.2,
      "social": 3.6,
      "momentum": 2.5,
      "fomo": 5.0,
-     "staying": 9.7,
+     "staying": 9.5,
      "upside": 5
     },
     "why": [
@@ -7308,7 +7491,7 @@
      },
      {
       "ok": false,
-      "text": "51% below its peak (max 45%)"
+      "text": "52% below its peak (max 45%)"
      },
      {
       "ok": true,
@@ -7316,15 +7499,15 @@
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h -3%, 6h -8% (max +100% / +200%)"
+      "text": "Not spiking: 1h -5%, 6h -10% (max +100% / +200%)"
      },
      {
       "ok": true,
-      "text": "Liquidity -4% in 3h"
+      "text": "Liquidity -5% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap -6% in 3h"
+      "text": "Market cap -8% in 3h"
      },
      {
       "ok": true,
@@ -7346,7 +7529,7 @@
      },
      {
       "ok": false,
-      "text": "51% below its peak (max 45%)"
+      "text": "52% below its peak (max 45%)"
      }
     ],
     "tracked_gates": null,
@@ -7366,7 +7549,7 @@
      },
      {
       "ok": true,
-      "text": "Not run up yet: 6h -8% (max +100%)"
+      "text": "Not run up yet: 6h -10% (max +100%)"
      },
      {
       "ok": true,
@@ -7374,15 +7557,15 @@
      },
      {
       "ok": true,
-      "text": "Market cap $300k (max $1.00M)"
+      "text": "Market cap $293k (max $1.00M)"
      },
      {
       "ok": true,
-      "text": "Liquidity -4% in 3h"
+      "text": "Liquidity -5% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap -6% in 3h"
+      "text": "Market cap -8% in 3h"
      }
     ],
     "project_gates": [
@@ -7396,7 +7579,7 @@
      },
      {
       "ok": true,
-      "text": "Market cap $300k (max $1.50M)"
+      "text": "Market cap $293k (max $1.50M)"
      },
      {
       "ok": true,
@@ -7404,19 +7587,19 @@
      },
      {
       "ok": true,
-      "text": "Before the spike: 1h -3%, 6h -8% (max +60% / +100%)"
+      "text": "Before the spike: 1h -5%, 6h -10% (max +60% / +100%)"
      },
      {
       "ok": false,
-      "text": "Recovering: +2% from its 24h low $295k (needs +15%)"
+      "text": "Recovering: -1% from its 24h low $295k (needs +15%)"
      },
      {
       "ok": true,
-      "text": "Liquidity -4% in 3h"
+      "text": "Liquidity -5% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap -6% in 3h"
+      "text": "Market cap -8% in 3h"
      }
     ],
     "early_gates": [
@@ -7434,7 +7617,7 @@
      },
      {
       "ok": true,
-      "text": "Deep liquidity $41k = 14% of market cap (needs $40k and 5%)"
+      "text": "Deep liquidity $40k = 14% of market cap (needs $40k and 5%)"
      },
      {
       "ok": false,
@@ -7442,11 +7625,11 @@
      },
      {
       "ok": false,
-      "text": "Holding its gains: watched 5865 min, 51% below peak, 1h -3% (needs 30+ min, max 30% below, max +150%)"
+      "text": "Holding its gains: watched 5869 min, 52% below peak, 1h -5% (needs 30+ min, max 30% below, max +150%)"
      },
      {
       "ok": true,
-      "text": "Market cap $300k (max $5.00M)"
+      "text": "Market cap $293k (max $5.00M)"
      }
     ],
     "quality": 4.5,
@@ -7510,7 +7693,7 @@
      "rank": null,
      "first_seen_h": 97.6,
      "spotted_mcap": 437893.0,
-     "spotted_h": 97.5
+     "spotted_h": 97.6
     },
     "x": {
      "followers": 611,
@@ -7526,7 +7709,7 @@
      "x": "https://x.com/SuzyCTOSOL",
      "website": "https://suzyctosol.com/"
     },
-    "checked": 1796739755.2233026
+    "checked": 1796739953.1400943
    }
   },
   {
@@ -7703,14 +7886,14 @@
    "quality": 0,
    "quality_why": [],
    "now": {
-    "score": 51.3,
+    "score": 50.7,
     "parts": {
      "traction": 10.8,
      "holders": 11.1,
      "social": 5.6,
      "momentum": 2.9,
      "fomo": 8.0,
-     "staying": 7.9,
+     "staying": 7.3,
      "upside": 5
     },
     "why": [
@@ -7747,27 +7930,27 @@
      },
      {
       "ok": true,
-      "text": "Watched by GemRadar for 50.4h (needs 3h+)"
+      "text": "Watched by GemRadar for 50.5h (needs 3h+)"
      },
      {
       "ok": false,
-      "text": "76% below its peak (max 45%)"
+      "text": "77% below its peak (max 45%)"
      },
      {
       "ok": true,
-      "text": "Trading still active: last hour = 0.9x the 6h average"
+      "text": "Trading still active: last hour = 1.0x the 6h average"
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h -7%, 6h -19% (max +100% / +200%)"
+      "text": "Not spiking: 1h -12%, 6h -26% (max +100% / +200%)"
      },
      {
       "ok": true,
-      "text": "Liquidity -0% in 3h"
+      "text": "Liquidity -4% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap -0% in 3h"
+      "text": "Market cap -7% in 3h"
      },
      {
       "ok": true,
@@ -7789,7 +7972,7 @@
      },
      {
       "ok": false,
-      "text": "76% below its peak (max 45%)"
+      "text": "77% below its peak (max 45%)"
      }
     ],
     "tracked_gates": null,
@@ -7809,7 +7992,7 @@
      },
      {
       "ok": true,
-      "text": "Not run up yet: 6h -19% (max +100%)"
+      "text": "Not run up yet: 6h -26% (max +100%)"
      },
      {
       "ok": true,
@@ -7817,15 +8000,15 @@
      },
      {
       "ok": true,
-      "text": "Market cap $179k (max $1.00M)"
+      "text": "Market cap $168k (max $1.00M)"
      },
      {
       "ok": true,
-      "text": "Liquidity -0% in 3h"
+      "text": "Liquidity -4% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap -0% in 3h"
+      "text": "Market cap -7% in 3h"
      }
     ],
     "project_gates": [
@@ -7839,7 +8022,7 @@
      },
      {
       "ok": true,
-      "text": "Market cap $179k (max $1.50M)"
+      "text": "Market cap $168k (max $1.50M)"
      },
      {
       "ok": true,
@@ -7847,19 +8030,19 @@
      },
      {
       "ok": true,
-      "text": "Before the spike: 1h -7%, 6h -19% (max +60% / +100%)"
+      "text": "Before the spike: 1h -12%, 6h -26% (max +60% / +100%)"
+     },
+     {
+      "ok": false,
+      "text": "Recovering: +9% from its 24h low $154k (needs +15%)"
      },
      {
       "ok": true,
-      "text": "Recovering: +16% from its 24h low $154k (needs +15%)"
+      "text": "Liquidity -4% in 3h"
      },
      {
       "ok": true,
-      "text": "Liquidity -0% in 3h"
-     },
-     {
-      "ok": true,
-      "text": "Market cap -0% in 3h"
+      "text": "Market cap -7% in 3h"
      }
     ],
     "early_gates": [
@@ -7877,7 +8060,7 @@
      },
      {
       "ok": false,
-      "text": "Deep liquidity $40k = 22% of market cap (needs $40k and 5%)"
+      "text": "Deep liquidity $38k = 23% of market cap (needs $40k and 5%)"
      },
      {
       "ok": false,
@@ -7885,11 +8068,11 @@
      },
      {
       "ok": false,
-      "text": "Holding its gains: watched 3026 min, 76% below peak, 1h -7% (needs 30+ min, max 30% below, max +150%)"
+      "text": "Holding its gains: watched 3030 min, 77% below peak, 1h -12% (needs 30+ min, max 30% below, max +150%)"
      },
      {
       "ok": true,
-      "text": "Market cap $179k (max $5.00M)"
+      "text": "Market cap $168k (max $5.00M)"
      }
     ],
     "quality": 10.5,
@@ -7900,7 +8083,7 @@
      "on CoinGecko",
      "tech theme (pay, wallet, app)"
     ],
-    "buzz": 32,
+    "buzz": 33,
     "fresh_gates": null,
     "fresh_quality": null,
     "fresh_why": null,
@@ -7934,9 +8117,9 @@
      "good_holders": [],
      "graduated": false,
      "rank": 6,
-     "first_seen_h": 45.8,
+     "first_seen_h": 45.9,
      "spotted_mcap": 574615.0,
-     "spotted_h": 45.5
+     "spotted_h": 45.6
     },
     "x": {
      "followers": 16695,
@@ -7952,7 +8135,7 @@
      "x": "https://x.com/Blip_Cards",
      "website": "https://blipcards.app"
     },
-    "checked": 1796739755.2082593
+    "checked": 1796739953.1325364
    },
    "now_mcap": 179088.0,
    "now_liq": 39739.06,
@@ -8209,7 +8392,7 @@
      "upside": 3.5
     },
     "why": [
-     "$260k liquidity",
+     "$259k liquidity",
      "holding up after 4d",
      "51 FOMO traders hold it",
      "X 102,623 followers",
@@ -8255,15 +8438,15 @@
      },
      {
       "ok": true,
-      "text": "Watched by GemRadar for 85.0h (needs 3h+)"
+      "text": "Watched by GemRadar for 85.1h (needs 3h+)"
      },
      {
       "ok": true,
       "text": "3% below its peak (max 45%)"
      },
      {
-      "ok": false,
-      "text": "Trading still active: last hour = 0.0x the 6h average"
+      "ok": true,
+      "text": "Trading still active: last hour = 0.6x the 6h average"
      },
      {
       "ok": true,
@@ -8390,9 +8573,9 @@
      "good_holders": [],
      "graduated": false,
      "rank": null,
-     "first_seen_h": 144.1,
+     "first_seen_h": 144.2,
      "spotted_mcap": 1358980.0,
-     "spotted_h": 85.0
+     "spotted_h": 85.1
     },
     "x": {
      "followers": 102623,
@@ -8409,7 +8592,7 @@
      "telegram": "https://t.me/altcoinist_ai/app?startapp=inv-ALTCOINIST__other",
      "website": "https://www.altcoinist.com/"
     },
-    "checked": 1796739755.2182229
+    "checked": 1796739953.135022
    },
    "now_mcap": 1542796.0,
    "now_liq": 260008.0,
@@ -8648,14 +8831,14 @@
    },
    "peak_mcap": 186910.0,
    "now": {
-    "score": 25.1,
+    "score": 24.6,
     "parts": {
      "traction": 5.6,
      "holders": 7.5,
      "social": 2.9,
      "momentum": 2.2,
      "fomo": 0.0,
-     "staying": 7.9,
+     "staying": 7.4,
      "upside": 5
     },
     "why": [
@@ -8691,11 +8874,11 @@
      },
      {
       "ok": true,
-      "text": "Watched by GemRadar for 58.8h (needs 3h+)"
+      "text": "Watched by GemRadar for 58.9h (needs 3h+)"
      },
      {
       "ok": false,
-      "text": "85% below its peak (max 45%)"
+      "text": "86% below its peak (max 45%)"
      },
      {
       "ok": true,
@@ -8703,15 +8886,15 @@
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h -0%, 6h -21% (max +100% / +200%)"
+      "text": "Not spiking: 1h -4%, 6h -23% (max +100% / +200%)"
      },
      {
       "ok": true,
-      "text": "Liquidity -4% in 3h"
+      "text": "Liquidity -7% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap -7% in 3h"
+      "text": "Market cap -12% in 3h"
      },
      {
       "ok": true,
@@ -8743,7 +8926,7 @@
      "x": "https://x.com/HOKORI_QUANTUM",
      "website": "https://hokori.io"
     },
-    "checked": 1796739771.185075
+    "checked": 1796739966.6253386
    }
   },
   {
@@ -8912,14 +9095,14 @@
    "quality": 0,
    "quality_why": [],
    "now": {
-    "score": 20.9,
+    "score": 20.8,
     "parts": {
      "traction": 2.5,
      "holders": 3.0,
      "social": 2.9,
-     "momentum": 1.6,
+     "momentum": 1.7,
      "fomo": 0.0,
-     "staying": 5.9,
+     "staying": 5.7,
      "upside": 5
     },
     "why": [],
@@ -8963,12 +9146,12 @@
       "text": "70% below its peak (max 45%)"
      },
      {
-      "ok": false,
-      "text": "Trading still active: last hour = 0.0x the 6h average"
+      "ok": true,
+      "text": "Trading still active: last hour = 1.1x the 6h average"
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h +0%, 6h -5% (max +100% / +200%)"
+      "text": "Not spiking: 1h -2%, 6h -6% (max +100% / +200%)"
      },
      {
       "ok": false,
@@ -8976,7 +9159,7 @@
      },
      {
       "ok": true,
-      "text": "Market cap -4% in 3h"
+      "text": "Market cap -6% in 3h"
      },
      {
       "ok": true,
@@ -8991,7 +9174,7 @@
     "early_gates": null,
     "quality": 0,
     "quality_why": [],
-    "buzz": 0,
+    "buzz": 3,
     "fresh_gates": null,
     "fresh_quality": null,
     "fresh_why": null,
@@ -9008,7 +9191,7 @@
      "x": "https://x.com/santasangelsouv",
      "website": "https://santasangelsouv.fun/"
     },
-    "checked": 1796739771.187557
+    "checked": 1796739966.628096
    },
    "now_mcap": 4157.03,
    "now_liq": 0.0,
@@ -9326,7 +9509,7 @@
      "telegram": "https://t.me/bobo_the_bear_sol",
      "website": "https://knowyourmeme.com/memes/bobo-the-bear"
     },
-    "checked": 1796739771.1900725
+    "checked": 1796739966.6306894
    },
    "now_mcap": 1811.6,
    "now_liq": 0.0,
@@ -9529,14 +9712,14 @@
    "quality": 0,
    "quality_why": [],
    "now": {
-    "score": 28.6,
+    "score": 30.3,
     "parts": {
      "traction": 6.3,
      "holders": 3.9,
      "social": 3.8,
-     "momentum": 2.8,
+     "momentum": 3.4,
      "fomo": 0.0,
-     "staying": 9.8,
+     "staying": 10.9,
      "upside": 5
     },
     "why": [
@@ -9583,23 +9766,23 @@
      },
      {
       "ok": false,
-      "text": "84% below its peak (max 45%)"
+      "text": "83% below its peak (max 45%)"
      },
      {
       "ok": true,
-      "text": "Trading still active: last hour = 2.1x the 6h average"
+      "text": "Trading still active: last hour = 2.7x the 6h average"
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h -4%, 6h -3% (max +100% / +200%)"
+      "text": "Not spiking: 1h +5%, 6h +7% (max +100% / +200%)"
      },
      {
       "ok": true,
-      "text": "Liquidity -2% in 3h"
+      "text": "Liquidity +4% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap -3% in 3h"
+      "text": "Market cap +7% in 3h"
      },
      {
       "ok": true,
@@ -9614,7 +9797,7 @@
     "early_gates": null,
     "quality": 0,
     "quality_why": [],
-    "buzz": 29,
+    "buzz": 34,
     "fresh_gates": null,
     "fresh_quality": null,
     "fresh_why": null,
@@ -9633,7 +9816,7 @@
      "discord": "https://discord.gg/XSPszRsTZY",
      "website": "https://ghostlabshq.xyz/"
     },
-    "checked": 1796739779.7101636
+    "checked": 1796739966.6332786
    },
    "now_mcap": 6348.0,
    "now_liq": 4166.15,
@@ -10034,7 +10217,7 @@
      "discord": "https://discord.gg/cqM2M8YVq4",
      "website": "https://goonertube.fun"
     },
-    "checked": 1796739779.7125254
+    "checked": 1796739966.6360307
    },
    "now_mcap": 58881.0,
    "now_liq": 15059.14,
@@ -10287,18 +10470,18 @@
    "quality": 0,
    "quality_why": [],
    "now": {
-    "score": 34.5,
+    "score": 34.9,
     "parts": {
-     "traction": 10.3,
+     "traction": 10.5,
      "holders": 7.1,
      "social": 3.2,
-     "momentum": 1.8,
+     "momentum": 2.1,
      "fomo": 0.0,
-     "staying": 7.1,
+     "staying": 7.0,
      "upside": 5
     },
     "why": [
-     "buyers dominate (1.2x more buys)",
+     "buyers dominate (1.7x more buys)",
      "920 holders"
     ],
     "safety": {
@@ -10341,27 +10524,27 @@
      },
      {
       "ok": true,
-      "text": "Watched by GemRadar for 92.7h (needs 3h+)"
+      "text": "Watched by GemRadar for 92.8h (needs 3h+)"
      },
      {
       "ok": false,
-      "text": "77% below its peak (max 45%)"
+      "text": "79% below its peak (max 45%)"
      },
      {
       "ok": true,
-      "text": "Trading still active: last hour = 0.6x the 6h average"
+      "text": "Trading still active: last hour = 1.0x the 6h average"
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h -3%, 6h -36% (max +100% / +200%)"
+      "text": "Not spiking: 1h -8%, 6h -39% (max +100% / +200%)"
      },
      {
       "ok": true,
-      "text": "Liquidity -18% in 3h"
+      "text": "Liquidity -21% in 3h"
      },
      {
       "ok": false,
-      "text": "Market cap -33% in 3h"
+      "text": "Market cap -37% in 3h"
      },
      {
       "ok": true,
@@ -10376,7 +10559,7 @@
     "early_gates": null,
     "quality": 0,
     "quality_why": [],
-    "buzz": 4,
+    "buzz": 13,
     "fresh_gates": null,
     "fresh_quality": null,
     "fresh_why": null,
@@ -10397,7 +10580,7 @@
      "x": "https://x.com/chinabiaomiao",
      "website": "https://www.douyin.com/video/7715395975083452529"
     },
-    "checked": 1796739758.6610112
+    "checked": 1796739954.4052577
    },
    "now_mcap": 92680.0,
    "now_liq": 29020.08,
@@ -10700,7 +10883,7 @@
      },
      {
       "ok": true,
-      "text": "Watched by GemRadar for 93.2h (needs 3h+)"
+      "text": "Watched by GemRadar for 93.3h (needs 3h+)"
      },
      {
       "ok": true,
@@ -10712,7 +10895,7 @@
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h +2%, 6h -4% (max +100% / +200%)"
+      "text": "Not spiking: 1h +2%, 6h -3% (max +100% / +200%)"
      },
      {
       "ok": true,
@@ -10762,7 +10945,7 @@
      },
      {
       "ok": true,
-      "text": "Not run up yet: 6h -4% (max +100%)"
+      "text": "Not run up yet: 6h -3% (max +100%)"
      },
      {
       "ok": false,
@@ -10800,7 +10983,7 @@
      },
      {
       "ok": true,
-      "text": "Before the spike: 1h +2%, 6h -4% (max +60% / +100%)"
+      "text": "Before the spike: 1h +2%, 6h -3% (max +60% / +100%)"
      },
      {
       "ok": false,
@@ -10838,7 +11021,7 @@
      },
      {
       "ok": false,
-      "text": "Holding its gains: watched 5595 min, 31% below peak, 1h +2% (needs 30+ min, max 30% below, max +150%)"
+      "text": "Holding its gains: watched 5598 min, 31% below peak, 1h +2% (needs 30+ min, max 30% below, max +150%)"
      },
      {
       "ok": true,
@@ -10886,9 +11069,9 @@
      "good_holders": [],
      "graduated": false,
      "rank": null,
-     "first_seen_h": 85.6,
+     "first_seen_h": 85.7,
      "spotted_mcap": 432261.0,
-     "spotted_h": 172.5
+     "spotted_h": 172.6
     },
     "x": null,
     "biz": 1,
@@ -10900,7 +11083,7 @@
      "x": "https://x.com/xmasinu_",
      "website": "https://www.xmasinu.com/"
     },
-    "checked": 1796739755.2132819
+    "checked": 1796739953.1299942
    }
   },
   {
@@ -11131,28 +11314,28 @@
     "tech theme (wallet, chain)"
    ],
    "now": {
-    "score": 30.7,
+    "score": 32.6,
     "parts": {
-     "traction": 4.6,
+     "traction": 6.3,
      "holders": 6.5,
      "social": 3.2,
-     "momentum": 1.6,
+     "momentum": 1.8,
      "fomo": 2.3,
      "staying": 7.5,
      "upside": 5
     },
     "why": [
      "2 FOMO traders hold it",
-     "1,298 holders"
+     "1,299 holders"
     ],
     "safety": {
-     "top10_pct": 24.26,
+     "top10_pct": 23.3,
      "max_holder_pct": 3.8,
      "creator_pct": 0.0,
      "insider_pct": 0,
      "insider_networks": 0,
      "cluster_pct": 3.96,
-     "holders": 1298,
+     "holders": 1299,
      "mint_authority": false,
      "freeze_authority": false,
      "transfer_fee_pct": 0.0,
@@ -11185,20 +11368,20 @@
       "text": "86% below its peak (max 45%)"
      },
      {
-      "ok": true,
-      "text": "Trading still active: last hour = 0.5x the 6h average"
+      "ok": false,
+      "text": "Trading still active: last hour = 0.4x the 6h average"
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h -1%, 6h -47% (max +100% / +200%)"
+      "text": "Not spiking: 1h +3%, 6h -47% (max +100% / +200%)"
      },
      {
       "ok": false,
-      "text": "Liquidity -26% in 3h"
+      "text": "Liquidity -25% in 3h"
      },
      {
       "ok": false,
-      "text": "Market cap -41% in 3h"
+      "text": "Market cap -39% in 3h"
      },
      {
       "ok": true,
@@ -11252,11 +11435,11 @@
      },
      {
       "ok": false,
-      "text": "Liquidity -26% in 3h"
+      "text": "Liquidity -25% in 3h"
      },
      {
       "ok": false,
-      "text": "Market cap -41% in 3h"
+      "text": "Market cap -39% in 3h"
      }
     ],
     "project_gates": null,
@@ -11294,7 +11477,7 @@
      "rank": null,
      "first_seen_h": 0.0,
      "spotted_mcap": 74082.0,
-     "spotted_h": 97.6
+     "spotted_h": 97.7
     },
     "x": {
      "followers": 316,
@@ -11310,7 +11493,7 @@
      "x": "https://x.com/falqonwallet",
      "website": "https://falqonwallet.com/"
     },
-    "checked": 1796739779.714874
+    "checked": 1796739966.63866
    },
    "now_mcap": 10976.0,
    "now_liq": 6077.11,
@@ -11520,29 +11703,29 @@
     "GeckoTerminal score 30"
    ],
    "now": {
-    "score": 35.8,
+    "score": 37.8,
     "parts": {
-     "traction": 7.8,
+     "traction": 9.5,
      "holders": 8.2,
      "social": 1.9,
-     "momentum": 3.7,
+     "momentum": 3.9,
      "fomo": 4.8,
-     "staying": 12.4,
+     "staying": 12.5,
      "upside": 5
     },
     "why": [
-     "market cap +58% in 6h",
+     "market cap +61% in 6h",
      "9 FOMO traders hold it",
-     "15,483 holders"
+     "15,446 holders"
     ],
     "safety": {
-     "top10_pct": 20.65,
-     "max_holder_pct": 3.14,
+     "top10_pct": 20.68,
+     "max_holder_pct": 3.18,
      "creator_pct": 0.0,
      "insider_pct": 14.32,
      "insider_networks": 843,
      "cluster_pct": 7.71,
-     "holders": 15483,
+     "holders": 15446,
      "mint_authority": false,
      "freeze_authority": false,
      "transfer_fee_pct": 0.0,
@@ -11573,19 +11756,19 @@
      },
      {
       "ok": false,
-      "text": "Trading still active: last hour = 0.2x the 6h average"
+      "text": "Trading still active: last hour = 0.3x the 6h average"
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h +8%, 6h +54% (max +100% / +200%)"
+      "text": "Not spiking: 1h +8%, 6h +61% (max +100% / +200%)"
      },
      {
       "ok": true,
-      "text": "Liquidity -3% in 3h"
+      "text": "Liquidity -2% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap -4% in 3h"
+      "text": "Market cap -3% in 3h"
      },
      {
       "ok": true,
@@ -11627,7 +11810,7 @@
      },
      {
       "ok": true,
-      "text": "Not run up yet: 6h +54% (max +100%)"
+      "text": "Not run up yet: 6h +61% (max +100%)"
      },
      {
       "ok": true,
@@ -11635,15 +11818,15 @@
      },
      {
       "ok": true,
-      "text": "Market cap $157k (max $1.00M)"
+      "text": "Market cap $160k (max $1.00M)"
      },
      {
       "ok": true,
-      "text": "Liquidity -3% in 3h"
+      "text": "Liquidity -2% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap -4% in 3h"
+      "text": "Market cap -3% in 3h"
      }
     ],
     "project_gates": null,
@@ -11702,7 +11885,7 @@
     "socials": {
      "x": "https://x.com/jesse_0466/status/2128648723119099935?a=eoY1w2Mzb8wvw1kEebo&s=20"
     },
-    "checked": 1796739751.2916179
+    "checked": 1796739953.0963244
    },
    "now_mcap": 157219.0,
    "now_liq": 33076.99,
@@ -11916,29 +12099,29 @@
    "quality": 0,
    "quality_why": [],
    "now": {
-    "score": 31.4,
+    "score": 31.2,
     "parts": {
      "traction": 7.4,
-     "holders": 3.9,
+     "holders": 3.8,
      "social": 3.8,
-     "momentum": 3.1,
+     "momentum": 3.0,
      "fomo": 0.0,
      "staying": 8.2,
      "upside": 5
     },
     "why": [
-     "buyers dominate (2.5x more buys)"
+     "buyers dominate (2.2x more buys)"
     ],
     "safety": {
-     "top10_pct": 3.46,
+     "top10_pct": 4.77,
      "max_holder_pct": 1.8,
      "creator_pct": 0.0,
      "owner_pct": 0.0,
      "cluster_pct": 0.0,
      "insider_pct": 0.0,
-     "contract_pct": 16.5,
+     "contract_pct": 14.0,
      "holder_data_suspect": false,
-     "holders": 186,
+     "holders": 180,
      "honeypot": false,
      "buy_tax_pct": 0.0,
      "sell_tax_pct": 0.0,
@@ -11977,11 +12160,11 @@
      },
      {
       "ok": true,
-      "text": "Trading still active: last hour = 0.7x the 6h average"
+      "text": "Trading still active: last hour = 0.6x the 6h average"
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h +17%, 6h -36% (max +100% / +200%)"
+      "text": "Not spiking: 1h +14%, 6h -36% (max +100% / +200%)"
      },
      {
       "ok": true,
@@ -11993,7 +12176,7 @@
      },
      {
       "ok": false,
-      "text": "Holders -2% in 3h"
+      "text": "Holders -5% in 3h"
      }
     ],
     "fast_gates": null,
@@ -12022,7 +12205,7 @@
      "telegram": "https://t.me/leewaymcp",
      "website": "https://leeway.icu/"
     },
-    "checked": 1796739779.7171667
+    "checked": 1796739966.6412032
    },
    "now_mcap": 10737.0,
    "now_liq": 8151.53,
@@ -12289,29 +12472,29 @@
    "quality": 0,
    "quality_why": [],
    "now": {
-    "score": 30.6,
+    "score": 30.8,
     "parts": {
      "traction": 5.2,
      "holders": 6.0,
      "social": 3.8,
      "momentum": 2.5,
      "fomo": 2.3,
-     "staying": 8.8,
+     "staying": 9.0,
      "upside": 5
     },
     "why": [
      "2 FOMO traders hold it",
      "buyers dominate (1.8x more buys)",
-     "981 holders"
+     "987 holders"
     ],
     "safety": {
-     "top10_pct": 23.41,
-     "max_holder_pct": 5.61,
+     "top10_pct": 23.02,
+     "max_holder_pct": 5.22,
      "creator_pct": 0.59,
      "insider_pct": 3.05,
      "insider_networks": 8,
      "cluster_pct": 7.3,
-     "holders": 981,
+     "holders": 987,
      "mint_authority": false,
      "freeze_authority": false,
      "transfer_fee_pct": 0.0,
@@ -12346,7 +12529,7 @@
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h -8%, 6h -25% (max +100% / +200%)"
+      "text": "Not spiking: 1h -8%, 6h -26% (max +100% / +200%)"
      },
      {
       "ok": true,
@@ -12358,7 +12541,7 @@
      },
      {
       "ok": true,
-      "text": "Holders -0% in 3h"
+      "text": "Holders +1% in 3h"
      }
     ],
     "fast_gates": [
@@ -12396,7 +12579,7 @@
      },
      {
       "ok": true,
-      "text": "Not run up yet: 6h -25% (max +100%)"
+      "text": "Not run up yet: 6h -26% (max +100%)"
      },
      {
       "ok": true,
@@ -12434,7 +12617,7 @@
      },
      {
       "ok": true,
-      "text": "Before the spike: 1h -8%, 6h -25% (max +60% / +100%)"
+      "text": "Before the spike: 1h -8%, 6h -26% (max +60% / +100%)"
      },
      {
       "ok": false,
@@ -12472,7 +12655,7 @@
      },
      {
       "ok": false,
-      "text": "Holding its gains: watched 7726 min, 50% below peak, 1h -8% (needs 30+ min, max 30% below, max +150%)"
+      "text": "Holding its gains: watched 7730 min, 50% below peak, 1h -8% (needs 30+ min, max 30% below, max +150%)"
      },
      {
       "ok": true,
@@ -12533,7 +12716,7 @@
      "telegram": "https://t.me/memewheel",
      "website": "https://memewheel.meme/"
     },
-    "checked": 1796739755.2573564
+    "checked": 1796739953.177293
    },
    "now_mcap": 55553.0,
    "now_liq": 14531.89,
@@ -12837,7 +13020,7 @@
      "x": "https://x.com/postqmarkets",
      "website": "https://postq.markets/"
     },
-    "checked": 1796739779.7194364
+    "checked": 1796739966.6437366
    },
    "now_mcap": 2607.0,
    "now_liq": 2425.44,
@@ -13052,19 +13235,18 @@
    "quality": 0,
    "quality_why": [],
    "now": {
-    "score": 38.2,
+    "score": 36.6,
     "parts": {
-     "traction": 6.9,
+     "traction": 6.8,
      "holders": 7.2,
-     "social": 6.4,
-     "momentum": 3.0,
+     "social": 5.0,
+     "momentum": 2.9,
      "fomo": 0.0,
      "staying": 9.7,
      "upside": 5
     },
     "why": [
-     "buyers dominate (2.0x more buys)",
-     "trending on GeckoTerminal",
+     "buyers dominate (2.1x more buys)",
      "956 holders"
     ],
     "safety": {
@@ -13107,7 +13289,7 @@
      },
      {
       "ok": true,
-      "text": "Watched by GemRadar for 127.6h (needs 3h+)"
+      "text": "Watched by GemRadar for 127.7h (needs 3h+)"
      },
      {
       "ok": false,
@@ -13115,19 +13297,19 @@
      },
      {
       "ok": true,
-      "text": "Trading still active: last hour = 1.0x the 6h average"
+      "text": "Trading still active: last hour = 0.9x the 6h average"
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h -7%, 6h -24% (max +100% / +200%)"
+      "text": "Not spiking: 1h -3%, 6h -22% (max +100% / +200%)"
      },
      {
       "ok": true,
-      "text": "Liquidity -5% in 3h"
+      "text": "Liquidity -7% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap -10% in 3h"
+      "text": "Market cap -13% in 3h"
      },
      {
       "ok": true,
@@ -13165,7 +13347,7 @@
      },
      {
       "ok": true,
-      "text": "Not run up yet: 6h -24% (max +100%)"
+      "text": "Not run up yet: 6h -22% (max +100%)"
      },
      {
       "ok": true,
@@ -13173,22 +13355,22 @@
      },
      {
       "ok": true,
-      "text": "Market cap $156k (max $1.00M)"
+      "text": "Market cap $159k (max $1.00M)"
      },
      {
       "ok": true,
-      "text": "Liquidity -5% in 3h"
+      "text": "Liquidity -7% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap -10% in 3h"
+      "text": "Market cap -13% in 3h"
      }
     ],
     "project_gates": null,
     "early_gates": null,
     "quality": 0,
     "quality_why": [],
-    "buzz": 34,
+    "buzz": 33,
     "fresh_gates": null,
     "fresh_quality": null,
     "fresh_why": null,
@@ -13226,7 +13408,7 @@
     },
     "biz": 0,
     "cg_trending": false,
-    "trending": true,
+    "trending": false,
     "cto": false,
     "boosts": 0,
     "socials": {
@@ -13234,7 +13416,7 @@
      "telegram": "https://t.me/minervaquantum",
      "website": "https://minervachain.org"
     },
-    "checked": 1796739779.7196906
+    "checked": 1796739966.6440039
    },
    "now_mcap": 154274.0,
    "now_liq": 27804.19,
@@ -13475,14 +13657,14 @@
    "quality": 0,
    "quality_why": [],
    "now": {
-    "score": 28.8,
+    "score": 28.7,
     "parts": {
-     "traction": 4.6,
+     "traction": 4.7,
      "holders": 6.0,
      "social": 5.3,
      "momentum": 1.9,
      "fomo": 2.3,
-     "staying": 9.7,
+     "staying": 9.5,
      "upside": 5
     },
     "why": [
@@ -13520,7 +13702,7 @@
      },
      {
       "ok": true,
-      "text": "Watched by GemRadar for 142.0h (needs 3h+)"
+      "text": "Watched by GemRadar for 142.1h (needs 3h+)"
      },
      {
       "ok": false,
@@ -13532,19 +13714,19 @@
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h -9%, 6h -14% (max +100% / +200%)"
+      "text": "Not spiking: 1h -11%, 6h -17% (max +100% / +200%)"
      },
      {
       "ok": true,
-      "text": "Liquidity -8% in 3h"
+      "text": "Liquidity -9% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap -13% in 3h"
+      "text": "Market cap -15% in 3h"
      },
      {
       "ok": true,
-      "text": "Holders -0% in 3h"
+      "text": "Holders +0% in 3h"
      }
     ],
     "fast_gates": [
@@ -13578,11 +13760,11 @@
      },
      {
       "ok": true,
-      "text": "Not too late: FOMO traders spotted it at $54k, now 0.6x (max 2.5x)"
+      "text": "Not too late: FOMO traders spotted it at $54k, now 0.5x (max 2.5x)"
      },
      {
       "ok": true,
-      "text": "Not run up yet: 6h -14% (max +100%)"
+      "text": "Not run up yet: 6h -17% (max +100%)"
      },
      {
       "ok": true,
@@ -13590,15 +13772,15 @@
      },
      {
       "ok": true,
-      "text": "Market cap $30k (max $1.00M)"
+      "text": "Market cap $29k (max $1.00M)"
      },
      {
       "ok": true,
-      "text": "Liquidity -8% in 3h"
+      "text": "Liquidity -9% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap -13% in 3h"
+      "text": "Market cap -15% in 3h"
      }
     ],
     "project_gates": null,
@@ -13652,7 +13834,7 @@
      "x": "https://x.com/balun",
      "website": "https://x.com/search?q=balun&src=recent_search_click"
     },
-    "checked": 1796739779.7220051
+    "checked": 1796739966.6465483
    },
    "now_mcap": 29917.0,
    "now_liq": 10855.43,
@@ -13924,12 +14106,12 @@
     "tech theme (launch, terminal)"
    ],
    "now": {
-    "score": 24.0,
+    "score": 23.7,
     "parts": {
      "traction": 5.0,
      "holders": 6.1,
      "social": 4.3,
-     "momentum": 2.8,
+     "momentum": 2.5,
      "fomo": 3.7,
      "staying": 9.1,
      "upside": 5
@@ -13978,11 +14160,11 @@
      },
      {
       "ok": true,
-      "text": "Trading still active: last hour = 2.1x the 6h average"
+      "text": "Trading still active: last hour = 1.4x the 6h average"
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h +7%, 6h +6% (max +100% / +200%)"
+      "text": "Not spiking: 1h +6%, 6h +7% (max +100% / +200%)"
      },
      {
       "ok": true,
@@ -14032,7 +14214,7 @@
      },
      {
       "ok": true,
-      "text": "Not run up yet: 6h +6% (max +100%)"
+      "text": "Not run up yet: 6h +7% (max +100%)"
      },
      {
       "ok": true,
@@ -14055,7 +14237,7 @@
     "early_gates": null,
     "quality": 0,
     "quality_why": [],
-    "buzz": 19,
+    "buzz": 10,
     "fresh_gates": null,
     "fresh_quality": null,
     "fresh_why": null,
@@ -14086,7 +14268,7 @@
      "rank": null,
      "first_seen_h": 0.0,
      "spotted_mcap": 48017.0,
-     "spotted_h": 134.1
+     "spotted_h": 134.2
     },
     "x": {
      "followers": 2068,
@@ -14102,7 +14284,7 @@
      "x": "https://x.com/GoonbergTerminl",
      "website": "https://www.curseforge.com/wow/addons/goonberg-terminal"
     },
-    "checked": 1796739779.7243133
+    "checked": 1796739966.6495984
    },
    "now_mcap": 32105.0,
    "now_liq": 11686.82,
@@ -14371,7 +14553,7 @@
      "upside": 5
     },
     "why": [
-     "buyers dominate (2.5x more buys)"
+     "buyers dominate (2.0x more buys)"
     ],
     "safety": {
      "top10_pct": 8.73,
@@ -14425,7 +14607,7 @@
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h +2%, 6h -35% (max +100% / +200%)"
+      "text": "Not spiking: 1h +2%, 6h -33% (max +100% / +200%)"
      },
      {
       "ok": true,
@@ -14470,7 +14652,7 @@
      "telegram": "https://t.me/flasetportal",
      "website": "https://flaset.ai"
     },
-    "checked": 1796739779.7265825
+    "checked": 1796739966.652099
    },
    "now_mcap": 9840.0,
    "now_liq": 7225.75,
@@ -14714,7 +14896,7 @@
      },
      {
       "ok": true,
-      "text": "Watched by GemRadar for 139.2h (needs 3h+)"
+      "text": "Watched by GemRadar for 139.3h (needs 3h+)"
      },
      {
       "ok": false,
@@ -14770,7 +14952,7 @@
      "x": "https://x.com/SPLPerp",
      "website": "https://splperp.com/"
     },
-    "checked": 1796739779.7288551
+    "checked": 1796739966.654623
    },
    "now_mcap": 1391.0,
    "now_liq": 1457.91,
@@ -14972,14 +15154,14 @@
    "quality": 0,
    "quality_why": [],
    "now": {
-    "score": 12.1,
+    "score": 11.9,
     "parts": {
      "traction": 1.7,
      "holders": 2.8,
      "social": 4.2,
      "momentum": 2.7,
      "fomo": 0.0,
-     "staying": 10.7,
+     "staying": 10.5,
      "upside": 5
     },
     "why": [],
@@ -15031,11 +15213,11 @@
      },
      {
       "ok": true,
-      "text": "Liquidity +5% in 3h"
+      "text": "Liquidity +4% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap +7% in 3h"
+      "text": "Market cap +5% in 3h"
      },
      {
       "ok": true,
@@ -15071,7 +15253,7 @@
      "x": "https://x.com/pokeliquid",
      "website": "https://pokeliquid.xyz"
     },
-    "checked": 1796739779.731104
+    "checked": 1796739966.6571276
    },
    "now_mcap": 19873.0,
    "now_liq": 9702.05,
@@ -15637,12 +15819,12 @@
     "GeckoTerminal score 27"
    ],
    "now": {
-    "score": 28.5,
+    "score": 28.4,
     "parts": {
      "traction": 4.7,
      "holders": 6.9,
      "social": 4.8,
-     "momentum": 2.5,
+     "momentum": 2.4,
      "fomo": 1.4,
      "staying": 12.2,
      "upside": 5
@@ -15695,7 +15877,7 @@
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h +6%, 6h -2% (max +100% / +200%)"
+      "text": "Not spiking: 1h +4%, 6h -1% (max +100% / +200%)"
      },
      {
       "ok": true,
@@ -15745,7 +15927,7 @@
      },
      {
       "ok": true,
-      "text": "Not run up yet: 6h -2% (max +100%)"
+      "text": "Not run up yet: 6h -1% (max +100%)"
      },
      {
       "ok": true,
@@ -15783,11 +15965,11 @@
      },
      {
       "ok": true,
-      "text": "Before the spike: 1h +6%, 6h -2% (max +60% / +100%)"
+      "text": "Before the spike: 1h +4%, 6h -1% (max +60% / +100%)"
      },
      {
       "ok": true,
-      "text": "Recovering: +16% from its 24h low $117k (needs +15%)"
+      "text": "Recovering: +17% from its 24h low $117k (needs +15%)"
      },
      {
       "ok": true,
@@ -15817,11 +15999,11 @@
      },
      {
       "ok": false,
-      "text": "Organic demand: ~8 buyers in 1h, 0.3x more buys than sells (needs 100+ buyers, 1-3x)"
+      "text": "Organic demand: ~7 buyers in 1h, 0.3x more buys than sells (needs 100+ buyers, 1-3x)"
      },
      {
       "ok": false,
-      "text": "Holding its gains: watched 10540 min, 69% below peak, 1h +6% (needs 30+ min, max 30% below, max +150%)"
+      "text": "Holding its gains: watched 10543 min, 69% below peak, 1h +4% (needs 30+ min, max 30% below, max +150%)"
      },
      {
       "ok": true,
@@ -15883,7 +16065,7 @@
      "tiktok": "https://www.tiktok.com/@weirdcorevideos1",
      "website": "https://www.weirdcore.xyz/"
     },
-    "checked": 1796739755.2419713
+    "checked": 1796739953.1586342
    },
    "now_mcap": 136744.0,
    "now_liq": 26204.4,
@@ -16143,12 +16325,12 @@
    },
    "peak_mcap": 1474884.0,
    "now": {
-    "score": 44.6,
+    "score": 44.9,
     "parts": {
      "traction": 5.3,
      "holders": 8.2,
      "social": 2.9,
-     "momentum": 3.0,
+     "momentum": 3.3,
      "fomo": 10.0,
      "staying": 10.2,
      "upside": 5
@@ -16197,11 +16379,11 @@
      },
      {
       "ok": true,
-      "text": "Trading still active: last hour = 0.7x the 6h average"
+      "text": "Trading still active: last hour = 0.9x the 6h average"
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h +6%, 6h -2% (max +100% / +200%)"
+      "text": "Not spiking: 1h +6%, 6h +12% (max +100% / +200%)"
      },
      {
       "ok": true,
@@ -16251,7 +16433,7 @@
      },
      {
       "ok": true,
-      "text": "Not run up yet: 6h -2% (max +100%)"
+      "text": "Not run up yet: 6h +12% (max +100%)"
      },
      {
       "ok": true,
@@ -16289,7 +16471,7 @@
      },
      {
       "ok": true,
-      "text": "Before the spike: 1h +6%, 6h -2% (max +60% / +100%)"
+      "text": "Before the spike: 1h +6%, 6h +12% (max +60% / +100%)"
      },
      {
       "ok": true,
@@ -16327,7 +16509,7 @@
      },
      {
       "ok": false,
-      "text": "Holding its gains: watched 13486 min, 64% below peak, 1h +6% (needs 30+ min, max 30% below, max +150%)"
+      "text": "Holding its gains: watched 13489 min, 64% below peak, 1h +6% (needs 30+ min, max 30% below, max +150%)"
      },
      {
       "ok": true,
@@ -16339,7 +16521,7 @@
      "website",
      "GeckoTerminal score 57"
     ],
-    "buzz": 28,
+    "buzz": 29,
     "fresh_gates": null,
     "fresh_quality": null,
     "fresh_why": null,
@@ -16382,9 +16564,9 @@
      ],
      "graduated": false,
      "rank": 17,
-     "first_seen_h": 143.7,
+     "first_seen_h": 143.8,
      "spotted_mcap": 226545.0,
-     "spotted_h": 213.2
+     "spotted_h": 213.3
     },
     "x": null,
     "biz": 0,
@@ -16396,7 +16578,7 @@
      "x": "https://x.com/LeanClient",
      "website": "https://leanclient.app/"
     },
-    "checked": 1796739755.2448711
+    "checked": 1796739953.1559584
    }
   },
   {
@@ -16628,9 +16810,9 @@
      "traction": 6.6,
      "holders": 7.8,
      "social": 4.4,
-     "momentum": 2.8,
+     "momentum": 2.9,
      "fomo": 2.3,
-     "staying": 12.1,
+     "staying": 12.0,
      "upside": 5
     },
     "why": [
@@ -16669,7 +16851,7 @@
      },
      {
       "ok": true,
-      "text": "Watched by GemRadar for 189.9h (needs 3h+)"
+      "text": "Watched by GemRadar for 190.0h (needs 3h+)"
      },
      {
       "ok": false,
@@ -16677,19 +16859,19 @@
      },
      {
       "ok": true,
-      "text": "Trading still active: last hour = 0.7x the 6h average"
+      "text": "Trading still active: last hour = 0.8x the 6h average"
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h +8%, 6h +7% (max +100% / +200%)"
+      "text": "Not spiking: 1h +8%, 6h +11% (max +100% / +200%)"
      },
      {
       "ok": true,
-      "text": "Liquidity -2% in 3h"
+      "text": "Liquidity -3% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap -3% in 3h"
+      "text": "Market cap -5% in 3h"
      },
      {
       "ok": true,
@@ -16731,7 +16913,7 @@
      },
      {
       "ok": true,
-      "text": "Not run up yet: 6h +7% (max +100%)"
+      "text": "Not run up yet: 6h +11% (max +100%)"
      },
      {
       "ok": true,
@@ -16743,11 +16925,11 @@
      },
      {
       "ok": true,
-      "text": "Liquidity -2% in 3h"
+      "text": "Liquidity -3% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap -3% in 3h"
+      "text": "Market cap -5% in 3h"
      }
     ],
     "project_gates": [
@@ -16769,7 +16951,7 @@
      },
      {
       "ok": true,
-      "text": "Before the spike: 1h +8%, 6h +7% (max +60% / +100%)"
+      "text": "Before the spike: 1h +8%, 6h +11% (max +60% / +100%)"
      },
      {
       "ok": true,
@@ -16777,11 +16959,11 @@
      },
      {
       "ok": true,
-      "text": "Liquidity -2% in 3h"
+      "text": "Liquidity -3% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap -3% in 3h"
+      "text": "Market cap -5% in 3h"
      }
     ],
     "early_gates": [
@@ -16807,7 +16989,7 @@
      },
      {
       "ok": false,
-      "text": "Holding its gains: watched 11394 min, 88% below peak, 1h +8% (needs 30+ min, max 30% below, max +150%)"
+      "text": "Holding its gains: watched 11398 min, 88% below peak, 1h +8% (needs 30+ min, max 30% below, max +150%)"
      },
      {
       "ok": true,
@@ -16852,7 +17034,7 @@
      "rank": null,
      "first_seen_h": 0.0,
      "spotted_mcap": 89039.0,
-     "spotted_h": 186.7
+     "spotted_h": 186.8
     },
     "x": {
      "followers": 2240,
@@ -16868,7 +17050,7 @@
      "x": "https://x.com/sappyalien",
      "website": "https://delia.lol/"
     },
-    "checked": 1796739779.733478
+    "checked": 1796739966.6598055
    },
    "now_mcap": 27987.0,
    "now_liq": 11992.56,
@@ -17440,7 +17622,7 @@
     "cto": false,
     "boosts": 0,
     "socials": {},
-    "checked": 1796739779.7357597
+    "checked": 1796739966.6623297
    },
    "now_mcap": 1657.82,
    "now_liq": 0.0,
@@ -18012,7 +18194,7 @@
      },
      {
       "ok": true,
-      "text": "Watched by GemRadar for 185.9h (needs 3h+)"
+      "text": "Watched by GemRadar for 186.0h (needs 3h+)"
      },
      {
       "ok": false,
@@ -18064,7 +18246,7 @@
      "x": "https://x.com/sharki_sol?s=11",
      "website": "https://www.sharki.fun/"
     },
-    "checked": 1796739779.738033
+    "checked": 1796739966.664852
    }
   },
   {
@@ -18363,7 +18545,7 @@
      },
      {
       "ok": true,
-      "text": "Watched by GemRadar for 215.2h (needs 3h+)"
+      "text": "Watched by GemRadar for 215.3h (needs 3h+)"
      },
      {
       "ok": false,
@@ -18371,7 +18553,7 @@
      },
      {
       "ok": true,
-      "text": "Trading still active: last hour = 1.4x the 6h average"
+      "text": "Trading still active: last hour = 1.3x the 6h average"
      },
      {
       "ok": true,
@@ -18501,7 +18683,7 @@
      },
      {
       "ok": false,
-      "text": "Holding its gains: watched 12913 min, 72% below peak, 1h -12% (needs 30+ min, max 30% below, max +150%)"
+      "text": "Holding its gains: watched 12917 min, 72% below peak, 1h -12% (needs 30+ min, max 30% below, max +150%)"
      },
      {
       "ok": true,
@@ -18547,9 +18729,9 @@
      "good_holders": [],
      "graduated": false,
      "rank": null,
-     "first_seen_h": 163.9,
+     "first_seen_h": 164.0,
      "spotted_mcap": 99350.0,
-     "spotted_h": 211.6
+     "spotted_h": 211.7
     },
     "x": {
      "followers": 1966,
@@ -18565,7 +18747,7 @@
      "x": "https://x.com/bopzopapp",
      "website": "https://bopzop.trade"
     },
-    "checked": 1796739755.2598825
+    "checked": 1796739953.1799104
    }
   },
   {
@@ -19249,7 +19431,7 @@
      },
      {
       "ok": false,
-      "text": "Holding its gains: watched 12071 min, 56% below peak, 1h +4% (needs 30+ min, max 30% below, max +150%)"
+      "text": "Holding its gains: watched 12074 min, 56% below peak, 1h +4% (needs 30+ min, max 30% below, max +150%)"
      },
      {
       "ok": true,
@@ -19310,7 +19492,7 @@
      "telegram": "https://t.me/OfficialCateInu",
      "website": "https://cateinu.fun/"
     },
-    "checked": 1796739755.2778604
+    "checked": 1796739953.1990066
    }
   },
   {
@@ -19590,7 +19772,7 @@
      "x": "https://x.com/ChristmasPF",
      "website": "https://christmascoin.lol/"
     },
-    "checked": 1796739779.7403224
+    "checked": 1796739966.667422
    },
    "now_mcap": 5985.0,
    "now_liq": 4031.48,
@@ -19948,7 +20130,7 @@
      "x": "https://x.com/token_AURApure",
      "website": "https://aurapure.club"
     },
-    "checked": 1796739779.7426145
+    "checked": 1796739966.669986
    },
    "now_mcap": 93046.0,
    "now_liq": 20475.1,
@@ -20206,18 +20388,18 @@
    },
    "peak_mcap": 35951.0,
    "now": {
-    "score": 24.6,
+    "score": 24.3,
     "parts": {
      "traction": 7.4,
      "holders": 5.3,
      "social": 3.8,
      "momentum": 3.3,
      "fomo": 0.0,
-     "staying": 11.8,
+     "staying": 11.5,
      "upside": 5
     },
     "why": [
-     "buyers dominate (2.9x more buys)",
+     "buyers dominate (3.0x more buys)",
      "1,353 holders"
     ],
     "safety": {
@@ -20267,11 +20449,11 @@
      },
      {
       "ok": true,
-      "text": "Liquidity +2% in 3h"
+      "text": "Liquidity -1% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap +4% in 3h"
+      "text": "Market cap -2% in 3h"
      },
      {
       "ok": true,
@@ -20309,7 +20491,7 @@
      "tiktok": "https://www.tiktok.com/@wizardcatsolana",
      "website": "https://wizardcatsol.pages.dev/"
     },
-    "checked": 1796739779.744908
+    "checked": 1796739966.6725147
    }
   },
   {
@@ -20517,9 +20699,9 @@
     "tech theme (launch)"
    ],
    "now": {
-    "score": 37.5,
+    "score": 37.4,
     "parts": {
-     "traction": 10.4,
+     "traction": 10.3,
      "holders": 6.9,
      "social": 4.9,
      "momentum": 3.8,
@@ -20529,7 +20711,7 @@
     },
     "why": [
      "3 FOMO traders hold it",
-     "buyers dominate (2.1x more buys)",
+     "buyers dominate (2.4x more buys)",
      "X 5,471 followers",
      "5,084 holders"
     ],
@@ -20563,7 +20745,7 @@
      },
      {
       "ok": true,
-      "text": "Watched by GemRadar for 253.7h (needs 3h+)"
+      "text": "Watched by GemRadar for 253.8h (needs 3h+)"
      },
      {
       "ok": false,
@@ -20571,11 +20753,11 @@
      },
      {
       "ok": true,
-      "text": "Trading still active: last hour = 5.2x the 6h average"
+      "text": "Trading still active: last hour = 5.0x the 6h average"
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h -16%, 6h -21% (max +100% / +200%)"
+      "text": "Not spiking: 1h -11%, 6h -21% (max +100% / +200%)"
      },
      {
       "ok": true,
@@ -20663,7 +20845,7 @@
      },
      {
       "ok": true,
-      "text": "Before the spike: 1h -16%, 6h -21% (max +60% / +100%)"
+      "text": "Before the spike: 1h -11%, 6h -21% (max +60% / +100%)"
      },
      {
       "ok": false,
@@ -20697,11 +20879,11 @@
      },
      {
       "ok": false,
-      "text": "Organic demand: ~47 buyers in 1h, 2.1x more buys than sells (needs 100+ buyers, 1-3x)"
+      "text": "Organic demand: ~47 buyers in 1h, 2.4x more buys than sells (needs 100+ buyers, 1-3x)"
      },
      {
       "ok": false,
-      "text": "Holding its gains: watched 15222 min, 95% below peak, 1h -16% (needs 30+ min, max 30% below, max +150%)"
+      "text": "Holding its gains: watched 15226 min, 95% below peak, 1h -11% (needs 30+ min, max 30% below, max +150%)"
      },
      {
       "ok": true,
@@ -20746,7 +20928,7 @@
      "rank": null,
      "first_seen_h": 0.0,
      "spotted_mcap": 172024.0,
-     "spotted_h": 232.9
+     "spotted_h": 233.0
     },
     "x": {
      "followers": 5471,
@@ -20762,7 +20944,7 @@
      "x": "https://x.com/officialCEOcat",
      "website": "https://theceocat.com/"
     },
-    "checked": 1796739751.288941
+    "checked": 1796739953.1041698
    },
    "now_mcap": 39245.0,
    "now_liq": 31553.95,
@@ -21080,7 +21262,7 @@
      "telegram": "https://t.me/Pecunfinance",
      "website": "https://www.pecun.finance/"
     },
-    "checked": 1796739780.0247407
+    "checked": 1796739966.6727495
    },
    "now_mcap": 7561.0,
    "now_liq": 7162.49,
@@ -21328,7 +21510,7 @@
      },
      {
       "ok": true,
-      "text": "Watched by GemRadar for 229.7h (needs 3h+)"
+      "text": "Watched by GemRadar for 229.8h (needs 3h+)"
      },
      {
       "ok": false,
@@ -21380,7 +21562,7 @@
      "x": "https://x.com/UseQuantBot",
      "website": "https://quantbot.fun/"
     },
-    "checked": 1796739780.0271046
+    "checked": 1796739966.6752577
    },
    "now_mcap": 1592.0,
    "now_liq": 1545.12,
@@ -21698,7 +21880,7 @@
      "telegram": "https://t.me/ghostkeyai",
      "website": "https://ghostkeyai.com/"
     },
-    "checked": 1796739780.02941
+    "checked": 1796739966.6778097
    },
    "now_mcap": 3743.0,
    "now_liq": 4349.31,
@@ -21965,19 +22147,19 @@
     "tech theme (wallet)"
    ],
    "now": {
-    "score": 33.4,
+    "score": 33.5,
     "parts": {
      "traction": 6.3,
      "holders": 8.2,
      "social": 0.0,
-     "momentum": 3.4,
+     "momentum": 3.5,
      "fomo": 1.4,
      "staying": 9.1,
      "upside": 5
     },
     "why": [
      "5 FOMO trades on-chain",
-     "buyers dominate (2.2x more buys)",
+     "buyers dominate (2.0x more buys)",
      "3,173 holders"
     ],
     "safety": {
@@ -22008,7 +22190,7 @@
      },
      {
       "ok": true,
-      "text": "Watched by GemRadar for 280.1h (needs 3h+)"
+      "text": "Watched by GemRadar for 280.2h (needs 3h+)"
      },
      {
       "ok": false,
@@ -22016,11 +22198,11 @@
      },
      {
       "ok": true,
-      "text": "Trading still active: last hour = 2.1x the 6h average"
+      "text": "Trading still active: last hour = 2.3x the 6h average"
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h -4%, 6h -6% (max +100% / +200%)"
+      "text": "Not spiking: 1h -6%, 6h -6% (max +100% / +200%)"
      },
      {
       "ok": true,
@@ -22108,7 +22290,7 @@
      },
      {
       "ok": true,
-      "text": "Before the spike: 1h -4%, 6h -6% (max +60% / +100%)"
+      "text": "Before the spike: 1h -6%, 6h -6% (max +60% / +100%)"
      },
      {
       "ok": false,
@@ -22142,11 +22324,11 @@
      },
      {
       "ok": false,
-      "text": "Organic demand: ~20 buyers in 1h, 2.2x more buys than sells (needs 100+ buyers, 1-3x)"
+      "text": "Organic demand: ~20 buyers in 1h, 2.0x more buys than sells (needs 100+ buyers, 1-3x)"
      },
      {
       "ok": false,
-      "text": "Holding its gains: watched 16807 min, 81% below peak, 1h -4% (needs 30+ min, max 30% below, max +150%)"
+      "text": "Holding its gains: watched 16810 min, 81% below peak, 1h -6% (needs 30+ min, max 30% below, max +150%)"
      },
      {
       "ok": true,
@@ -22160,7 +22342,7 @@
      "on CoinGecko",
      "tech theme (wallet)"
     ],
-    "buzz": 45,
+    "buzz": 47,
     "fresh_gates": null,
     "fresh_quality": null,
     "fresh_why": null,
@@ -22191,7 +22373,7 @@
      "rank": null,
      "first_seen_h": 0.0,
      "spotted_mcap": 174265.0,
-     "spotted_h": 275.4
+     "spotted_h": 275.5
     },
     "x": null,
     "biz": 0,
@@ -22200,7 +22382,7 @@
     "cto": false,
     "boosts": 0,
     "socials": {},
-    "checked": 1796739755.2676938
+    "checked": 1796739953.1912618
    },
    "now_mcap": 97357.0,
    "now_liq": 23291.28,
@@ -22476,7 +22658,7 @@
      },
      {
       "ok": true,
-      "text": "Watched by GemRadar for 250.6h (needs 3h+)"
+      "text": "Watched by GemRadar for 250.7h (needs 3h+)"
      },
      {
       "ok": false,
@@ -22535,7 +22717,7 @@
      "tiktok": "https://www.tiktok.com/@ozthecryptogoat?lang=en",
      "website": "https://ktyprn.com/"
     },
-    "checked": 1796739780.0317163
+    "checked": 1796739966.6803365
    }
   },
   {
@@ -23005,7 +23187,7 @@
      },
      {
       "ok": false,
-      "text": "Holding its gains: watched 15255 min, 95% below peak, 1h +0% (needs 30+ min, max 30% below, max +150%)"
+      "text": "Holding its gains: watched 15259 min, 95% below peak, 1h +0% (needs 30+ min, max 30% below, max +150%)"
      },
      {
       "ok": true,
@@ -23050,7 +23232,7 @@
      "rank": null,
      "first_seen_h": 0.0,
      "spotted_mcap": 197650.0,
-     "spotted_h": 254.0
+     "spotted_h": 254.1
     },
     "x": {
      "followers": 1263,
@@ -23066,7 +23248,7 @@
      "x": "https://x.com/Steadypad_fun",
      "website": "https://steadypad.fun/"
     },
-    "checked": 1796739755.2107353
+    "checked": 1796739953.1274276
    }
   },
   {
@@ -23340,7 +23522,7 @@
      "x": "https://x.com/SantaFactorydex",
      "website": "https://santafactor.com/"
     },
-    "checked": 1796739780.0340328
+    "checked": 1796739966.6829095
    },
    "now_mcap": 1746.27,
    "now_liq": 0.0,
@@ -23543,19 +23725,18 @@
     "GeckoTerminal score 45"
    ],
    "now": {
-    "score": 38.5,
+    "score": 36.9,
     "parts": {
-     "traction": 6.4,
+     "traction": 5.3,
      "holders": 9.5,
      "social": 6.7,
-     "momentum": 2.9,
+     "momentum": 2.6,
      "fomo": 1.4,
-     "staying": 9.6,
+     "staying": 9.4,
      "upside": 5
     },
     "why": [
      "$65k liquidity",
-     "buyers dominate (1.2x more buys)",
      "X 37,739 followers",
      "15,381 holders"
     ],
@@ -23601,15 +23782,15 @@
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h +2%, 6h +0% (max +100% / +200%)"
+      "text": "Not spiking: 1h -2%, 6h -2% (max +100% / +200%)"
      },
      {
       "ok": true,
-      "text": "Liquidity +1% in 3h"
+      "text": "Liquidity +0% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap +3% in 3h"
+      "text": "Market cap +1% in 3h"
      },
      {
       "ok": true,
@@ -23647,11 +23828,11 @@
      },
      {
       "ok": true,
-      "text": "Not too late: FOMO traders spotted it at $869k, now 0.4x (max 2.5x)"
+      "text": "Not too late: FOMO traders spotted it at $869k, now 0.3x (max 2.5x)"
      },
      {
       "ok": true,
-      "text": "Not run up yet: 6h +0% (max +100%)"
+      "text": "Not run up yet: 6h -2% (max +100%)"
      },
      {
       "ok": true,
@@ -23659,15 +23840,15 @@
      },
      {
       "ok": true,
-      "text": "Market cap $308k (max $1.00M)"
+      "text": "Market cap $302k (max $1.00M)"
      },
      {
       "ok": true,
-      "text": "Liquidity +1% in 3h"
+      "text": "Liquidity +0% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap +3% in 3h"
+      "text": "Market cap +1% in 3h"
      }
     ],
     "project_gates": [
@@ -23681,7 +23862,7 @@
      },
      {
       "ok": true,
-      "text": "Market cap $308k (max $1.50M)"
+      "text": "Market cap $302k (max $1.50M)"
      },
      {
       "ok": true,
@@ -23689,19 +23870,19 @@
      },
      {
       "ok": true,
-      "text": "Before the spike: 1h +2%, 6h +0% (max +60% / +100%)"
+      "text": "Before the spike: 1h -2%, 6h -2% (max +60% / +100%)"
      },
      {
       "ok": false,
-      "text": "Recovering: +3% from its 24h low $299k (needs +15%)"
+      "text": "Recovering: +1% from its 24h low $299k (needs +15%)"
      },
      {
       "ok": true,
-      "text": "Liquidity +1% in 3h"
+      "text": "Liquidity +0% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap +3% in 3h"
+      "text": "Market cap +1% in 3h"
      }
     ],
     "early_gates": [
@@ -23723,15 +23904,15 @@
      },
      {
       "ok": false,
-      "text": "Organic demand: ~6 buyers in 1h, 1.2x more buys than sells (needs 100+ buyers, 1-3x)"
+      "text": "Organic demand: ~5 buyers in 1h, 0.9x more buys than sells (needs 100+ buyers, 1-3x)"
      },
      {
       "ok": false,
-      "text": "Holding its gains: watched 15460 min, 80% below peak, 1h +2% (needs 30+ min, max 30% below, max +150%)"
+      "text": "Holding its gains: watched 15463 min, 80% below peak, 1h -2% (needs 30+ min, max 30% below, max +150%)"
      },
      {
       "ok": true,
-      "text": "Market cap $308k (max $5.00M)"
+      "text": "Market cap $302k (max $5.00M)"
      }
     ],
     "quality": 8.0,
@@ -23741,7 +23922,7 @@
      "GeckoTerminal score 30",
      "on CoinGecko"
     ],
-    "buzz": 29,
+    "buzz": 26,
     "fresh_gates": null,
     "fresh_quality": null,
     "fresh_why": null,
@@ -23772,7 +23953,7 @@
      "good_holders": [],
      "graduated": false,
      "rank": null,
-     "first_seen_h": 257.4,
+     "first_seen_h": 257.5,
      "spotted_mcap": 868962.0,
      "spotted_h": 257.3
     },
@@ -23791,7 +23972,7 @@
      "telegram": "https://t.me/MoonBoySPCX",
      "website": "https://moonboy.meme/"
     },
-    "checked": 1796739755.234511
+    "checked": 1796739953.1694589
    },
    "now_mcap": 308264.0,
    "now_liq": 65497.35,
@@ -24015,14 +24196,14 @@
    "quality": 0,
    "quality_why": [],
    "now": {
-    "score": 39.4,
+    "score": 39.1,
     "parts": {
      "traction": 5.1,
      "holders": 8.7,
      "social": 2.9,
-     "momentum": 2.5,
+     "momentum": 2.3,
      "fomo": 5.0,
-     "staying": 11.7,
+     "staying": 11.6,
      "upside": 3.5
     },
     "why": [
@@ -24070,7 +24251,7 @@
      },
      {
       "ok": true,
-      "text": "Watched by GemRadar for 263.2h (needs 3h+)"
+      "text": "Watched by GemRadar for 263.3h (needs 3h+)"
      },
      {
       "ok": false,
@@ -24078,11 +24259,11 @@
      },
      {
       "ok": true,
-      "text": "Trading still active: last hour = 1.0x the 6h average"
+      "text": "Trading still active: last hour = 1.1x the 6h average"
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h +2%, 6h +17% (max +100% / +200%)"
+      "text": "Not spiking: 1h +2%, 6h +6% (max +100% / +200%)"
      },
      {
       "ok": true,
@@ -24132,7 +24313,7 @@
      },
      {
       "ok": true,
-      "text": "Not run up yet: 6h +17% (max +100%)"
+      "text": "Not run up yet: 6h +6% (max +100%)"
      },
      {
       "ok": false,
@@ -24155,7 +24336,7 @@
     "early_gates": null,
     "quality": 0,
     "quality_why": [],
-    "buzz": 11,
+    "buzz": 12,
     "fresh_gates": null,
     "fresh_quality": null,
     "fresh_why": null,
@@ -24202,9 +24383,9 @@
      "good_holders": [],
      "graduated": false,
      "rank": null,
-     "first_seen_h": 263.2,
+     "first_seen_h": 263.3,
      "spotted_mcap": 856033.0,
-     "spotted_h": 263.2
+     "spotted_h": 263.3
     },
     "x": null,
     "biz": 0,
@@ -24216,7 +24397,7 @@
      "x": "https://x.com/stoxesfun",
      "website": "https://stoxes.fun/"
     },
-    "checked": 1796739780.0343978
+    "checked": 1796739966.683272
    },
    "now_mcap": 1616530.0,
    "now_liq": 90521.43,
@@ -24527,7 +24708,7 @@
      "instagram": "https://www.instagram.com/tenexcrypto",
      "website": "https://tenexcrypto.com"
     },
-    "checked": 1796739780.0346224
+    "checked": 1796739966.6834993
    },
    "now_mcap": 11634.0,
    "now_liq": 5967.19,
@@ -24865,7 +25046,7 @@
      "x": "https://x.com/hagitrade",
      "website": "https://www.hagitrade.xyz/"
     },
-    "checked": 1796739780.03693
+    "checked": 1796739966.6860197
    }
   },
   {
@@ -25130,7 +25311,7 @@
      },
      {
       "ok": true,
-      "text": "Watched by GemRadar for 274.1h (needs 3h+)"
+      "text": "Watched by GemRadar for 274.2h (needs 3h+)"
      },
      {
       "ok": false,
@@ -25246,7 +25427,7 @@
      "rank": null,
      "first_seen_h": 0.0,
      "spotted_mcap": 91898.0,
-     "spotted_h": 244.7
+     "spotted_h": 244.8
     },
     "x": null,
     "biz": 0,
@@ -25258,7 +25439,7 @@
      "x": "https://x.com/LeverProto",
      "website": "https://leverprotocol.com"
     },
-    "checked": 1796739755.249884
+    "checked": 1796739953.1641178
    },
    "now_mcap": 149555.0,
    "now_liq": 27173.72,
@@ -25521,12 +25702,12 @@
    "now": {
     "score": 29.5,
     "parts": {
-     "traction": 3.2,
+     "traction": 3.3,
      "holders": 7.6,
      "social": 4.5,
      "momentum": 1.8,
      "fomo": 2.9,
-     "staying": 10.5,
+     "staying": 10.4,
      "upside": 5
     },
     "why": [
@@ -25570,12 +25751,12 @@
       "text": "90% below its peak (max 45%)"
      },
      {
-      "ok": true,
-      "text": "Trading still active: last hour = 0.6x the 6h average"
+      "ok": false,
+      "text": "Trading still active: last hour = 0.4x the 6h average"
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h -2%, 6h -12% (max +100% / +200%)"
+      "text": "Not spiking: 1h -5%, 6h -13% (max +100% / +200%)"
      },
      {
       "ok": true,
@@ -25583,7 +25764,7 @@
      },
      {
       "ok": true,
-      "text": "Market cap -8% in 3h"
+      "text": "Market cap -9% in 3h"
      },
      {
       "ok": true,
@@ -25625,7 +25806,7 @@
      },
      {
       "ok": true,
-      "text": "Not run up yet: 6h -12% (max +100%)"
+      "text": "Not run up yet: 6h -13% (max +100%)"
      },
      {
       "ok": false,
@@ -25633,7 +25814,7 @@
      },
      {
       "ok": true,
-      "text": "Market cap $54k (max $1.00M)"
+      "text": "Market cap $53k (max $1.00M)"
      },
      {
       "ok": true,
@@ -25641,7 +25822,7 @@
      },
      {
       "ok": true,
-      "text": "Market cap -8% in 3h"
+      "text": "Market cap -9% in 3h"
      }
     ],
     "project_gates": null,
@@ -25679,7 +25860,7 @@
      "rank": null,
      "first_seen_h": 0.0,
      "spotted_mcap": 48791.0,
-     "spotted_h": 530.7
+     "spotted_h": 530.8
     },
     "x": {
      "followers": 565,
@@ -25697,7 +25878,7 @@
      "tiktok": "https://www.tiktok.com/@pumpmassolana",
      "website": "https://pumpmas.lol/"
     },
-    "checked": 1796739755.265179
+    "checked": 1796739953.1850202
    }
   },
   {
@@ -25884,19 +26065,19 @@
    "quality": 0,
    "quality_why": [],
    "now": {
-    "score": 40.7,
+    "score": 41.2,
     "parts": {
-     "traction": 9.6,
+     "traction": 9.4,
      "holders": 9.5,
      "social": 1.9,
-     "momentum": 3.0,
+     "momentum": 3.1,
      "fomo": 1.4,
-     "staying": 10.3,
+     "staying": 10.9,
      "upside": 5
     },
     "why": [
-     "$51k liquidity",
-     "buyers dominate (1.8x more buys)",
+     "$53k liquidity",
+     "buyers dominate (2.0x more buys)",
      "3,966 holders"
     ],
     "safety": {
@@ -25939,7 +26120,7 @@
      },
      {
       "ok": true,
-      "text": "Watched by GemRadar for 296.1h (needs 3h+)"
+      "text": "Watched by GemRadar for 296.2h (needs 3h+)"
      },
      {
       "ok": false,
@@ -25947,19 +26128,19 @@
      },
      {
       "ok": true,
-      "text": "Trading still active: last hour = 1.4x the 6h average"
+      "text": "Trading still active: last hour = 1.5x the 6h average"
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h -9%, 6h -10% (max +100% / +200%)"
+      "text": "Not spiking: 1h -3%, 6h -4% (max +100% / +200%)"
      },
      {
       "ok": true,
-      "text": "Liquidity -7% in 3h"
+      "text": "Liquidity -4% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap -13% in 3h"
+      "text": "Market cap -7% in 3h"
      },
      {
       "ok": true,
@@ -26001,7 +26182,7 @@
      },
      {
       "ok": true,
-      "text": "Not run up yet: 6h -10% (max +100%)"
+      "text": "Not run up yet: 6h -4% (max +100%)"
      },
      {
       "ok": true,
@@ -26009,22 +26190,22 @@
      },
      {
       "ok": true,
-      "text": "Market cap $210k (max $1.00M)"
+      "text": "Market cap $223k (max $1.00M)"
      },
      {
       "ok": true,
-      "text": "Liquidity -7% in 3h"
+      "text": "Liquidity -4% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap -13% in 3h"
+      "text": "Market cap -7% in 3h"
      }
     ],
     "project_gates": null,
     "early_gates": null,
     "quality": 0,
     "quality_why": [],
-    "buzz": 34,
+    "buzz": 38,
     "fresh_gates": null,
     "fresh_quality": null,
     "fresh_why": null,
@@ -26057,7 +26238,7 @@
      "rank": null,
      "first_seen_h": 295.8,
      "spotted_mcap": 567488.0,
-     "spotted_h": 295.7
+     "spotted_h": 295.8
     },
     "x": null,
     "biz": 0,
@@ -26068,7 +26249,7 @@
     "socials": {
      "x": "https://x.com/jambucke/status/2125808221059223731"
     },
-    "checked": 1796739755.198311
+    "checked": 1796739953.1092415
    },
    "now_mcap": 207200.0,
    "now_liq": 51097.04,
@@ -26378,7 +26559,7 @@
     "socials": {
      "x": "https://x.com/jackduval"
     },
-    "checked": 1796739780.0393074
+    "checked": 1796739966.6885839
    },
    "now_mcap": 6385.0,
    "now_liq": 5305.62,
@@ -26965,7 +27146,7 @@
      },
      {
       "ok": true,
-      "text": "Watched by GemRadar for 306.7h (needs 3h+)"
+      "text": "Watched by GemRadar for 306.8h (needs 3h+)"
      },
      {
       "ok": false,
@@ -27092,7 +27273,7 @@
      "telegram": "https://t.me/BeastGamesFans",
      "website": "https://www.worldchampions.fun/"
     },
-    "checked": 1796739780.041662
+    "checked": 1796739966.6911542
    },
    "now_mcap": 22339.0,
    "now_liq": 11762.18,
@@ -27306,12 +27487,12 @@
     "tech theme (launchpad, launch)"
    ],
    "now": {
-    "score": 28.4,
+    "score": 28.2,
     "parts": {
-     "traction": 4.7,
+     "traction": 4.6,
      "holders": 6.9,
      "social": 4.7,
-     "momentum": 2.7,
+     "momentum": 2.6,
      "fomo": 3.4,
      "staying": 10.0,
      "upside": 5
@@ -27319,16 +27500,16 @@
     "why": [
      "4 FOMO traders hold it",
      "X 3,585 followers",
-     "4,910 holders"
+     "4,907 holders"
     ],
     "safety": {
-     "top10_pct": 26.07,
+     "top10_pct": 27.74,
      "max_holder_pct": 5.25,
      "creator_pct": 0.0,
      "insider_pct": 5.34,
      "insider_networks": 33,
-     "cluster_pct": 5.13,
-     "holders": 4910,
+     "cluster_pct": 3.87,
+     "holders": 4907,
      "mint_authority": false,
      "freeze_authority": false,
      "transfer_fee_pct": 0.0,
@@ -27342,7 +27523,7 @@
     "verified": true,
     "rejects": [],
     "warnings": [
-     "Top 10 wallets hold 26%",
+     "Top 10 wallets hold 28%",
      "Linked insider wallets hold 5%"
     ],
     "gates": [
@@ -27352,7 +27533,7 @@
      },
      {
       "ok": true,
-      "text": "Watched by GemRadar for 401.4h (needs 3h+)"
+      "text": "Watched by GemRadar for 401.5h (needs 3h+)"
      },
      {
       "ok": false,
@@ -27360,11 +27541,11 @@
      },
      {
       "ok": true,
-      "text": "Trading still active: last hour = 1.1x the 6h average"
+      "text": "Trading still active: last hour = 1.0x the 6h average"
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h -6%, 6h +8% (max +100% / +200%)"
+      "text": "Not spiking: 1h -5%, 6h +8% (max +100% / +200%)"
      },
      {
       "ok": true,
@@ -27452,7 +27633,7 @@
      },
      {
       "ok": true,
-      "text": "Before the spike: 1h -6%, 6h +8% (max +60% / +100%)"
+      "text": "Before the spike: 1h -5%, 6h +8% (max +60% / +100%)"
      },
      {
       "ok": true,
@@ -27478,7 +27659,7 @@
      },
      {
       "ok": false,
-      "text": "Clean wallets: top10 26%, dev 0.0%, bundles/clusters 5% (max 25/3/8%)"
+      "text": "Clean wallets: top10 28%, dev 0.0%, bundles/clusters 5% (max 25/3/8%)"
      },
      {
       "ok": false,
@@ -27486,11 +27667,11 @@
      },
      {
       "ok": false,
-      "text": "Organic demand: ~6 buyers in 1h, 0.5x more buys than sells (needs 100+ buyers, 1-3x)"
+      "text": "Organic demand: ~5 buyers in 1h, 0.6x more buys than sells (needs 100+ buyers, 1-3x)"
      },
      {
       "ok": false,
-      "text": "Holding its gains: watched 24086 min, 97% below peak, 1h -6% (needs 30+ min, max 30% below, max +150%)"
+      "text": "Holding its gains: watched 24090 min, 97% below peak, 1h -5% (needs 30+ min, max 30% below, max +150%)"
      },
      {
       "ok": true,
@@ -27505,7 +27686,7 @@
      "on CoinGecko",
      "tech theme (launchpad, launch)"
     ],
-    "buzz": 23,
+    "buzz": 22,
     "fresh_gates": null,
     "fresh_quality": null,
     "fresh_why": null,
@@ -27536,7 +27717,7 @@
      "rank": null,
      "first_seen_h": 0.0,
      "spotted_mcap": 283408.0,
-     "spotted_h": 375.8
+     "spotted_h": 375.9
     },
     "x": {
      "followers": 3585,
@@ -27552,7 +27733,7 @@
      "x": "https://x.com/Sidoorxyz",
      "website": "https://www.sidoor.xyz/"
     },
-    "checked": 1796739755.2624097
+    "checked": 1796739953.1824982
    },
    "now_mcap": 40796.0,
    "now_liq": 14776.27,
@@ -27796,7 +27977,7 @@
      },
      {
       "ok": true,
-      "text": "Watched by GemRadar for 54.5h (needs 3h+)"
+      "text": "Watched by GemRadar for 54.6h (needs 3h+)"
      },
      {
       "ok": true,
@@ -27852,7 +28033,7 @@
      "x": "https://x.com/DXMSOLANA",
      "website": "https://ddanmouidadandndo9o833oi3dhddddddddddddnsm9sduij.xyz/"
     },
-    "checked": 1796739780.0419004
+    "checked": 1796739966.691399
    },
    "now_mcap": 1133.0,
    "now_liq": 1204.98,
@@ -28105,20 +28286,20 @@
    },
    "peak_mcap": 158058.0,
    "now": {
-    "score": 45.8,
+    "score": 45.5,
     "parts": {
      "traction": 7.7,
      "holders": 7.8,
      "social": 3.4,
      "momentum": 5.7,
      "fomo": 2.9,
-     "staying": 13.3,
+     "staying": 13.0,
      "upside": 5
     },
     "why": [
-     "market cap +42% in 6h",
+     "market cap +43% in 6h",
      "3 FOMO traders hold it",
-     "buyers dominate (1.7x more buys)",
+     "buyers dominate (1.6x more buys)",
      "1 mentions on 4chan /biz/",
      "2,477 holders"
     ],
@@ -28150,7 +28331,7 @@
      },
      {
       "ok": true,
-      "text": "Watched by GemRadar for 332.6h (needs 3h+)"
+      "text": "Watched by GemRadar for 332.7h (needs 3h+)"
      },
      {
       "ok": false,
@@ -28162,15 +28343,15 @@
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h +27%, 6h +42% (max +100% / +200%)"
+      "text": "Not spiking: 1h +27%, 6h +43% (max +100% / +200%)"
      },
      {
       "ok": true,
-      "text": "Liquidity +19% in 3h"
+      "text": "Liquidity +16% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap +38% in 3h"
+      "text": "Market cap +33% in 3h"
      },
      {
       "ok": true,
@@ -28212,7 +28393,7 @@
      },
      {
       "ok": true,
-      "text": "Not run up yet: 6h +42% (max +100%)"
+      "text": "Not run up yet: 6h +43% (max +100%)"
      },
      {
       "ok": true,
@@ -28224,11 +28405,11 @@
      },
      {
       "ok": true,
-      "text": "Liquidity +19% in 3h"
+      "text": "Liquidity +16% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap +38% in 3h"
+      "text": "Market cap +33% in 3h"
      }
     ],
     "project_gates": [
@@ -28250,7 +28431,7 @@
      },
      {
       "ok": true,
-      "text": "Before the spike: 1h +27%, 6h +42% (max +60% / +100%)"
+      "text": "Before the spike: 1h +27%, 6h +43% (max +60% / +100%)"
      },
      {
       "ok": true,
@@ -28258,11 +28439,11 @@
      },
      {
       "ok": true,
-      "text": "Liquidity +19% in 3h"
+      "text": "Liquidity +16% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap +38% in 3h"
+      "text": "Market cap +33% in 3h"
      }
     ],
     "early_gates": [
@@ -28284,11 +28465,11 @@
      },
      {
       "ok": false,
-      "text": "Organic demand: ~15 buyers in 1h, 1.7x more buys than sells (needs 100+ buyers, 1-3x)"
+      "text": "Organic demand: ~15 buyers in 1h, 1.6x more buys than sells (needs 100+ buyers, 1-3x)"
      },
      {
       "ok": false,
-      "text": "Holding its gains: watched 19958 min, 87% below peak, 1h +27% (needs 30+ min, max 30% below, max +150%)"
+      "text": "Holding its gains: watched 19961 min, 87% below peak, 1h +27% (needs 30+ min, max 30% below, max +150%)"
      },
      {
       "ok": true,
@@ -28343,7 +28524,7 @@
      "x": "https://x.com/TRobinsonNewEra/status/2125278715114324278?a=Ld2JJz1AtTfXUcKx6dA&s=20",
      "website": "https://christbackintochristmas.com/"
     },
-    "checked": 1796739751.2668304
+    "checked": 1796739953.0862005
    }
   },
   {
@@ -28826,18 +29007,18 @@
     "new chain (robinhood)"
    ],
    "now": {
-    "score": 37.3,
+    "score": 37.0,
     "parts": {
      "traction": 5.6,
      "holders": 8.1,
      "social": 4.2,
-     "momentum": 2.6,
+     "momentum": 2.4,
      "fomo": 1.4,
-     "staying": 10.4,
+     "staying": 10.3,
      "upside": 5
     },
     "why": [
-     "buyers dominate (1.5x more buys)",
+     "buyers dominate (1.2x more buys)",
      "1,506 holders"
     ],
     "safety": {
@@ -28892,7 +29073,7 @@
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h -2%, 6h -18% (max +100% / +200%)"
+      "text": "Not spiking: 1h -3%, 6h -19% (max +100% / +200%)"
      },
      {
       "ok": true,
@@ -28900,7 +29081,7 @@
      },
      {
       "ok": true,
-      "text": "Market cap +3% in 3h"
+      "text": "Market cap +2% in 3h"
      },
      {
       "ok": true,
@@ -28942,7 +29123,7 @@
      },
      {
       "ok": true,
-      "text": "Not run up yet: 6h -18% (max +100%)"
+      "text": "Not run up yet: 6h -19% (max +100%)"
      },
      {
       "ok": false,
@@ -28950,7 +29131,7 @@
      },
      {
       "ok": true,
-      "text": "Market cap $231k (max $1.00M)"
+      "text": "Market cap $229k (max $1.00M)"
      },
      {
       "ok": true,
@@ -28958,7 +29139,7 @@
      },
      {
       "ok": true,
-      "text": "Market cap +3% in 3h"
+      "text": "Market cap +2% in 3h"
      }
     ],
     "project_gates": [
@@ -28972,7 +29153,7 @@
      },
      {
       "ok": true,
-      "text": "Market cap $231k (max $1.50M)"
+      "text": "Market cap $229k (max $1.50M)"
      },
      {
       "ok": true,
@@ -28980,11 +29161,11 @@
      },
      {
       "ok": true,
-      "text": "Before the spike: 1h -2%, 6h -18% (max +60% / +100%)"
+      "text": "Before the spike: 1h -3%, 6h -19% (max +60% / +100%)"
      },
      {
       "ok": false,
-      "text": "Recovering: +11% from its 24h low $209k (needs +15%)"
+      "text": "Recovering: +10% from its 24h low $209k (needs +15%)"
      },
      {
       "ok": true,
@@ -28992,7 +29173,7 @@
      },
      {
       "ok": true,
-      "text": "Market cap +3% in 3h"
+      "text": "Market cap +2% in 3h"
      }
     ],
     "early_gates": [
@@ -29014,15 +29195,15 @@
      },
      {
       "ok": false,
-      "text": "Organic demand: ~3 buyers in 1h, 1.5x more buys than sells (needs 100+ buyers, 1-3x)"
+      "text": "Organic demand: ~3 buyers in 1h, 1.2x more buys than sells (needs 100+ buyers, 1-3x)"
      },
      {
       "ok": false,
-      "text": "Holding its gains: watched 20387 min, 93% below peak, 1h -2% (needs 30+ min, max 30% below, max +150%)"
+      "text": "Holding its gains: watched 20390 min, 93% below peak, 1h -3% (needs 30+ min, max 30% below, max +150%)"
      },
      {
       "ok": true,
-      "text": "Market cap $231k (max $5.00M)"
+      "text": "Market cap $229k (max $5.00M)"
      }
     ],
     "quality": 10.5,
@@ -29034,7 +29215,7 @@
      "tech theme (pay, ai, agent)",
      "new chain (robinhood)"
     ],
-    "buzz": 25,
+    "buzz": 21,
     "fresh_gates": null,
     "fresh_quality": null,
     "fresh_why": null,
@@ -29067,7 +29248,7 @@
      "rank": null,
      "first_seen_h": 329.1,
      "spotted_mcap": 890605.0,
-     "spotted_h": 329.0
+     "spotted_h": 329.1
     },
     "x": {
      "followers": 1715,
@@ -29083,7 +29264,7 @@
      "x": "https://x.com/texelrun",
      "website": "https://texel.run/"
     },
-    "checked": 1796739755.247412
+    "checked": 1796739953.1667843
    },
    "now_mcap": 230972.0,
    "now_liq": 35048.07,
@@ -29317,21 +29498,21 @@
    },
    "peak_mcap": 240333.0,
    "now": {
-    "score": 36.4,
+    "score": 36.2,
     "parts": {
      "traction": 8.2,
      "holders": 6.9,
      "social": 1.9,
-     "momentum": 4.2,
+     "momentum": 4.1,
      "fomo": 2.9,
-     "staying": 16.3,
+     "staying": 16.2,
      "upside": 5
     },
     "why": [
-     "market cap +78% in 6h",
+     "market cap +76% in 6h",
      "holders +7% in 3h",
      "3 FOMO traders hold it",
-     "buyers dominate (1.2x more buys)",
+     "buyers dominate (1.1x more buys)",
      "2,480 holders"
     ],
     "safety": {
@@ -29365,7 +29546,7 @@
      },
      {
       "ok": true,
-      "text": "Watched by GemRadar for 350.6h (needs 3h+)"
+      "text": "Watched by GemRadar for 350.7h (needs 3h+)"
      },
      {
       "ok": false,
@@ -29377,7 +29558,7 @@
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h +4%, 6h +78% (max +100% / +200%)"
+      "text": "Not spiking: 1h +3%, 6h +76% (max +100% / +200%)"
      },
      {
       "ok": true,
@@ -29385,7 +29566,7 @@
      },
      {
       "ok": true,
-      "text": "Market cap +15% in 3h"
+      "text": "Market cap +14% in 3h"
      },
      {
       "ok": true,
@@ -29427,7 +29608,7 @@
      },
      {
       "ok": true,
-      "text": "Not run up yet: 6h +78% (max +100%)"
+      "text": "Not run up yet: 6h +76% (max +100%)"
      },
      {
       "ok": false,
@@ -29435,7 +29616,7 @@
      },
      {
       "ok": true,
-      "text": "Market cap $54k (max $1.00M)"
+      "text": "Market cap $53k (max $1.00M)"
      },
      {
       "ok": true,
@@ -29443,7 +29624,7 @@
      },
      {
       "ok": true,
-      "text": "Market cap +15% in 3h"
+      "text": "Market cap +14% in 3h"
      }
     ],
     "project_gates": [
@@ -29457,7 +29638,7 @@
      },
      {
       "ok": true,
-      "text": "Market cap $54k (max $1.50M)"
+      "text": "Market cap $53k (max $1.50M)"
      },
      {
       "ok": true,
@@ -29465,11 +29646,11 @@
      },
      {
       "ok": true,
-      "text": "Before the spike: 1h +4%, 6h +78% (max +60% / +100%)"
+      "text": "Before the spike: 1h +3%, 6h +76% (max +60% / +100%)"
      },
      {
       "ok": true,
-      "text": "Recovering: +124% from its 24h low $24k (needs +15%)"
+      "text": "Recovering: +123% from its 24h low $24k (needs +15%)"
      },
      {
       "ok": true,
@@ -29477,7 +29658,7 @@
      },
      {
       "ok": true,
-      "text": "Market cap +15% in 3h"
+      "text": "Market cap +14% in 3h"
      }
     ],
     "early_gates": [
@@ -29499,15 +29680,15 @@
      },
      {
       "ok": false,
-      "text": "Organic demand: ~9 buyers in 1h, 1.2x more buys than sells (needs 100+ buyers, 1-3x)"
+      "text": "Organic demand: ~9 buyers in 1h, 1.1x more buys than sells (needs 100+ buyers, 1-3x)"
      },
      {
       "ok": false,
-      "text": "Holding its gains: watched 21038 min, 80% below peak, 1h +4% (needs 30+ min, max 30% below, max +150%)"
+      "text": "Holding its gains: watched 21042 min, 80% below peak, 1h +3% (needs 30+ min, max 30% below, max +150%)"
      },
      {
       "ok": true,
-      "text": "Market cap $54k (max $5.00M)"
+      "text": "Market cap $53k (max $5.00M)"
      }
     ],
     "quality": 1.0,
@@ -29515,7 +29696,7 @@
      "website",
      "GeckoTerminal score 38"
     ],
-    "buzz": 13,
+    "buzz": 12,
     "fresh_gates": null,
     "fresh_quality": null,
     "fresh_why": null,
@@ -29544,7 +29725,7 @@
      "good_holders": [],
      "graduated": false,
      "rank": null,
-     "first_seen_h": 143.4,
+     "first_seen_h": 143.5,
      "spotted_mcap": 33080.0,
      "spotted_h": 350.2
     },
@@ -29557,7 +29738,7 @@
     "socials": {
      "x": "https://x.com/MogmasSolana"
     },
-    "checked": 1796739751.271676
+    "checked": 1796739953.0913022
    }
   },
   {
@@ -29758,7 +29939,7 @@
    "quality": 0,
    "quality_why": [],
    "now": {
-    "score": 37.6,
+    "score": 31.6,
     "parts": {
      "traction": 6.8,
      "holders": 8.2,
@@ -29771,7 +29952,7 @@
     "why": [
      "3 FOMO traders hold it",
      "buyers dominate (1.9x more buys)",
-     "13,702 holders"
+     "13,601 holders"
     ],
     "safety": {
      "top10_pct": 23.47,
@@ -29779,8 +29960,8 @@
      "creator_pct": 0.0,
      "insider_pct": 6.37,
      "insider_networks": 64,
-     "cluster_pct": 6.68,
-     "holders": 13702,
+     "cluster_pct": 9.94,
+     "holders": 13601,
      "mint_authority": false,
      "freeze_authority": false,
      "transfer_fee_pct": 0.0,
@@ -29794,7 +29975,8 @@
     "verified": true,
     "rejects": [],
     "warnings": [
-     "Linked insider wallets hold 6%"
+     "Linked insider wallets hold 6%",
+     "Same-size wallets hold 10% (possible bundle)"
     ],
     "gates": [
      {
@@ -29827,7 +30009,7 @@
      },
      {
       "ok": true,
-      "text": "Holders -0% in 3h"
+      "text": "Holders -1% in 3h"
      }
     ],
     "fast_gates": [
@@ -29919,7 +30101,7 @@
      "rank": null,
      "first_seen_h": 0.0,
      "spotted_mcap": 268325.0,
-     "spotted_h": 350.0
+     "spotted_h": 350.1
     },
     "x": null,
     "biz": 0,
@@ -29932,7 +30114,7 @@
      "instagram": "https://www.instagram.com/jimmyrustlessol?avpt=aHJuaWR2Mm8wajFl",
      "website": "https://jimmyrustles.net/"
     },
-    "checked": 1796739755.2032902
+    "checked": 1796739953.1245046
    },
    "now_mcap": 118807.0,
    "now_liq": 32678.64,
@@ -30276,7 +30458,7 @@
      "x": "https://x.com/runmothai/",
      "website": "https://runmoth.ai/"
     },
-    "checked": 1796739780.0442264
+    "checked": 1796739966.6939447
    }
   },
   {
@@ -31094,7 +31276,7 @@
      },
      {
       "ok": true,
-      "text": "Watched by GemRadar for 357.4h (needs 3h+)"
+      "text": "Watched by GemRadar for 357.5h (needs 3h+)"
      },
      {
       "ok": true,
@@ -31110,11 +31292,11 @@
      },
      {
       "ok": true,
-      "text": "Liquidity +4% in 3h"
+      "text": "Liquidity +5% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap +8% in 3h"
+      "text": "Market cap +10% in 3h"
      },
      {
       "ok": true,
@@ -31146,7 +31328,7 @@
      "x": "https://x.com/SigilVault",
      "website": "https://sigilvault.fun/"
     },
-    "checked": 1796739780.046557
+    "checked": 1796739966.6964762
    },
    "now_mcap": 101536.0,
    "now_liq": 23665.67,
@@ -31389,7 +31571,7 @@
      },
      {
       "ok": true,
-      "text": "Watched by GemRadar for 373.5h (needs 3h+)"
+      "text": "Watched by GemRadar for 373.6h (needs 3h+)"
      },
      {
       "ok": false,
@@ -31446,7 +31628,7 @@
      "telegram": "https://t.me/theflockchannel",
      "website": "https://www.justanothersheep.com/"
     },
-    "checked": 1796739780.0488942
+    "checked": 1796739966.6990712
    },
    "now_mcap": 15465.0,
    "now_liq": 7337.12,
@@ -31814,7 +31996,7 @@
      "telegram": "https://t.me/AntNestWars",
      "website": "https://antnestwars.com"
     },
-    "checked": 1796739780.0489874
+    "checked": 1796739966.699162
    },
    "now_mcap": 48654.0,
    "now_liq": 27838.41,
@@ -32024,12 +32206,12 @@
    "quality": 0,
    "quality_why": [],
    "now": {
-    "score": 43.1,
+    "score": 43.3,
     "parts": {
      "traction": 5.7,
      "holders": 9.5,
      "social": 4.9,
-     "momentum": 2.9,
+     "momentum": 3.1,
      "fomo": 4.6,
      "staying": 12.0,
      "upside": 3.5
@@ -32037,7 +32219,7 @@
     "why": [
      "$69k liquidity",
      "8 FOMO traders hold it",
-     "buyers dominate (1.2x more buys)",
+     "buyers dominate (1.4x more buys)",
      "X 4,755 followers",
      "3,415 holders"
     ],
@@ -32166,7 +32348,7 @@
     "early_gates": null,
     "quality": 0,
     "quality_why": [],
-    "buzz": 28,
+    "buzz": 31,
     "fresh_gates": null,
     "fresh_quality": null,
     "fresh_why": null,
@@ -32223,7 +32405,7 @@
      "discord": "https://discord.gg/VxYx9XSBrM",
      "website": "https://tacit.finance/"
     },
-    "checked": 1796739780.0492969
+    "checked": 1796739966.6994708
    },
    "now_mcap": 4212948.0,
    "now_liq": 68786.59,
@@ -33643,12 +33825,12 @@
     "GeckoTerminal score 30"
    ],
    "now": {
-    "score": 49.3,
+    "score": 49.2,
     "parts": {
      "traction": 7.5,
      "holders": 9.3,
      "social": 2.9,
-     "momentum": 3.0,
+     "momentum": 2.9,
      "fomo": 7.0,
      "staying": 14.6,
      "upside": 5
@@ -33701,7 +33883,7 @@
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h +5%, 6h +3% (max +100% / +200%)"
+      "text": "Not spiking: 1h +1%, 6h +6% (max +100% / +200%)"
      },
      {
       "ok": true,
@@ -33747,11 +33929,11 @@
      },
      {
       "ok": false,
-      "text": "Not too late: FOMO traders spotted it at $33k, now 15.3x (max 2.5x)"
+      "text": "Not too late: FOMO traders spotted it at $33k, now 15.2x (max 2.5x)"
      },
      {
       "ok": true,
-      "text": "Not run up yet: 6h +3% (max +100%)"
+      "text": "Not run up yet: 6h +6% (max +100%)"
      },
      {
       "ok": false,
@@ -33759,7 +33941,7 @@
      },
      {
       "ok": true,
-      "text": "Market cap $508k (max $1.00M)"
+      "text": "Market cap $507k (max $1.00M)"
      },
      {
       "ok": true,
@@ -33781,7 +33963,7 @@
      },
      {
       "ok": true,
-      "text": "Market cap $508k (max $1.50M)"
+      "text": "Market cap $507k (max $1.50M)"
      },
      {
       "ok": true,
@@ -33789,11 +33971,11 @@
      },
      {
       "ok": true,
-      "text": "Before the spike: 1h +5%, 6h +3% (max +60% / +100%)"
+      "text": "Before the spike: 1h +1%, 6h +6% (max +60% / +100%)"
      },
      {
       "ok": true,
-      "text": "Recovering: +60% from its 24h low $318k (needs +15%)"
+      "text": "Recovering: +59% from its 24h low $318k (needs +15%)"
      },
      {
       "ok": true,
@@ -33823,15 +34005,15 @@
      },
      {
       "ok": false,
-      "text": "Organic demand: ~26 buyers in 1h, 1.3x more buys than sells (needs 100+ buyers, 1-3x)"
+      "text": "Organic demand: ~27 buyers in 1h, 1.3x more buys than sells (needs 100+ buyers, 1-3x)"
      },
      {
       "ok": true,
-      "text": "Holding its gains: watched 26070 min, 7% below peak, 1h +5% (needs 30+ min, max 30% below, max +150%)"
+      "text": "Holding its gains: watched 26073 min, 7% below peak, 1h +1% (needs 30+ min, max 30% below, max +150%)"
      },
      {
       "ok": true,
-      "text": "Market cap $508k (max $5.00M)"
+      "text": "Market cap $507k (max $5.00M)"
      }
     ],
     "quality": 1.0,
@@ -33839,7 +34021,7 @@
      "website",
      "GeckoTerminal score 27"
     ],
-    "buzz": 15,
+    "buzz": 16,
     "fresh_gates": null,
     "fresh_quality": null,
     "fresh_why": null,
@@ -33884,7 +34066,7 @@
      "x": "https://x.com/Gambla100x/status/2120894198790729749?a=XqaW1Tz7ZEHog3XRYj8&s=20",
      "website": "https://www.amctheatres.com/movies/avengers-doomsday-70533"
     },
-    "checked": 1796739751.281475
+    "checked": 1796739953.1013339
    },
    "now_mcap": 509132.0,
    "now_liq": 66053.61,
@@ -34130,14 +34312,14 @@
     "new chain (robinhood)"
    ],
    "now": {
-    "score": 37.5,
+    "score": 37.4,
     "parts": {
      "traction": 4.6,
      "holders": 9.5,
      "social": 3.4,
      "momentum": 3.7,
      "fomo": 1.4,
-     "staying": 9.9,
+     "staying": 9.8,
      "upside": 5
     },
     "why": [
@@ -34197,11 +34379,11 @@
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h +7%, 6h +4% (max +100% / +200%)"
+      "text": "Not spiking: 1h +6%, 6h +4% (max +100% / +200%)"
      },
      {
       "ok": true,
-      "text": "Liquidity +1% in 3h"
+      "text": "Liquidity +0% in 3h"
      },
      {
       "ok": true,
@@ -34259,7 +34441,7 @@
      },
      {
       "ok": true,
-      "text": "Liquidity +1% in 3h"
+      "text": "Liquidity +0% in 3h"
      },
      {
       "ok": true,
@@ -34285,7 +34467,7 @@
      },
      {
       "ok": true,
-      "text": "Before the spike: 1h +7%, 6h +4% (max +60% / +100%)"
+      "text": "Before the spike: 1h +6%, 6h +4% (max +60% / +100%)"
      },
      {
       "ok": false,
@@ -34293,7 +34475,7 @@
      },
      {
       "ok": true,
-      "text": "Liquidity +1% in 3h"
+      "text": "Liquidity +0% in 3h"
      },
      {
       "ok": true,
@@ -34319,11 +34501,11 @@
      },
      {
       "ok": false,
-      "text": "Organic demand: ~6 buyers in 1h, 12.0x more buys than sells (needs 100+ buyers, 1-3x)"
+      "text": "Organic demand: ~4 buyers in 1h, 9.0x more buys than sells (needs 100+ buyers, 1-3x)"
      },
      {
       "ok": false,
-      "text": "Holding its gains: watched 43488 min, 82% below peak, 1h +7% (needs 30+ min, max 30% below, max +150%)"
+      "text": "Holding its gains: watched 43491 min, 82% below peak, 1h +6% (needs 30+ min, max 30% below, max +150%)"
      },
      {
       "ok": true,
@@ -34368,9 +34550,9 @@
      "good_holders": [],
      "graduated": false,
      "rank": null,
-     "first_seen_h": 734.2,
+     "first_seen_h": 734.3,
      "spotted_mcap": 1595667.0,
-     "spotted_h": 691.1
+     "spotted_h": 691.2
     },
     "x": null,
     "biz": 1,
@@ -34382,7 +34564,7 @@
      "x": "https://x.com/forevercultfund",
      "website": "https://enterforever.com/"
     },
-    "checked": 1796739780.0518098
+    "checked": 1796739966.7021165
    },
    "now_mcap": 350071.0,
    "now_liq": 140137.2,
@@ -34587,17 +34769,18 @@
     "GeckoTerminal score 37"
    ],
    "now": {
-    "score": 32.3,
+    "score": 32.8,
     "parts": {
-     "traction": 5.7,
+     "traction": 5.8,
      "holders": 8.2,
      "social": 6.1,
-     "momentum": 3.0,
+     "momentum": 3.2,
      "fomo": 2.3,
-     "staying": 10.0,
+     "staying": 10.2,
      "upside": 5
     },
     "why": [
+     "$50k liquidity",
      "2 FOMO traders hold it",
      "community takeover",
      "25,620 holders"
@@ -34640,19 +34823,19 @@
      },
      {
       "ok": true,
-      "text": "Trading still active: last hour = 1.5x the 6h average"
+      "text": "Trading still active: last hour = 1.7x the 6h average"
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h +1%, 6h +5% (max +100% / +200%)"
+      "text": "Not spiking: 1h +4%, 6h +9% (max +100% / +200%)"
      },
      {
       "ok": true,
-      "text": "Liquidity +1% in 3h"
+      "text": "Liquidity +2% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap +2% in 3h"
+      "text": "Market cap +5% in 3h"
      },
      {
       "ok": true,
@@ -34694,7 +34877,7 @@
      },
      {
       "ok": true,
-      "text": "Not run up yet: 6h +5% (max +100%)"
+      "text": "Not run up yet: 6h +9% (max +100%)"
      },
      {
       "ok": false,
@@ -34702,22 +34885,22 @@
      },
      {
       "ok": true,
-      "text": "Market cap $198k (max $1.00M)"
+      "text": "Market cap $203k (max $1.00M)"
      },
      {
       "ok": true,
-      "text": "Liquidity +1% in 3h"
+      "text": "Liquidity +2% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap +2% in 3h"
+      "text": "Market cap +5% in 3h"
      }
     ],
     "project_gates": null,
     "early_gates": null,
     "quality": 0,
     "quality_why": [],
-    "buzz": 30,
+    "buzz": 31,
     "fresh_gates": null,
     "fresh_quality": null,
     "fresh_why": null,
@@ -34749,7 +34932,7 @@
      "good_holders": [],
      "graduated": false,
      "rank": null,
-     "first_seen_h": 448.7,
+     "first_seen_h": 448.8,
      "spotted_mcap": 488381.0,
      "spotted_h": 448.7
     },
@@ -34768,7 +34951,7 @@
      "telegram": "https://t.me/FIONA_CTO_Portal",
      "website": "https://fionaforever.live/"
     },
-    "checked": 1796739755.2057526
+    "checked": 1796739953.1220567
    },
    "now_mcap": 196003.0,
    "now_liq": 49431.49,
@@ -35417,7 +35600,7 @@
      "telegram": "https://t.me/sockneobank",
      "website": "https://www.thesocks.fun/"
     },
-    "checked": 1796739780.0542607
+    "checked": 1796739966.7046604
    },
    "now_mcap": 3963.0,
    "now_liq": 3890.91,
@@ -35638,16 +35821,16 @@
    "now": {
     "score": 42.6,
     "parts": {
-     "traction": 3.8,
+     "traction": 3.9,
      "holders": 8.2,
      "social": 4.6,
      "momentum": 3.7,
      "fomo": 10.0,
-     "staying": 11.8,
+     "staying": 11.7,
      "upside": 3.5
     },
     "why": [
-     "$119k liquidity",
+     "$118k liquidity",
      "3218 FOMO traders hold it",
      "top FOMO traders hold: Jeff___86",
      "#18 on FOMO trending",
@@ -35684,7 +35867,7 @@
      },
      {
       "ok": true,
-      "text": "Watched by GemRadar for 565.4h (needs 3h+)"
+      "text": "Watched by GemRadar for 565.5h (needs 3h+)"
      },
      {
       "ok": false,
@@ -35692,15 +35875,15 @@
      },
      {
       "ok": true,
-      "text": "Trading still active: last hour = 2.4x the 6h average"
+      "text": "Trading still active: last hour = 2.5x the 6h average"
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h +11%, 6h -0% (max +100% / +200%)"
+      "text": "Not spiking: 1h +10%, 6h -1% (max +100% / +200%)"
      },
      {
       "ok": true,
-      "text": "Liquidity +4% in 3h"
+      "text": "Liquidity +3% in 3h"
      },
      {
       "ok": true,
@@ -35746,7 +35929,7 @@
      },
      {
       "ok": true,
-      "text": "Not run up yet: 6h -0% (max +100%)"
+      "text": "Not run up yet: 6h -1% (max +100%)"
      },
      {
       "ok": false,
@@ -35754,11 +35937,11 @@
      },
      {
       "ok": false,
-      "text": "Market cap $1.57M (max $1.00M)"
+      "text": "Market cap $1.56M (max $1.00M)"
      },
      {
       "ok": true,
-      "text": "Liquidity +4% in 3h"
+      "text": "Liquidity +3% in 3h"
      },
      {
       "ok": true,
@@ -35769,7 +35952,7 @@
     "early_gates": null,
     "quality": 0,
     "quality_why": [],
-    "buzz": 38,
+    "buzz": 39,
     "fresh_gates": null,
     "fresh_quality": null,
     "fresh_why": null,
@@ -35809,9 +35992,9 @@
      ],
      "graduated": false,
      "rank": 18,
-     "first_seen_h": 544.1,
+     "first_seen_h": 544.2,
      "spotted_mcap": 255864.0,
-     "spotted_h": 555.8
+     "spotted_h": 555.9
     },
     "x": {
      "followers": 3114,
@@ -35827,7 +36010,7 @@
      "x": "https://x.com/ringssol",
      "website": "https://rings.run/"
     },
-    "checked": 1796739755.2548504
+    "checked": 1796739953.1747282
    },
    "now_mcap": 1579132.0,
    "now_liq": 118910.56,
@@ -36051,12 +36234,12 @@
     "tech theme (chain)"
    ],
    "now": {
-    "score": 34.5,
+    "score": 34.3,
     "parts": {
      "traction": 5.1,
      "holders": 7.5,
      "social": 3.8,
-     "momentum": 2.7,
+     "momentum": 2.5,
      "fomo": 3.4,
      "staying": 10.0,
      "upside": 5
@@ -36108,12 +36291,12 @@
       "text": "80% below its peak (max 45%)"
      },
      {
-      "ok": true,
-      "text": "Trading still active: last hour = 1.3x the 6h average"
+      "ok": false,
+      "text": "Trading still active: last hour = 0.4x the 6h average"
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h -1%, 6h +5% (max +100% / +200%)"
+      "text": "Not spiking: 1h -0%, 6h +5% (max +100% / +200%)"
      },
      {
       "ok": true,
@@ -36201,7 +36384,7 @@
      },
      {
       "ok": true,
-      "text": "Before the spike: 1h -1%, 6h +5% (max +60% / +100%)"
+      "text": "Before the spike: 1h -0%, 6h +5% (max +60% / +100%)"
      },
      {
       "ok": true,
@@ -36239,7 +36422,7 @@
      },
      {
       "ok": false,
-      "text": "Holding its gains: watched 31492 min, 80% below peak, 1h -1% (needs 30+ min, max 30% below, max +150%)"
+      "text": "Holding its gains: watched 31495 min, 80% below peak, 1h -0% (needs 30+ min, max 30% below, max +150%)"
      },
      {
       "ok": true,
@@ -36253,7 +36436,7 @@
      "on CoinGecko",
      "tech theme (chain)"
     ],
-    "buzz": 24,
+    "buzz": 18,
     "fresh_gates": null,
     "fresh_quality": null,
     "fresh_why": null,
@@ -36297,7 +36480,7 @@
      "telegram": "https://t.me/DoShiPepe",
      "website": "https://www.doshipepe.com/"
     },
-    "checked": 1796739755.2422936
+    "checked": 1796739953.1615362
    },
    "now_mcap": 229370.0,
    "now_liq": 43011.02,
@@ -37438,14 +37621,14 @@
    },
    "peak_mcap": 920639.0,
    "now": {
-    "score": 25.4,
+    "score": 27.3,
     "parts": {
-     "traction": 2.5,
+     "traction": 4.2,
      "holders": 7.2,
      "social": 3.8,
-     "momentum": 1.6,
+     "momentum": 1.7,
      "fomo": 0.0,
-     "staying": 11.3,
+     "staying": 11.4,
      "upside": 5
     },
     "why": [
@@ -37485,15 +37668,15 @@
      },
      {
       "ok": false,
-      "text": "80% below its peak (max 45%)"
+      "text": "79% below its peak (max 45%)"
      },
      {
       "ok": true,
-      "text": "Trading still active: last hour = 0.7x the 6h average"
+      "text": "Trading still active: last hour = 0.9x the 6h average"
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h -1%, 6h +0% (max +100% / +200%)"
+      "text": "Not spiking: 1h +0%, 6h +4% (max +100% / +200%)"
      },
      {
       "ok": true,
@@ -37501,7 +37684,7 @@
      },
      {
       "ok": true,
-      "text": "Market cap -8% in 3h"
+      "text": "Market cap -7% in 3h"
      },
      {
       "ok": true,
@@ -37516,7 +37699,7 @@
     "early_gates": null,
     "quality": 0,
     "quality_why": [],
-    "buzz": 0,
+    "buzz": 1,
     "fresh_gates": null,
     "fresh_quality": null,
     "fresh_why": null,
@@ -37534,7 +37717,7 @@
      "telegram": "https://t.me/UHI_Crypto",
      "website": "https://uhi.meme"
     },
-    "checked": 1796739780.0544987
+    "checked": 1796739966.704898
    }
   },
   {
@@ -38022,18 +38205,18 @@
    },
    "peak_mcap": 20524606.0,
    "now": {
-    "score": 45.1,
+    "score": 43.7,
     "parts": {
-     "traction": 6.6,
+     "traction": 5.1,
      "holders": 8.2,
      "social": 4.4,
-     "momentum": 2.6,
+     "momentum": 2.7,
      "fomo": 7.0,
      "staying": 11.3,
      "upside": 5
     },
     "why": [
-     "$133k liquidity",
+     "$132k liquidity",
      "31026 FOMO traders hold it",
      "#21 on FOMO trending",
      "X 2,180 followers",
@@ -38075,7 +38258,7 @@
      },
      {
       "ok": true,
-      "text": "Trading still active: last hour = 1.2x the 6h average"
+      "text": "Trading still active: last hour = 1.4x the 6h average"
      },
      {
       "ok": true,
@@ -38087,7 +38270,7 @@
      },
      {
       "ok": true,
-      "text": "Market cap +3% in 3h"
+      "text": "Market cap +2% in 3h"
      },
      {
       "ok": true,
@@ -38137,7 +38320,7 @@
      },
      {
       "ok": true,
-      "text": "Market cap $652k (max $1.00M)"
+      "text": "Market cap $648k (max $1.00M)"
      },
      {
       "ok": true,
@@ -38145,7 +38328,7 @@
      },
      {
       "ok": true,
-      "text": "Market cap +3% in 3h"
+      "text": "Market cap +2% in 3h"
      }
     ],
     "project_gates": [
@@ -38159,7 +38342,7 @@
      },
      {
       "ok": true,
-      "text": "Market cap $652k (max $1.50M)"
+      "text": "Market cap $648k (max $1.50M)"
      },
      {
       "ok": false,
@@ -38171,7 +38354,7 @@
      },
      {
       "ok": false,
-      "text": "Recovering: +12% from its 24h low $582k (needs +15%)"
+      "text": "Recovering: +11% from its 24h low $582k (needs +15%)"
      },
      {
       "ok": true,
@@ -38179,7 +38362,7 @@
      },
      {
       "ok": true,
-      "text": "Market cap +3% in 3h"
+      "text": "Market cap +2% in 3h"
      }
     ],
     "early_gates": [
@@ -38197,19 +38380,19 @@
      },
      {
       "ok": true,
-      "text": "Deep liquidity $133k = 20% of market cap (needs $40k and 5%)"
+      "text": "Deep liquidity $132k = 20% of market cap (needs $40k and 5%)"
      },
      {
       "ok": false,
-      "text": "Organic demand: ~11 buyers in 1h, 1.0x more buys than sells (needs 100+ buyers, 1-3x)"
+      "text": "Organic demand: ~12 buyers in 1h, 0.9x more buys than sells (needs 100+ buyers, 1-3x)"
      },
      {
       "ok": false,
-      "text": "Holding its gains: watched 28709 min, 97% below peak, 1h -3% (needs 30+ min, max 30% below, max +150%)"
+      "text": "Holding its gains: watched 28712 min, 97% below peak, 1h -3% (needs 30+ min, max 30% below, max +150%)"
      },
      {
       "ok": true,
-      "text": "Market cap $652k (max $5.00M)"
+      "text": "Market cap $648k (max $5.00M)"
      }
     ],
     "quality": 5.5,
@@ -38219,7 +38402,7 @@
      "GeckoTerminal score 61",
      "on CoinGecko"
     ],
-    "buzz": 23,
+    "buzz": 25,
     "fresh_gates": null,
     "fresh_quality": null,
     "fresh_why": null,
@@ -38252,7 +38435,7 @@
      "good_holders": [],
      "graduated": false,
      "rank": 21,
-     "first_seen_h": 478.6,
+     "first_seen_h": 478.7,
      "spotted_mcap": 792761.0,
      "spotted_h": 478.5
     },
@@ -38270,7 +38453,7 @@
      "x": "https://x.com/DCTY_VI",
      "website": "https://www.youtube.com/live/evqAGeUpeyg?t=13077s"
     },
-    "checked": 1796739780.0570548
+    "checked": 1796739966.7075236
    }
   },
   {
@@ -38500,7 +38683,7 @@
      },
      {
       "ok": true,
-      "text": "Watched by GemRadar for 484.8h (needs 3h+)"
+      "text": "Watched by GemRadar for 484.9h (needs 3h+)"
      },
      {
       "ok": false,
@@ -38551,7 +38734,7 @@
     "socials": {
      "x": "https://x.com/skrootimburg/status/2122960337423024174"
     },
-    "checked": 1796739780.0595162
+    "checked": 1796739966.7100859
    },
    "now_mcap": 2733.0,
    "now_liq": 3693.5,
@@ -38800,18 +38983,18 @@
    },
    "peak_mcap": 1686387.0,
    "now": {
-    "score": 30.5,
+    "score": 30.3,
     "parts": {
      "traction": 3.6,
      "holders": 8.2,
      "social": 5.2,
-     "momentum": 2.7,
+     "momentum": 2.6,
      "fomo": 1.4,
-     "staying": 12.4,
+     "staying": 12.3,
      "upside": 5
     },
     "why": [
-     "$70k liquidity",
+     "$69k liquidity",
      "16 FOMO trades on-chain",
      "12,527 holders"
     ],
@@ -38849,7 +39032,7 @@
      },
      {
       "ok": false,
-      "text": "84% below its peak (max 45%)"
+      "text": "85% below its peak (max 45%)"
      },
      {
       "ok": true,
@@ -38857,7 +39040,7 @@
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h -2%, 6h +13% (max +100% / +200%)"
+      "text": "Not spiking: 1h -1%, 6h +11% (max +100% / +200%)"
      },
      {
       "ok": true,
@@ -38865,7 +39048,7 @@
      },
      {
       "ok": true,
-      "text": "Market cap +2% in 3h"
+      "text": "Market cap +1% in 3h"
      },
      {
       "ok": true,
@@ -38887,7 +39070,7 @@
      },
      {
       "ok": false,
-      "text": "84% below its peak (max 45%)"
+      "text": "85% below its peak (max 45%)"
      }
     ],
     "tracked_gates": null,
@@ -38907,7 +39090,7 @@
      },
      {
       "ok": true,
-      "text": "Not run up yet: 6h +13% (max +100%)"
+      "text": "Not run up yet: 6h +11% (max +100%)"
      },
      {
       "ok": false,
@@ -38915,7 +39098,7 @@
      },
      {
       "ok": true,
-      "text": "Market cap $270k (max $1.00M)"
+      "text": "Market cap $267k (max $1.00M)"
      },
      {
       "ok": true,
@@ -38923,7 +39106,7 @@
      },
      {
       "ok": true,
-      "text": "Market cap +2% in 3h"
+      "text": "Market cap +1% in 3h"
      }
     ],
     "project_gates": null,
@@ -38979,7 +39162,7 @@
      "tiktok": "https://www.tiktok.com/@hogecoinofficial?_r=1&_t=ZP-9BgZyNd7wkx",
      "website": "https://hoge.horse/"
     },
-    "checked": 1796739755.2369857
+    "checked": 1796739953.1506517
    }
   },
   {
@@ -39832,7 +40015,7 @@
      },
      {
       "ok": true,
-      "text": "Watched by GemRadar for 516.1h (needs 3h+)"
+      "text": "Watched by GemRadar for 516.2h (needs 3h+)"
      },
      {
       "ok": false,
@@ -39885,7 +40068,7 @@
      "telegram": "https://t.me/solfrogecoin",
      "website": "https://solfrogecoin.org"
     },
-    "checked": 1796739780.0619767
+    "checked": 1796739966.7126536
    }
   },
   {
@@ -40465,7 +40648,7 @@
      },
      {
       "ok": true,
-      "text": "Watched by GemRadar for 579.8h (needs 3h+)"
+      "text": "Watched by GemRadar for 579.9h (needs 3h+)"
      },
      {
       "ok": false,
@@ -40473,11 +40656,11 @@
      },
      {
       "ok": false,
-      "text": "Trading still active: last hour = 0.1x the 6h average"
+      "text": "Trading still active: last hour = 0.0x the 6h average"
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h -2%, 6h -13% (max +100% / +200%)"
+      "text": "Not spiking: 1h -0%, 6h -13% (max +100% / +200%)"
      },
      {
       "ok": true,
@@ -40565,7 +40748,7 @@
      },
      {
       "ok": true,
-      "text": "Before the spike: 1h -2%, 6h -13% (max +60% / +100%)"
+      "text": "Before the spike: 1h -0%, 6h -13% (max +60% / +100%)"
      },
      {
       "ok": true,
@@ -40599,11 +40782,11 @@
      },
      {
       "ok": false,
-      "text": "Organic demand: ~0 buyers in 1h, 0.3x more buys than sells (needs 100+ buyers, 1-3x)"
+      "text": "Organic demand: ~0 buyers in 1h, 0.5x more buys than sells (needs 100+ buyers, 1-3x)"
      },
      {
       "ok": false,
-      "text": "Holding its gains: watched 34790 min, 94% below peak, 1h -2% (needs 30+ min, max 30% below, max +150%)"
+      "text": "Holding its gains: watched 34793 min, 94% below peak, 1h -0% (needs 30+ min, max 30% below, max +150%)"
      },
      {
       "ok": true,
@@ -40664,7 +40847,7 @@
      "x": "https://x.com/hwandotio",
      "website": "https://hwan.io/"
     },
-    "checked": 1796739755.2728174
+    "checked": 1796739953.193843
    }
   },
   {
@@ -40857,18 +41040,18 @@
    "quality": 0,
    "quality_why": [],
    "now": {
-    "score": 35.4,
+    "score": 35.6,
     "parts": {
      "traction": 3.7,
      "holders": 9.5,
      "social": 5.6,
-     "momentum": 2.4,
+     "momentum": 3.0,
      "fomo": 0.0,
-     "staying": 9.2,
+     "staying": 8.8,
      "upside": 5
     },
     "why": [
-     "$110k liquidity",
+     "$109k liquidity",
      "X 3,393 followers",
      "21,692 holders"
     ],
@@ -40912,27 +41095,27 @@
      },
      {
       "ok": true,
-      "text": "Watched by GemRadar for 652.4h (needs 3h+)"
+      "text": "Watched by GemRadar for 652.5h (needs 3h+)"
      },
      {
       "ok": false,
-      "text": "48% below its peak (max 45%)"
+      "text": "49% below its peak (max 45%)"
      },
      {
       "ok": true,
-      "text": "Trading still active: last hour = 0.8x the 6h average"
+      "text": "Trading still active: last hour = 2.1x the 6h average"
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h -0%, 6h -5% (max +100% / +200%)"
+      "text": "Not spiking: 1h -3%, 6h -7% (max +100% / +200%)"
      },
      {
       "ok": true,
-      "text": "Liquidity -3% in 3h"
+      "text": "Liquidity -4% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap -4% in 3h"
+      "text": "Market cap -7% in 3h"
      },
      {
       "ok": true,
@@ -40947,7 +41130,7 @@
     "early_gates": null,
     "quality": 0,
     "quality_why": [],
-    "buzz": 19,
+    "buzz": 35,
     "fresh_gates": null,
     "fresh_quality": null,
     "fresh_why": null,
@@ -40969,7 +41152,7 @@
      "telegram": "https://t.me/agc_coin",
      "website": "https://agcc.fun/"
     },
-    "checked": 1796739780.06222
+    "checked": 1796739966.7128944
    },
    "now_mcap": 376455.0,
    "now_liq": 110233.85,
@@ -41176,19 +41359,19 @@
    "quality": 0,
    "quality_why": [],
    "now": {
-    "score": 33.3,
+    "score": 32.7,
     "parts": {
-     "traction": 7.4,
+     "traction": 7.6,
      "holders": 8.2,
      "social": 6.0,
      "momentum": 3.0,
      "fomo": 4.1,
-     "staying": 11.6,
+     "staying": 10.8,
      "upside": 5
     },
     "why": [
      "6 FOMO traders hold it",
-     "buyers dominate (1.6x more buys)",
+     "buyers dominate (1.5x more buys)",
      "X 6,319 followers",
      "4,192 holders"
     ],
@@ -41223,27 +41406,27 @@
      },
      {
       "ok": true,
-      "text": "Watched by GemRadar for 554.3h (needs 3h+)"
+      "text": "Watched by GemRadar for 554.4h (needs 3h+)"
      },
      {
       "ok": false,
-      "text": "77% below its peak (max 45%)"
+      "text": "79% below its peak (max 45%)"
      },
      {
       "ok": true,
-      "text": "Trading still active: last hour = 1.0x the 6h average"
+      "text": "Trading still active: last hour = 1.2x the 6h average"
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h -2%, 6h +4% (max +100% / +200%)"
+      "text": "Not spiking: 1h -12%, 6h -4% (max +100% / +200%)"
      },
      {
       "ok": true,
-      "text": "Liquidity -3% in 3h"
+      "text": "Liquidity -7% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap -6% in 3h"
+      "text": "Market cap -13% in 3h"
      },
      {
       "ok": true,
@@ -41265,7 +41448,7 @@
      },
      {
       "ok": false,
-      "text": "77% below its peak (max 45%)"
+      "text": "79% below its peak (max 45%)"
      }
     ],
     "tracked_gates": null,
@@ -41285,7 +41468,7 @@
      },
      {
       "ok": true,
-      "text": "Not run up yet: 6h +4% (max +100%)"
+      "text": "Not run up yet: 6h -4% (max +100%)"
      },
      {
       "ok": false,
@@ -41293,22 +41476,22 @@
      },
      {
       "ok": true,
-      "text": "Market cap $134k (max $1.00M)"
+      "text": "Market cap $123k (max $1.00M)"
      },
      {
       "ok": true,
-      "text": "Liquidity -3% in 3h"
+      "text": "Liquidity -7% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap -6% in 3h"
+      "text": "Market cap -13% in 3h"
      }
     ],
     "project_gates": null,
     "early_gates": null,
     "quality": 0,
     "quality_why": [],
-    "buzz": 34,
+    "buzz": 35,
     "fresh_gates": null,
     "fresh_quality": null,
     "fresh_why": null,
@@ -41356,7 +41539,7 @@
      "telegram": "https://t.me/duhscatt",
      "website": "http://duhcat.xyz/"
     },
-    "checked": 1796739754.8526847
+    "checked": 1796739953.1145332
    },
    "now_mcap": 133570.0,
    "now_liq": 30152.94,
@@ -41608,14 +41791,14 @@
    },
    "peak_mcap": 511125.0,
    "now": {
-    "score": 19.1,
+    "score": 18.1,
     "parts": {
-     "traction": 2.8,
+     "traction": 2.6,
      "holders": 6.9,
      "social": 4.0,
-     "momentum": 3.2,
+     "momentum": 2.5,
      "fomo": 0.0,
-     "staying": 12.2,
+     "staying": 12.1,
      "upside": 5
     },
     "why": [
@@ -41661,19 +41844,19 @@
      },
      {
       "ok": true,
-      "text": "Trading still active: last hour = 1.8x the 6h average"
+      "text": "Trading still active: last hour = 0.9x the 6h average"
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h +3%, 6h +11% (max +100% / +200%)"
+      "text": "Not spiking: 1h -4%, 6h +11% (max +100% / +200%)"
      },
      {
       "ok": true,
-      "text": "Liquidity -1% in 3h"
+      "text": "Liquidity -2% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap -1% in 3h"
+      "text": "Market cap -3% in 3h"
      },
      {
       "ok": true,
@@ -41688,7 +41871,7 @@
     "early_gates": null,
     "quality": 0,
     "quality_why": [],
-    "buzz": 28,
+    "buzz": 17,
     "fresh_gates": null,
     "fresh_quality": null,
     "fresh_why": null,
@@ -41710,7 +41893,7 @@
      "tiktok": "https://www.tiktok.com/@justaber",
      "website": "https://x.com/thesecondber"
     },
-    "checked": 1796739780.0624506
+    "checked": 1796739966.7131228
    }
   },
   {
@@ -41986,7 +42169,7 @@
      "x": "https://x.com/QubitLabsPcl",
      "website": "https://qubitlabs.sh/"
     },
-    "checked": 1796739780.0648816
+    "checked": 1796739966.7156477
    },
    "now_mcap": 10466.0,
    "now_liq": 7440.53,
@@ -42238,7 +42421,7 @@
      },
      {
       "ok": true,
-      "text": "Watched by GemRadar for 555.1h (needs 3h+)"
+      "text": "Watched by GemRadar for 555.2h (needs 3h+)"
      },
      {
       "ok": false,
@@ -42291,7 +42474,7 @@
      "telegram": "https://t.me/FocoLoginBot",
      "website": "https://foco.family/"
     },
-    "checked": 1796739782.3023677
+    "checked": 1796739966.7181778
    },
    "now_mcap": 36092.0,
    "now_liq": 15100.03,
@@ -42704,7 +42887,7 @@
      "rank": null,
      "first_seen_h": 0.0,
      "spotted_mcap": 458969.0,
-     "spotted_h": 563.5
+     "spotted_h": 563.6
     },
     "x": {
      "followers": 1360,
@@ -42722,7 +42905,7 @@
      "discord": "https://discord.gg/hypegg",
      "website": "https://hype.gg/pro"
     },
-    "checked": 1796739782.3047576
+    "checked": 1796739966.7207456
    }
   },
   {
@@ -43001,11 +43184,11 @@
      },
      {
       "ok": true,
-      "text": "Trading still active: last hour = 4.2x the 6h average"
+      "text": "Trading still active: last hour = 4.8x the 6h average"
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h -9%, 6h -7% (max +100% / +200%)"
+      "text": "Not spiking: 1h -9%, 6h -10% (max +100% / +200%)"
      },
      {
       "ok": true,
@@ -43050,7 +43233,7 @@
      "telegram": "https://t.me/QHooks_Chat",
      "website": "https://qhooks.com/"
     },
-    "checked": 1796739782.6140397
+    "checked": 1796739966.723261
    }
   },
   {
@@ -43941,7 +44124,7 @@
     "cto": false,
     "boosts": 0,
     "socials": {},
-    "checked": 1796739782.6163917
+    "checked": 1796739966.7257695
    }
   },
   {
@@ -44219,7 +44402,7 @@
      },
      {
       "ok": true,
-      "text": "Watched by GemRadar for 645.4h (needs 3h+)"
+      "text": "Watched by GemRadar for 645.5h (needs 3h+)"
      },
      {
       "ok": false,
@@ -44329,7 +44512,7 @@
      "good_holders": [],
      "graduated": false,
      "rank": null,
-     "first_seen_h": 715.1
+     "first_seen_h": 715.2
     },
     "x": null,
     "biz": 0,
@@ -44343,7 +44526,7 @@
      "discord": "https://discord.gg/QgeEq2rSv7",
      "website": "https://www.fables.fi/markets"
     },
-    "checked": 1796739782.6187856
+    "checked": 1796739966.7283494
    }
   },
   {
@@ -44872,12 +45055,12 @@
    },
    "peak_mcap": 833506.0,
    "now": {
-    "score": 19.9,
+    "score": 20.0,
     "parts": {
      "traction": 3.8,
      "holders": 6.9,
      "social": 4.3,
-     "momentum": 2.3,
+     "momentum": 2.4,
      "fomo": 0.0,
      "staying": 9.6,
      "upside": 5
@@ -44925,11 +45108,11 @@
      },
      {
       "ok": false,
-      "text": "Trading still active: last hour = 0.0x the 6h average"
+      "text": "Trading still active: last hour = 0.1x the 6h average"
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h -0%, 6h -2% (max +100% / +200%)"
+      "text": "Not spiking: 1h -0%, 6h +2% (max +100% / +200%)"
      },
      {
       "ok": true,
@@ -44969,7 +45152,7 @@
      "x": "https://x.com/higherdotfun_",
      "website": "https://higher.fun/"
     },
-    "checked": 1796739782.621139
+    "checked": 1796739966.7308705
    }
   },
   {
@@ -45164,19 +45347,19 @@
     "on CoinGecko"
    ],
    "now": {
-    "score": 22.9,
+    "score": 23.4,
     "parts": {
      "traction": 5.7,
      "holders": 6.9,
      "social": 4.7,
-     "momentum": 2.8,
+     "momentum": 3.2,
      "fomo": 0.0,
-     "staying": 11.8,
+     "staying": 11.9,
      "upside": 5
     },
     "why": [
      "$51k liquidity",
-     "buyers dominate (1.3x more buys)",
+     "buyers dominate (2.0x more buys)",
      "X 3,916 followers",
      "13,463 holders"
     ],
@@ -45219,19 +45402,19 @@
      },
      {
       "ok": false,
-      "text": "Trading still active: last hour = 0.4x the 6h average"
+      "text": "Trading still active: last hour = 0.3x the 6h average"
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h -2%, 6h +6% (max +100% / +200%)"
+      "text": "Not spiking: 1h +1%, 6h +6% (max +100% / +200%)"
      },
      {
       "ok": true,
-      "text": "Liquidity -1% in 3h"
+      "text": "Liquidity -0% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap -2% in 3h"
+      "text": "Market cap +1% in 3h"
      },
      {
       "ok": true,
@@ -45246,7 +45429,7 @@
     "early_gates": null,
     "quality": 0,
     "quality_why": [],
-    "buzz": 24,
+    "buzz": 34,
     "fresh_gates": null,
     "fresh_quality": null,
     "fresh_why": null,
@@ -45267,7 +45450,7 @@
      "x": "https://x.com/pawsatyoumeme",
      "website": "https://pawsatyoumeme.com/"
     },
-    "checked": 1796739782.6234775
+    "checked": 1796739966.7333791
    },
    "now_mcap": 271472.0,
    "now_liq": 51621.18,
@@ -45517,14 +45700,14 @@
    },
    "peak_mcap": 157180.0,
    "now": {
-    "score": 35.5,
+    "score": 35.6,
     "parts": {
      "traction": 4.3,
      "holders": 8.2,
      "social": 6.4,
-     "momentum": 1.9,
+     "momentum": 2.1,
      "fomo": 0.0,
-     "staying": 9.7,
+     "staying": 9.6,
      "upside": 5
     },
     "why": [
@@ -45571,7 +45754,7 @@
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h -0%, 6h +2% (max +100% / +200%)"
+      "text": "Not spiking: 1h -1%, 6h +2% (max +100% / +200%)"
      },
      {
       "ok": true,
@@ -45594,7 +45777,7 @@
     "early_gates": null,
     "quality": 0,
     "quality_why": [],
-    "buzz": 7,
+    "buzz": 12,
     "fresh_gates": null,
     "fresh_quality": null,
     "fresh_why": null,
@@ -45616,7 +45799,7 @@
      "telegram": "https://t.me/SixthSenseLabs",
      "website": "https://sixthsenselabs.xyz/"
     },
-    "checked": 1796739782.6258123
+    "checked": 1796739966.7358947
    }
   },
   {
@@ -45887,7 +46070,7 @@
      },
      {
       "ok": true,
-      "text": "Watched by GemRadar for 644.5h (needs 3h+)"
+      "text": "Watched by GemRadar for 644.6h (needs 3h+)"
      },
      {
       "ok": false,
@@ -45939,7 +46122,7 @@
      "x": "https://x.com/tryrevvy",
      "website": "https://revvypad.fun/"
     },
-    "checked": 1796739782.6281428
+    "checked": 1796739966.7384133
    }
   },
   {
@@ -46195,11 +46378,11 @@
      },
      {
       "ok": true,
-      "text": "Liquidity +1% in 3h"
+      "text": "Liquidity +0% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap +2% in 3h"
+      "text": "Market cap +1% in 3h"
      },
      {
       "ok": true,
@@ -46249,11 +46432,11 @@
      },
      {
       "ok": true,
-      "text": "Liquidity +1% in 3h"
+      "text": "Liquidity +0% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap +2% in 3h"
+      "text": "Market cap +1% in 3h"
      }
     ],
     "project_gates": null,
@@ -46289,7 +46472,7 @@
      "good_holders": [],
      "graduated": false,
      "rank": 12,
-     "first_seen_h": 738.0
+     "first_seen_h": 738.1
     },
     "x": {
      "followers": 1954,
@@ -46306,7 +46489,7 @@
      "telegram": "https://t.me/wastedarmy",
      "website": "https://wastedarmy.com/"
     },
-    "checked": 1796739782.6305206
+    "checked": 1796739966.7409697
    }
   },
   {
@@ -46626,7 +46809,7 @@
      "telegram": "https://telegram.me/aligningsi",
      "website": "https://aligning.si/"
     },
-    "checked": 1796739782.632849
+    "checked": 1796739966.743482
    }
   },
   {
@@ -46857,18 +47040,18 @@
    },
    "peak_mcap": 1044321.0,
    "now": {
-    "score": 24.6,
+    "score": 24.9,
     "parts": {
-     "traction": 5.5,
+     "traction": 5.8,
      "holders": 6.9,
      "social": 4.8,
-     "momentum": 2.8,
+     "momentum": 3.0,
      "fomo": 0.0,
-     "staying": 11.6,
+     "staying": 11.4,
      "upside": 5
     },
     "why": [
-     "buyers dominate (1.3x more buys)",
+     "buyers dominate (1.5x more buys)",
      "4,924 holders"
     ],
     "safety": {
@@ -46910,19 +47093,19 @@
      },
      {
       "ok": true,
-      "text": "Trading still active: last hour = 1.6x the 6h average"
+      "text": "Trading still active: last hour = 1.8x the 6h average"
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h +0%, 6h -6% (max +100% / +200%)"
+      "text": "Not spiking: 1h -0%, 6h -10% (max +100% / +200%)"
      },
      {
       "ok": true,
-      "text": "Liquidity -3% in 3h"
+      "text": "Liquidity -4% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap -5% in 3h"
+      "text": "Market cap -8% in 3h"
      },
      {
       "ok": true,
@@ -46937,7 +47120,7 @@
     "early_gates": null,
     "quality": 0,
     "quality_why": [],
-    "buzz": 30,
+    "buzz": 34,
     "fresh_gates": null,
     "fresh_quality": null,
     "fresh_why": null,
@@ -46959,7 +47142,7 @@
      "telegram": "https://t.me/returntotimmy",
      "website": "https://www.timmycoin.fun/"
     },
-    "checked": 1796739782.6351767
+    "checked": 1796739966.746044
    }
   },
   {
@@ -47158,23 +47341,23 @@
    "quality": 0,
    "quality_why": [],
    "now": {
-    "score": 42.0,
+    "score": 40.1,
     "parts": {
-     "traction": 8.3,
+     "traction": 8.0,
      "holders": 9.5,
-     "social": 4.3,
-     "momentum": 3.4,
+     "social": 2.9,
+     "momentum": 3.2,
      "fomo": 11.0,
      "staying": 10.0,
      "upside": 3.5
     },
     "why": [
-     "$224k liquidity",
+     "$223k liquidity",
      "49067 FOMO traders hold it",
      "top FOMO traders hold: MINHxDYNASTY",
      "#2 on FOMO trending",
      "1 FOMO thesis posts",
-     "trending on GeckoTerminal"
+     "80,323 holders"
     ],
     "safety": {
      "top10_pct": 18.6,
@@ -47215,11 +47398,11 @@
      },
      {
       "ok": true,
-      "text": "Trading still active: last hour = 1.7x the 6h average"
+      "text": "Trading still active: last hour = 1.6x the 6h average"
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h +6%, 6h +6% (max +100% / +200%)"
+      "text": "Not spiking: 1h +4%, 6h +6% (max +100% / +200%)"
      },
      {
       "ok": true,
@@ -47292,7 +47475,7 @@
     "early_gates": null,
     "quality": 0,
     "quality_why": [],
-    "buzz": 31,
+    "buzz": 30,
     "fresh_gates": null,
     "fresh_quality": null,
     "fresh_why": null,
@@ -47339,14 +47522,14 @@
      ],
      "graduated": false,
      "rank": 2,
-     "first_seen_h": 725.7,
+     "first_seen_h": 725.8,
      "spotted_mcap": 540657.0,
-     "spotted_h": 680.9
+     "spotted_h": 681.0
     },
     "x": null,
     "biz": 0,
     "cg_trending": false,
-    "trending": true,
+    "trending": false,
     "cto": false,
     "boosts": 0,
     "socials": {
@@ -47354,7 +47537,7 @@
      "instagram": "https://www.instagram.com/imnihaocat?rpxt=czFnNGZzamh0a2gz&utm_source=qr",
      "website": "https://mihaopfps.com/"
     },
-    "checked": 1796739782.6375968
+    "checked": 1796739966.7487118
    },
    "now_mcap": 3218337.0,
    "now_liq": 222846.86,
@@ -47622,7 +47805,7 @@
      },
      {
       "ok": true,
-      "text": "Watched by GemRadar for 737.8h (needs 3h+)"
+      "text": "Watched by GemRadar for 737.9h (needs 3h+)"
      },
      {
       "ok": false,
@@ -47674,7 +47857,7 @@
      "x": "https://x.com/intelligentdog9/status/2118822729751085164",
      "website": "https://raydium.io/launchpad/token/?mint=2JCncYPQzDB1qVQ5Lk5ndDyLL7saqRou48uHvDQGwc8p"
     },
-    "checked": 1796739782.6376865
+    "checked": 1796739966.7488003
    },
    "now_mcap": 9188.0,
    "now_liq": 15611.15,
@@ -47909,7 +48092,7 @@
      "upside": 3.5
     },
     "why": [
-     "$130k liquidity",
+     "$129k liquidity",
      "22148 FOMO traders hold it",
      "top FOMO traders hold: SOL589, airtightfish, bronbroncore",
      "#8 on FOMO trending",
@@ -47950,7 +48133,7 @@
      },
      {
       "ok": false,
-      "text": "58% below its peak (max 45%)"
+      "text": "59% below its peak (max 45%)"
      },
      {
       "ok": true,
@@ -47958,15 +48141,15 @@
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h -3%, 6h -1% (max +100% / +200%)"
+      "text": "Not spiking: 1h -4%, 6h -2% (max +100% / +200%)"
      },
      {
       "ok": true,
-      "text": "Liquidity -4% in 3h"
+      "text": "Liquidity -3% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap -8% in 3h"
+      "text": "Market cap -4% in 3h"
      },
      {
       "ok": true,
@@ -47988,7 +48171,7 @@
      },
      {
       "ok": false,
-      "text": "58% below its peak (max 45%)"
+      "text": "59% below its peak (max 45%)"
      }
     ],
     "tracked_gates": null,
@@ -48008,7 +48191,7 @@
      },
      {
       "ok": true,
-      "text": "Not run up yet: 6h -1% (max +100%)"
+      "text": "Not run up yet: 6h -2% (max +100%)"
      },
      {
       "ok": false,
@@ -48016,22 +48199,22 @@
      },
      {
       "ok": false,
-      "text": "Market cap $1.15M (max $1.00M)"
+      "text": "Market cap $1.14M (max $1.00M)"
      },
      {
       "ok": true,
-      "text": "Liquidity -4% in 3h"
+      "text": "Liquidity -3% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap -8% in 3h"
+      "text": "Market cap -4% in 3h"
      }
     ],
     "project_gates": null,
     "early_gates": null,
     "quality": 0,
     "quality_why": [],
-    "buzz": 21,
+    "buzz": 22,
     "fresh_gates": null,
     "fresh_quality": null,
     "fresh_why": null,
@@ -48102,7 +48285,7 @@
      "x": "https://x.com/idofentanyl/status/2087206048780157268",
      "website": "https://niggaitsover.vercel.app/"
     },
-    "checked": 1796739782.6380615
+    "checked": 1796739966.749172
    },
    "now_mcap": 1156762.0,
    "now_liq": 130206.24,
@@ -48416,7 +48599,7 @@
      "x": "https://x.com/OakAgentKit",
      "website": "https://oakagentkit.org"
     },
-    "checked": 1796739782.638276
+    "checked": 1796739966.7493944
    },
    "now_mcap": 289206.0,
    "now_liq": 40434.68,
@@ -48633,9 +48816,9 @@
     }
    ],
    "now": {
-    "score": 37.7,
+    "score": 37.8,
     "parts": {
-     "traction": 4.0,
+     "traction": 4.1,
      "holders": 9.5,
      "social": 5.1,
      "momentum": 2.6,
@@ -48688,7 +48871,7 @@
      },
      {
       "ok": true,
-      "text": "Watched by GemRadar for 726.2h (needs 3h+)"
+      "text": "Watched by GemRadar for 726.3h (needs 3h+)"
      },
      {
       "ok": false,
@@ -48696,7 +48879,7 @@
      },
      {
       "ok": true,
-      "text": "Trading still active: last hour = 0.9x the 6h average"
+      "text": "Trading still active: last hour = 1.0x the 6h average"
      },
      {
       "ok": true,
@@ -48704,11 +48887,11 @@
      },
      {
       "ok": true,
-      "text": "Liquidity +2% in 3h"
+      "text": "Liquidity +1% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap +4% in 3h"
+      "text": "Market cap +3% in 3h"
      },
      {
       "ok": true,
@@ -48754,15 +48937,15 @@
      },
      {
       "ok": true,
-      "text": "Market cap $504k (max $1.00M)"
+      "text": "Market cap $505k (max $1.00M)"
      },
      {
       "ok": true,
-      "text": "Liquidity +2% in 3h"
+      "text": "Liquidity +1% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap +4% in 3h"
+      "text": "Market cap +3% in 3h"
      }
     ],
     "project_gates": null,
@@ -48814,7 +48997,7 @@
      "x": "https://x.com/gangdotfun",
      "website": "https://gang.fun"
     },
-    "checked": 1796739782.6405973
+    "checked": 1796739966.7519388
    },
    "now_mcap": 503944.0,
    "now_liq": 87557.82,
@@ -49157,7 +49340,7 @@
      "x": "https://x.com/GlobalCoinRH",
      "website": "https://globalcoin.online/"
     },
-    "checked": 1796739782.64068
+    "checked": 1796739966.7520201
    }
   },
   {
@@ -49321,7 +49504,7 @@
      },
      {
       "ok": true,
-      "text": "Watched by GemRadar for 737.8h (needs 3h+)"
+      "text": "Watched by GemRadar for 737.9h (needs 3h+)"
      },
      {
       "ok": false,
@@ -49378,7 +49561,7 @@
      "telegram": "https://t.me/fobodotfun",
      "website": "https://fobo.fun"
     },
-    "checked": 1796739782.642985
+    "checked": 1796739966.7545664
    }
   }
  ],
