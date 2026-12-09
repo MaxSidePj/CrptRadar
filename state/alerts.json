@@ -1776,32 +1776,32 @@
    },
    "peak_mcap": 772226.0,
    "now": {
-    "score": 69.6,
+    "score": 67.4,
     "parts": {
-     "traction": 18.0,
+     "traction": 16.1,
      "holders": 11.7,
      "social": 1.9,
-     "momentum": 6.4,
+     "momentum": 5.8,
      "fomo": 11.0,
-     "staying": 18.6,
+     "staying": 18.9,
      "upside": 5
     },
     "why": [
-     "$66k liquidity",
-     "market cap +318% in 6h",
-     "holders +60% in 3h",
+     "$63k liquidity",
+     "market cap +228% in 6h",
+     "holders +64% in 3h",
      "4 FOMO traders bought (0xRobFord, 404flipped, SoundFreshGoose)",
      "1644 FOMO traders hold it",
      "4 FOMO thesis posts"
     ],
     "safety": {
-     "top10_pct": 18.16,
-     "max_holder_pct": 3.73,
+     "top10_pct": 18.6,
+     "max_holder_pct": 4.16,
      "creator_pct": 0.04,
      "insider_pct": 3.82,
-     "insider_networks": 44,
+     "insider_networks": 66,
      "cluster_pct": 3.3,
-     "holders": 7798,
+     "holders": 8269,
      "mint_authority": false,
      "freeze_authority": false,
      "transfer_fee_pct": 0.0,
@@ -1820,53 +1820,61 @@
     "gates": [
      {
       "ok": true,
-      "text": "Survived 8.2h (needs 6h+)"
+      "text": "Survived 8.8h (needs 6h+)"
      },
      {
       "ok": true,
-      "text": "Watched by GemRadar for 7.9h (needs 3h+)"
+      "text": "Watched by GemRadar for 8.5h (needs 3h+)"
      },
      {
       "ok": true,
-      "text": "10% below its peak (max 45%)"
-     },
-     {
-      "ok": true,
-      "text": "Trading still active: last hour = 0.9x the 6h average"
+      "text": "8% below its peak (max 45%)"
      },
      {
       "ok": false,
-      "text": "Not spiking: 1h +12%, 6h +305% (max +100% / +200%)"
+      "text": "Trading still active: last hour = 0.2x the 6h average"
+     },
+     {
+      "ok": false,
+      "text": "Not spiking: 1h -4%, 6h +333% (max +100% / +200%)"
      },
      {
       "ok": true,
-      "text": "Liquidity +138% in 3h"
+      "text": "Liquidity +80% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap +377% in 3h"
+      "text": "Market cap +209% in 3h"
      },
      {
       "ok": true,
-      "text": "Holders +60% in 3h"
+      "text": "Holders +64% in 3h"
+     },
+     {
+      "ok": false,
+      "text": "Holders grow faster than buys (+838/h vs 356 buys): bot/airdrop wallets"
      }
     ],
     "fast_gates": [
      {
-      "ok": true,
-      "text": "4 FOMO traders bought in 2h (needs 3+)"
+      "ok": false,
+      "text": "2 FOMO traders bought in 2h (needs 3+)"
      },
      {
       "ok": true,
-      "text": "Age 8.2h (needs 20m+)"
+      "text": "Age 8.8h (needs 20m+)"
      },
      {
       "ok": false,
-      "text": "FOMO buyers 4 vs sellers 7"
+      "text": "FOMO buyers 4 vs sellers 8"
      },
      {
       "ok": true,
-      "text": "10% below its peak (max 45%)"
+      "text": "8% below its peak (max 45%)"
+     },
+     {
+      "ok": false,
+      "text": "Holders grow faster than buys (+838/h vs 356 buys): bot/airdrop wallets"
      }
     ],
     "tracked_gates": null,
@@ -1878,31 +1886,35 @@
      },
      {
       "ok": false,
-      "text": "Fresh FOMO buying: 4 bought vs 7 sold in 24h, 0 top trader(s) bought in 48h"
+      "text": "Fresh FOMO buying: 4 bought vs 8 sold in 24h, 0 top trader(s) bought in 48h"
      },
      {
       "ok": false,
-      "text": "Not too late: FOMO traders spotted it at $135k, now 5.6x (max 2.5x)"
+      "text": "Not too late: FOMO traders spotted it at $135k, now 5.7x (max 2.5x)"
      },
      {
       "ok": false,
-      "text": "Not run up yet: 6h +305% (max +100%)"
+      "text": "Not run up yet: 6h +333% (max +100%)"
      },
      {
       "ok": true,
-      "text": "Age 8.2h (1h to 14d)"
+      "text": "Age 8.8h (1h to 14d)"
      },
      {
       "ok": true,
-      "text": "Market cap $751k (max $1.00M)"
+      "text": "Market cap $768k (max $1.00M)"
      },
      {
       "ok": true,
-      "text": "Liquidity +138% in 3h"
+      "text": "Liquidity +80% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap +377% in 3h"
+      "text": "Market cap +209% in 3h"
+     },
+     {
+      "ok": false,
+      "text": "Holders grow faster than buys (+838/h vs 356 buys): bot/airdrop wallets"
      }
     ],
     "project_gates": [
@@ -1912,37 +1924,41 @@
      },
      {
       "ok": false,
-      "text": "5 FOMO holder(s), 4 bought vs 7 sold in 24h (needs 1+ holder, not more sellers)"
+      "text": "5 FOMO holder(s), 4 bought vs 8 sold in 24h (needs 1+ holder, not more sellers)"
      },
      {
       "ok": true,
-      "text": "Market cap $751k (max $1.50M)"
+      "text": "Market cap $768k (max $1.50M)"
      },
      {
       "ok": true,
-      "text": "Age 8.2h (3h to 30d)"
+      "text": "Age 8.8h (3h to 30d)"
      },
      {
       "ok": false,
-      "text": "Before the spike: 1h +12%, 6h +305% (max +60% / +100%)"
+      "text": "Before the spike: 1h -4%, 6h +333% (max +60% / +100%)"
      },
      {
       "ok": true,
-      "text": "Recovering: +1824% from its 24h low $39k (needs +15%)"
+      "text": "Recovering: +1869% from its 24h low $39k (needs +15%)"
      },
      {
       "ok": true,
-      "text": "Liquidity +138% in 3h"
+      "text": "Liquidity +80% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap +377% in 3h"
+      "text": "Market cap +209% in 3h"
+     },
+     {
+      "ok": false,
+      "text": "Holders grow faster than buys (+838/h vs 356 buys): bot/airdrop wallets"
      }
     ],
     "early_gates": [
      {
       "ok": false,
-      "text": "Age 8.2h (1h to 6h)"
+      "text": "Age 8.8h (1h to 6h)"
      },
      {
       "ok": false,
@@ -1950,23 +1966,27 @@
      },
      {
       "ok": true,
-      "text": "Clean wallets: top10 18%, dev 0.0%, bundles/clusters 4% (max 25/3/8%)"
+      "text": "Clean wallets: top10 19%, dev 0.0%, bundles/clusters 4% (max 25/3/8%)"
      },
      {
       "ok": true,
-      "text": "Deep liquidity $66k = 9% of market cap (needs $40k and 5%)"
+      "text": "Deep liquidity $63k = 8% of market cap (needs $40k and 5%)"
      },
      {
       "ok": true,
-      "text": "Organic demand: ~850 buyers in 1h, 1.2x more buys than sells (needs 100+ buyers, 1-3x)"
+      "text": "Organic demand: ~211 buyers in 1h, 1.2x more buys than sells (needs 100+ buyers, 1-3x)"
      },
      {
       "ok": true,
-      "text": "Holding its gains: watched 474 min, 10% below peak, 1h +12% (needs 30+ min, max 30% below, max +150%)"
+      "text": "Holding its gains: watched 510 min, 8% below peak, 1h -4% (needs 30+ min, max 30% below, max +150%)"
      },
      {
       "ok": true,
-      "text": "Market cap $751k (max $5.00M)"
+      "text": "Market cap $768k (max $5.00M)"
+     },
+     {
+      "ok": false,
+      "text": "Holders grow faster than buys (+838/h vs 356 buys): bot/airdrop wallets"
      }
     ],
     "quality": 2.5,
@@ -1981,17 +2001,17 @@
     "viral_gates": null,
     "viral_why": null,
     "fomo": {
-     "buyers_1h": 1,
-     "buyers_2h": 4,
+     "buyers_1h": 0,
+     "buyers_2h": 2,
      "buyers_6h": 4,
      "buyers_24h": 4,
      "buyers_7d": 4,
-     "sellers_6h": 7,
-     "sellers_24h": 7,
+     "sellers_6h": 8,
+     "sellers_24h": 8,
      "named_holders": 5,
      "good_recent": [],
      "fresh_buyers": 4,
-     "fresh_sellers": 7,
+     "fresh_sellers": 8,
      "buy_usd_6h": 12411,
      "theses_24h": 4,
      "top_buyers": [
@@ -2013,9 +2033,9 @@
      "good_holders": [],
      "graduated": true,
      "rank": null,
-     "first_seen_h": 1.9,
+     "first_seen_h": 2.5,
      "spotted_mcap": 134810.0,
-     "spotted_h": 3.0
+     "spotted_h": 3.6
     },
     "x": null,
     "biz": 0,
@@ -2024,7 +2044,7 @@
     "cto": false,
     "boosts": 0,
     "socials": {},
-    "checked": 1796847779.4298813
+    "checked": 1796849932.97488
    }
   },
   {
@@ -50258,23 +50278,23 @@
    "quality": 0,
    "quality_why": [],
    "now": {
-    "score": 43.3,
+    "score": 37.8,
     "parts": {
-     "traction": 10.5,
-     "holders": 8.8,
-     "social": 2.9,
-     "momentum": 2.4,
-     "fomo": 11.7,
-     "staying": 11.5,
+     "traction": 9.0,
+     "holders": 8.6,
+     "social": 1.4,
+     "momentum": 2.9,
+     "fomo": 9.7,
+     "staying": 10.7,
      "upside": 3.5
     },
     "why": [
-     "$203k liquidity",
+     "$205k liquidity",
      "2 FOMO traders bought (ARJUN0005, retrad)",
-     "11 FOMO traders hold it",
-     "top FOMO traders hold: MINHxDYNASTY, retrad",
-     "buyers dominate (1.1x more buys)",
-     "80,605 holders"
+     "10 FOMO traders hold it",
+     "top FOMO traders hold: MINHxDYNASTY",
+     "buyers dominate (2.7x more buys)",
+     "trending on GeckoTerminal"
     ],
     "safety": {
      "top10_pct": 18.72,
@@ -50307,27 +50327,27 @@
      },
      {
       "ok": true,
-      "text": "Watched by GemRadar for 711.9h (needs 3h+)"
+      "text": "Watched by GemRadar for 712.6h (needs 3h+)"
      },
      {
       "ok": false,
       "text": "89% below its peak (max 45%)"
      },
      {
-      "ok": true,
-      "text": "Trading still active: last hour = 0.6x the 6h average"
+      "ok": false,
+      "text": "Trading still active: last hour = 0.1x the 6h average"
      },
      {
       "ok": true,
-      "text": "Not spiking: 1h -2%, 6h +2% (max +100% / +200%)"
+      "text": "Not spiking: 1h -1%, 6h -9% (max +100% / +200%)"
      },
      {
       "ok": true,
-      "text": "Liquidity -3% in 3h"
+      "text": "Liquidity -4% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap -4% in 3h"
+      "text": "Market cap -8% in 3h"
      },
      {
       "ok": true,
@@ -50345,7 +50365,7 @@
      },
      {
       "ok": true,
-      "text": "FOMO buyers 2 vs sellers 0"
+      "text": "FOMO buyers 2 vs sellers 1"
      },
      {
       "ok": false,
@@ -50357,11 +50377,11 @@
     "smart_gates": [
      {
       "ok": true,
-      "text": "2 top FOMO trader(s) hold it (MINHxDYNASTY, retrad), 11 FOMO holders (needs 1+ top trader and 2+ holders)"
+      "text": "1 top FOMO trader(s) hold it (MINHxDYNASTY), 10 FOMO holders (needs 1+ top trader and 2+ holders)"
      },
      {
       "ok": false,
-      "text": "Fresh FOMO buying: 3 bought vs 3 sold in 24h, 1 top trader(s) bought in 48h"
+      "text": "Fresh FOMO buying: 3 bought vs 4 sold in 24h, 1 top trader(s) bought in 48h"
      },
      {
       "ok": false,
@@ -50369,7 +50389,7 @@
      },
      {
       "ok": true,
-      "text": "Not run up yet: 6h +2% (max +100%)"
+      "text": "Not run up yet: 6h -9% (max +100%)"
      },
      {
       "ok": false,
@@ -50377,22 +50397,22 @@
      },
      {
       "ok": false,
-      "text": "Market cap $2.58M (max $1.00M)"
+      "text": "Market cap $2.57M (max $1.00M)"
      },
      {
       "ok": true,
-      "text": "Liquidity -3% in 3h"
+      "text": "Liquidity -4% in 3h"
      },
      {
       "ok": true,
-      "text": "Market cap -4% in 3h"
+      "text": "Market cap -8% in 3h"
      }
     ],
     "project_gates": null,
     "early_gates": null,
     "quality": 0,
     "quality_why": [],
-    "buzz": 19,
+    "buzz": 32,
     "fresh_gates": null,
     "fresh_quality": null,
     "fresh_why": null,
@@ -50404,14 +50424,14 @@
      "buyers_6h": 2,
      "buyers_24h": 3,
      "buyers_7d": 17,
-     "sellers_6h": 0,
-     "sellers_24h": 3,
-     "named_holders": 11,
+     "sellers_6h": 1,
+     "sellers_24h": 4,
+     "named_holders": 10,
      "good_recent": [
       "retrad"
      ],
      "fresh_buyers": 3,
-     "fresh_sellers": 3,
+     "fresh_sellers": 4,
      "buy_usd_6h": 8076,
      "theses_24h": 0,
      "top_buyers": [
@@ -50428,35 +50448,29 @@
       "MINHxDYNASTY",
       "Sc00by_",
       "moly2",
-      "notime39",
-      "retrad"
+      "notime39"
      ],
-     "holders_n": 11,
+     "holders_n": 10,
      "wallets_holding": 0,
      "onchain_trades": 0,
      "onchain_span_h": null,
      "good_holders": [
-      "MINHxDYNASTY",
-      "retrad"
+      "MINHxDYNASTY"
      ],
      "graduated": false,
      "rank": null,
-     "first_seen_h": 755.6,
+     "first_seen_h": 756.3,
      "spotted_mcap": 540657.0,
-     "spotted_h": 710.8
+     "spotted_h": 711.5
     },
     "x": null,
     "biz": 0,
     "cg_trending": false,
-    "trending": false,
+    "trending": true,
     "cto": false,
     "boosts": 0,
-    "socials": {
-     "x": "https://x.com/iamnihaocat?s=11",
-     "instagram": "https://www.instagram.com/imnihaocat?rpxt=czFnNGZzamh0a2gz&utm_source=qr",
-     "website": "https://mihaopfps.com/"
-    },
-    "checked": 1796847393.5378094
+    "socials": {},
+    "checked": 1796849933.8524034
    },
    "now_mcap": 2581253.0,
    "now_liq": 203070.8,
